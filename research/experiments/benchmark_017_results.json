@@ -1,0 +1,277 @@
+{
+  "specimen": "S192803",
+  "source": "https://zenodo.org/records/10521352",
+  "source_model": "https://zenodo.org/records/10416664",
+  "benchmark016_sha256": "38618c2a1f7fd779d3d5f8a3af4a4b0ecb5526267c0b13f9d3945258c47ae752",
+  "source_manifest": {
+    "source": "https://zenodo.org/records/10521352",
+    "specimen": "S192803",
+    "geometry": [
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_ACL_smooth.stl",
+        "bytes": 2141916,
+        "crc32": "04def44b",
+        "sha256": "c4dbd757674b26181d2a1277c0a2e0b6bcff423307a2cbefb2b2126c19a48833"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Femur_Cartilage_smooth.stl",
+        "bytes": 16532750,
+        "crc32": "4b368608",
+        "sha256": "ae5f4222409c98aebe353c9b6210858db864754c4cd04088e1c61d7ee7e0c5cb"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Femur_smooth.stl",
+        "bytes": 15211964,
+        "crc32": "f7e5da81",
+        "sha256": "0a4d7e20034ec58c896790b90674ebc7c9332985d85f218105197e2bd7fdf7f5"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Lateral_Meniscus_smooth.stl",
+        "bytes": 1585934,
+        "crc32": "e4c09b3b",
+        "sha256": "364336330e8b0c787ddfaf8c2a92e092092a9d8783e65948da9d7d6924e569ac"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_LCL_smooth.stl",
+        "bytes": 3083982,
+        "crc32": "4229e02f",
+        "sha256": "921ec3ec6c786397f26de1e4c3faeecafa24c0d2a2484aaabce0b2c6335713cd"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_MCL_smooth.stl",
+        "bytes": 10212860,
+        "crc32": "5577b416",
+        "sha256": "a1b479e81f9023684000d5112ddd45df2f699b03d0d6fdc7146686fdb0ec692d"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Medial_Meniscus_smooth.stl",
+        "bytes": 5275824,
+        "crc32": "64cb1e38",
+        "sha256": "df9f6864b541b1345e341d37aa4e6c63ec8601dc087b1606a7f0235d0d5a0a6b"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Patella_smooth.stl",
+        "bytes": 8476534,
+        "crc32": "0a2b860b",
+        "sha256": "104d573d6da3cda06113d9a288e0654852c08c160bd431bdba15d25171345342"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_PCL_smooth.stl",
+        "bytes": 4651462,
+        "crc32": "33fbef9d",
+        "sha256": "ce90663b5c67b9b919e6a44d2b09a49c61ad2f05f5614501f75b6f3637cc9dd1"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Tibia_cartilage_med_smooth.stl",
+        "bytes": 1570680,
+        "crc32": "edcbb8ab",
+        "sha256": "ad79fcbf0c3d8077b40814423b93211247e9c12c12fbf6e6befe22e1226f9aee"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Tibia_smooth.stl",
+        "bytes": 96770894,
+        "crc32": "56bce00d",
+        "sha256": "d2779e5db5259ac993054a9be0cfe53735dc95487170ddc0872f2aa8886a95d8"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Tibial_cartilage_lat_smooth.stl",
+        "bytes": 447144,
+        "crc32": "66ffaf89",
+        "sha256": "b416a3164bf7a431ea3b8fbe8122973958aceb13f37abf110dc501caa6c14acb"
+      }
+    ],
+    "filtered_motion": [
+      {
+        "archive_entry": "Dynamics Data/RKS Data/Filtered/PFLEX/S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+        "bytes": 2414260,
+        "crc32": "d36c1855",
+        "sha256": "37415043bdc5ecb715df2ac0173cc105743afbacb3b4c3ff7368105e63e89c31"
+      },
+      {
+        "archive_entry": "Dynamics Data/RKS Data/Filtered/PFLEX/S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+        "bytes": 3276639,
+        "crc32": "48e1d430",
+        "sha256": "5fff3ee3e6a2776928decad1c9ddf4b6ff6c380e78d1f0ccb4dbe08a747cc507"
+      }
+    ],
+    "download_method": "ZIP range; central-directory CRC32 verified for each extracted entry; no whole-archive MD5 assertion"
+  },
+  "pose_definition": "D = F @ P @ inverse(T); femur fixed; tibia and its two cartilage surfaces move rigidly together",
+  "sample_rule": "21 evenly spaced row indices plus extrema of recorded flexion per trial; no interpolation",
+  "reference_pose": {
+    "Femur--Tibia": {
+      "crossing_pairs": 0,
+      "fixed_to_moving": {
+        "n": 1500,
+        "min_mm": 4.213259907406496,
+        "p05_mm": 6.242570605634528,
+        "median_mm": 36.61403761267374,
+        "within_1mm_fraction": 0.0,
+        "within_2mm_fraction": 0.0
+      },
+      "moving_to_fixed": {
+        "n": 1500,
+        "min_mm": 4.215492286188554,
+        "p05_mm": 6.679814140666271,
+        "median_mm": 31.859516366533448,
+        "within_1mm_fraction": 0.0,
+        "within_2mm_fraction": 0.0
+      }
+    },
+    "Femur_Cartilage--Tibia_cartilage_med": {
+      "crossing_pairs": 174,
+      "fixed_to_moving": {
+        "n": 1500,
+        "min_mm": 0.009517035012137218,
+        "p05_mm": 1.6227146589177992,
+        "median_mm": 25.79530626523997,
+        "within_1mm_fraction": 0.043333333333333335,
+        "within_2mm_fraction": 0.05466666666666667
+      },
+      "moving_to_fixed": {
+        "n": 1500,
+        "min_mm": 0.0032082461373665813,
+        "p05_mm": 0.049143776981993084,
+        "median_mm": 2.238008623980323,
+        "within_1mm_fraction": 0.2713333333333333,
+        "within_2mm_fraction": 0.3973333333333333
+      }
+    },
+    "Femur_Cartilage--Tibial_cartilage_lat": {
+      "crossing_pairs": 0,
+      "fixed_to_moving": {
+        "n": 1500,
+        "min_mm": 0.08159617966648723,
+        "p05_mm": 2.6309556105284178,
+        "median_mm": 27.262803054236276,
+        "within_1mm_fraction": 0.028666666666666667,
+        "within_2mm_fraction": 0.04466666666666667
+      },
+      "moving_to_fixed": {
+        "n": 852,
+        "min_mm": 0.0627806588449803,
+        "p05_mm": 0.15814576447532522,
+        "median_mm": 4.434045857054439,
+        "within_1mm_fraction": 0.15845070422535212,
+        "within_2mm_fraction": 0.25938967136150237
+      }
+    },
+    "Femur--Tibia_cartilage_med": {
+      "crossing_pairs": 0,
+      "fixed_to_moving": {
+        "n": 1500,
+        "min_mm": 2.334419173239154,
+        "p05_mm": 7.952782649855155,
+        "median_mm": 45.30180626672308,
+        "within_1mm_fraction": 0.0,
+        "within_2mm_fraction": 0.0
+      },
+      "moving_to_fixed": {
+        "n": 1500,
+        "min_mm": 2.1852814513466763,
+        "p05_mm": 2.343784939254614,
+        "median_mm": 4.803418474290247,
+        "within_1mm_fraction": 0.0,
+        "within_2mm_fraction": 0.0
+      }
+    },
+    "Femur--Tibial_cartilage_lat": {
+      "crossing_pairs": 0,
+      "fixed_to_moving": {
+        "n": 1500,
+        "min_mm": 2.770443037822844,
+        "p05_mm": 9.204902402358053,
+        "median_mm": 46.82969491980155,
+        "within_1mm_fraction": 0.0,
+        "within_2mm_fraction": 0.0
+      },
+      "moving_to_fixed": {
+        "n": 852,
+        "min_mm": 2.728355335292208,
+        "p05_mm": 3.052475770114829,
+        "median_mm": 7.5529822709501735,
+        "within_1mm_fraction": 0.0,
+        "within_2mm_fraction": 0.0
+      }
+    },
+    "Femur_Cartilage--Tibia": {
+      "crossing_pairs": 0,
+      "fixed_to_moving": {
+        "n": 1500,
+        "min_mm": 0.9718090846018331,
+        "p05_mm": 2.5355073980386518,
+        "median_mm": 11.77396019242962,
+        "within_1mm_fraction": 0.0013333333333333333,
+        "within_2mm_fraction": 0.011333333333333334
+      },
+      "moving_to_fixed": {
+        "n": 1500,
+        "min_mm": 1.101361120259165,
+        "p05_mm": 3.965432087911626,
+        "median_mm": 28.58602438985556,
+        "within_1mm_fraction": 0.0,
+        "within_2mm_fraction": 0.008
+      }
+    }
+  },
+  "rigid_controls": {
+    "tibia_medial_cartilage_crossings_identity": 1227,
+    "same_rigid_transform_both": 1227,
+    "sampled_pair_distance_preservation_mm": 1.4210854715202004e-14
+  },
+  "trials": [
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "sha256": "37415043bdc5ecb715df2ac0173cc105743afbacb3b4c3ff7368105e63e89c31",
+      "total_measurement_rows": 9000,
+      "sampled_rows": 23,
+      "detail_file": "benchmark_017_trial_1.json"
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "sha256": "5fff3ee3e6a2776928decad1c9ddf4b6ff6c380e78d1f0ccb4dbe08a747cc507",
+      "total_measurement_rows": 10000,
+      "sampled_rows": 23,
+      "detail_file": "benchmark_017_trial_2.json"
+    }
+  ],
+  "summary": {
+    "Femur--Tibia": {
+      "poses_with_crossings": 4,
+      "sampled_poses": 46,
+      "min_crossing_pairs": 0,
+      "max_crossing_pairs": 46
+    },
+    "Femur_Cartilage--Tibia_cartilage_med": {
+      "poses_with_crossings": 46,
+      "sampled_poses": 46,
+      "min_crossing_pairs": 954,
+      "max_crossing_pairs": 1302
+    },
+    "Femur_Cartilage--Tibial_cartilage_lat": {
+      "poses_with_crossings": 0,
+      "sampled_poses": 46,
+      "min_crossing_pairs": 0,
+      "max_crossing_pairs": 0
+    },
+    "Femur--Tibia_cartilage_med": {
+      "poses_with_crossings": 46,
+      "sampled_poses": 46,
+      "min_crossing_pairs": 153,
+      "max_crossing_pairs": 369
+    },
+    "Femur--Tibial_cartilage_lat": {
+      "poses_with_crossings": 0,
+      "sampled_poses": 46,
+      "min_crossing_pairs": 0,
+      "max_crossing_pairs": 0
+    },
+    "Femur_Cartilage--Tibia": {
+      "poses_with_crossings": 46,
+      "sampled_poses": 46,
+      "min_crossing_pairs": 380,
+      "max_crossing_pairs": 520
+    }
+  },
+  "limitations": "Geometry-only candidate poses using source model frames and measured kinematics. Sampled unsigned point-to-triangle distances and triangle crossing counts neither measure contact pressure nor penetration volume nor injury. No deformation, no meniscus, patella, ligaments, muscle or force. Passive cadaver data, not gym exercises. Correspondence and CT registration imperfect; \u00b11 mm sensitivity is not confidence interval."
+}
