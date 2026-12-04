@@ -1,0 +1,105 @@
+{
+  "counts": {
+    "pass": 87,
+    "evaluated": 33
+  },
+  "families": {
+    "achilles_bilateral_holdout": {
+      "count": 24,
+      "statuses": {
+        "evaluated": 24
+      },
+      "models": {
+        "population_side_mean": {
+          "mean_subject_mae_mm": 4.192107487971015,
+          "pooled_rmse_mm": 5.041921807502273,
+          "worst_side_error_mm": 12.087028985434777,
+          "mean_implied_fixed_torque_force_relative_error_percent": 9.811402948172109
+        },
+        "opposite_side": {
+          "mean_subject_mae_mm": 1.7626388889583324,
+          "pooled_rmse_mm": 2.336896182751744,
+          "worst_side_error_mm": 5.344999999999999,
+          "mean_implied_fixed_torque_force_relative_error_percent": 4.140785833487938
+        },
+        "opposite_side_scaled_foot": {
+          "mean_subject_mae_mm": 1.7485396033877312,
+          "pooled_rmse_mm": 2.2957572368806907,
+          "worst_side_error_mm": 4.722560975609753,
+          "mean_implied_fixed_torque_force_relative_error_percent": 4.118263511821429
+        },
+        "opposite_side_plus_fit_asymmetry": {
+          "mean_subject_mae_mm": 1.965193233242557,
+          "pooled_rmse_mm": 2.7452713130979576,
+          "worst_side_error_mm": 7.871401130508463,
+          "mean_implied_fixed_torque_force_relative_error_percent": 4.6930988502769155
+        }
+      }
+    },
+    "active_muscle_surrogate": {
+      "count": 30,
+      "statuses": {
+        "pass": 30
+      },
+      "max_energy_rotation_error": 1.0061396160665481e-16,
+      "max_stress_rotation_error": 1.9751099034981572e-14,
+      "max_angular_momentum_symmetry_error": 8.384297404680616e-17,
+      "max_compression_fiber_stress_norm": 0.0,
+      "max_final_stress_fd_relative_error": 1.2503358777626844e-07,
+      "max_tangent_symmetry_error_away_from_switch": 1.5244083074113955e-10
+    },
+    "cartilage_solid": {
+      "count": 27,
+      "statuses": {
+        "pass": 27
+      },
+      "max_energy_rotation_error": 1.2468205863047747e-15,
+      "max_stress_rotation_error": 7.784087515331945e-14,
+      "max_angular_momentum_symmetry_error": 1.2266347333466993e-18,
+      "max_compression_fiber_stress_norm": 0.0,
+      "max_final_stress_fd_relative_error": 2.755017462425113e-10,
+      "max_tangent_symmetry_error_away_from_switch": 9.403265646671553e-11
+    },
+    "squat_nested_holdout": {
+      "count": 9,
+      "statuses": {
+        "evaluated": 9
+      },
+      "models": {
+        "fixed_0.5": {
+          "accepted_correct": 95,
+          "accepted_incorrect": 16,
+          "not_accepted": 80,
+          "correct": 130,
+          "incorrect": 61
+        },
+        "fixed_0.95": {
+          "accepted_correct": 33,
+          "accepted_incorrect": 2,
+          "not_accepted": 156,
+          "correct": 130,
+          "incorrect": 61
+        },
+        "nested_zero_inner_false_accept": {
+          "accepted_correct": 5,
+          "accepted_incorrect": 0,
+          "not_accepted": 186,
+          "correct": 130,
+          "incorrect": 61
+        }
+      }
+    },
+    "tendon_ligament": {
+      "count": 30,
+      "statuses": {
+        "pass": 30
+      },
+      "max_energy_rotation_error": 1.231653667943533e-16,
+      "max_stress_rotation_error": 4.9226252364627504e-14,
+      "max_angular_momentum_symmetry_error": 1.9316928548883748e-16,
+      "max_compression_fiber_stress_norm": 0.0,
+      "max_final_stress_fd_relative_error": 2.000007666037089e-06,
+      "max_tangent_symmetry_error_away_from_switch": 1.522331556056033e-10
+    }
+  }
+}
