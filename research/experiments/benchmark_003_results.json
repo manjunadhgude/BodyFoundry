@@ -1,0 +1,342 @@
+{
+  "source_sha256": "4fdf5f69fc8bdafe829e71d722dc43a52d045b299a415eeed5b6536475a8ee8d",
+  "total_rows": 264,
+  "missing_rows": 9,
+  "complete_rows": 255,
+  "subjects": 33,
+  "observed_thickness_decrease_count": 107,
+  "observed_thickness_increase_count": 148,
+  "fascicle_shortening_with_thickness_decrease_count": 102,
+  "fold_exponent_ranges": {
+    "global": [
+      0.15320106111773063,
+      0.16788563763498038
+    ],
+    "LG": [
+      0.3151418056221732,
+      0.3414367782489357
+    ],
+    "MG": [
+      0.07549179631901524,
+      0.08985629199280568
+    ]
+  },
+  "models": {
+    "constant_thickness": {
+      "all": {
+        "n": 255,
+        "mae_percentage_points": 7.561458128235293,
+        "rmse_percentage_points": 10.080826770069576,
+        "bias_percentage_points": -2.082327898454902,
+        "max_absolute_error_percentage_points": 34.40161180999999,
+        "opposite_direction_count": 0
+      },
+      "by_muscle": {
+        "LG": {
+          "n": 123,
+          "mae_percentage_points": 10.348839749544718,
+          "rmse_percentage_points": 12.945556873866874,
+          "bias_percentage_points": -1.8846612886341458,
+          "max_absolute_error_percentage_points": 34.40161180999999,
+          "opposite_direction_count": 0
+        },
+        "MG": {
+          "n": 132,
+          "mae_percentage_points": 4.964125253833332,
+          "rmse_percentage_points": 6.336897106947014,
+          "bias_percentage_points": -2.266517239424243,
+          "max_absolute_error_percentage_points": 23.096424879999987,
+          "opposite_direction_count": 0
+        }
+      },
+      "by_condition": {
+        "10": {
+          "n": 64,
+          "mae_percentage_points": 5.833867384484375,
+          "rmse_percentage_points": 7.4517590247047325,
+          "bias_percentage_points": 3.052260249328125,
+          "max_absolute_error_percentage_points": 22.434423270000003,
+          "opposite_direction_count": 0
+        },
+        "30": {
+          "n": 64,
+          "mae_percentage_points": 6.376500254109375,
+          "rmse_percentage_points": 8.009490493897228,
+          "bias_percentage_points": 1.533415074484375,
+          "max_absolute_error_percentage_points": 21.16283378,
+          "opposite_direction_count": 0
+        },
+        "50": {
+          "n": 64,
+          "mae_percentage_points": 6.7103672983281255,
+          "rmse_percentage_points": 8.758299367052999,
+          "bias_percentage_points": -2.4312893806406257,
+          "max_absolute_error_percentage_points": 24.696522850000015,
+          "opposite_direction_count": 0
+        },
+        "100": {
+          "n": 63,
+          "mae_percentage_points": 11.384837884714285,
+          "rmse_percentage_points": 14.554234151989661,
+          "bias_percentage_points": -10.617052610619046,
+          "max_absolute_error_percentage_points": 34.40161180999999,
+          "opposite_direction_count": 0
+        }
+      },
+      "hypothetical_volume_ratio_max_numerical_error": 1.1102230246251565e-16
+    },
+    "v20_equal_radial": {
+      "all": {
+        "n": 255,
+        "mae_percentage_points": 9.967075500439098,
+        "rmse_percentage_points": 13.38785962230946,
+        "bias_percentage_points": 7.927040607219358,
+        "max_absolute_error_percentage_points": 48.569389198263046,
+        "opposite_direction_count": 102
+      },
+      "by_muscle": {
+        "LG": {
+          "n": 123,
+          "mae_percentage_points": 8.946053817963213,
+          "rmse_percentage_points": 11.00557444881878,
+          "bias_percentage_points": 6.323079289799842,
+          "max_absolute_error_percentage_points": 26.35743937320808,
+          "opposite_direction_count": 62
+        },
+        "MG": {
+          "n": 132,
+          "mae_percentage_points": 10.918482068200726,
+          "rmse_percentage_points": 15.276933980215693,
+          "bias_percentage_points": 9.421640925723908,
+          "max_absolute_error_percentage_points": 48.569389198263046,
+          "opposite_direction_count": 40
+        }
+      },
+      "by_condition": {
+        "10": {
+          "n": 64,
+          "mae_percentage_points": 6.794317109972416,
+          "rmse_percentage_points": 8.698887834164111,
+          "bias_percentage_points": 5.05558686034476,
+          "max_absolute_error_percentage_points": 24.421501497464426,
+          "opposite_direction_count": 38
+        },
+        "30": {
+          "n": 64,
+          "mae_percentage_points": 7.8293346217727855,
+          "rmse_percentage_points": 10.231844865660486,
+          "bias_percentage_points": 6.60233265030215,
+          "max_absolute_error_percentage_points": 26.35743937320808,
+          "opposite_direction_count": 35
+        },
+        "50": {
+          "n": 64,
+          "mae_percentage_points": 8.793907577587262,
+          "rmse_percentage_points": 10.48986020070116,
+          "bias_percentage_points": 6.970529504398375,
+          "max_absolute_error_percentage_points": 20.3732625127946,
+          "opposite_direction_count": 22
+        },
+        "100": {
+          "n": 63,
+          "mae_percentage_points": 16.553658044677668,
+          "rmse_percentage_points": 20.74767855557298,
+          "bias_percentage_points": 13.161501871079972,
+          "max_absolute_error_percentage_points": 48.569389198263046,
+          "opposite_direction_count": 7
+        }
+      },
+      "hypothetical_volume_ratio_max_numerical_error": 1.1102230246251565e-16
+    },
+    "global_anisotropic": {
+      "all": {
+        "n": 255,
+        "mae_percentage_points": 7.000457602503771,
+        "rmse_percentage_points": 9.03354311429176,
+        "bias_percentage_points": 0.961238586350937,
+        "max_absolute_error_percentage_points": 28.28395160983368,
+        "opposite_direction_count": 102
+      },
+      "by_muscle": {
+        "LG": {
+          "n": 123,
+          "mae_percentage_points": 9.110329240855648,
+          "rmse_percentage_points": 11.230902440634788,
+          "bias_percentage_points": 0.6354904487976077,
+          "max_absolute_error_percentage_points": 28.28395160983368,
+          "opposite_direction_count": 62
+        },
+        "MG": {
+          "n": 132,
+          "mae_percentage_points": 5.034440848584979,
+          "rmse_percentage_points": 6.333454907611592,
+          "bias_percentage_points": 1.26477662361654,
+          "max_absolute_error_percentage_points": 20.73190878486986,
+          "opposite_direction_count": 40
+        }
+      },
+      "by_condition": {
+        "10": {
+          "n": 64,
+          "mae_percentage_points": 6.107138667392229,
+          "rmse_percentage_points": 7.77838524659804,
+          "bias_percentage_points": 3.6934691451570725,
+          "max_absolute_error_percentage_points": 23.083705055176495,
+          "opposite_direction_count": 38
+        },
+        "30": {
+          "n": 64,
+          "mae_percentage_points": 6.502015574857234,
+          "rmse_percentage_points": 8.353274322196059,
+          "bias_percentage_points": 3.136335948286912,
+          "max_absolute_error_percentage_points": 22.877780362170796,
+          "opposite_direction_count": 35
+        },
+        "50": {
+          "n": 64,
+          "mae_percentage_points": 5.982866612281971,
+          "rmse_percentage_points": 7.846708856590707,
+          "bias_percentage_points": 0.4831986454232049,
+          "max_absolute_error_percentage_points": 20.73190878486986,
+          "opposite_direction_count": 22
+        },
+        "100": {
+          "n": 63,
+          "mae_percentage_points": 9.448053237276984,
+          "rmse_percentage_points": 11.63653663125082,
+          "bias_percentage_points": -3.5383555518731926,
+          "max_absolute_error_percentage_points": 28.28395160983368,
+          "opposite_direction_count": 7
+        }
+      },
+      "hypothetical_volume_ratio_max_numerical_error": 1.1102230246251565e-16
+    },
+    "muscle_specific_anisotropic": {
+      "all": {
+        "n": 255,
+        "mae_percentage_points": 6.5588711163188025,
+        "rmse_percentage_points": 8.388594521483046,
+        "bias_percentage_points": 1.3542130637169656,
+        "max_absolute_error_percentage_points": 24.68152172013799,
+        "opposite_direction_count": 102
+      },
+      "by_muscle": {
+        "LG": {
+          "n": 123,
+          "mae_percentage_points": 8.729878237177495,
+          "rmse_percentage_points": 10.437394279333125,
+          "bias_percentage_points": 3.3374559237415387,
+          "max_absolute_error_percentage_points": 24.68152172013799,
+          "opposite_direction_count": 62
+        },
+        "MG": {
+          "n": 132,
+          "mae_percentage_points": 4.53588720824593,
+          "rmse_percentage_points": 5.867508494135735,
+          "bias_percentage_points": -0.4938086922150236,
+          "max_absolute_error_percentage_points": 21.964880524953646,
+          "opposite_direction_count": 40
+        }
+      },
+      "by_condition": {
+        "10": {
+          "n": 64,
+          "mae_percentage_points": 6.2576228294061735,
+          "rmse_percentage_points": 8.04192844942565,
+          "bias_percentage_points": 3.8161351318150283,
+          "max_absolute_error_percentage_points": 23.730979268029518,
+          "opposite_direction_count": 38
+        },
+        "30": {
+          "n": 64,
+          "mae_percentage_points": 7.171206016130934,
+          "rmse_percentage_points": 9.139596110575456,
+          "bias_percentage_points": 3.413542293378475,
+          "max_absolute_error_percentage_points": 24.68152172013799,
+          "opposite_direction_count": 35
+        },
+        "50": {
+          "n": 64,
+          "mae_percentage_points": 6.141775261468221,
+          "rmse_percentage_points": 7.77977627773252,
+          "bias_percentage_points": 0.896386654758017,
+          "max_absolute_error_percentage_points": 21.964880524953646,
+          "opposite_direction_count": 22
+        },
+        "100": {
+          "n": 63,
+          "mae_percentage_points": 6.666563044650058,
+          "rmse_percentage_points": 8.531238725501707,
+          "bias_percentage_points": -2.7737106328423975,
+          "max_absolute_error_percentage_points": 21.76203187324095,
+          "opposite_direction_count": 7
+        }
+      },
+      "hypothetical_volume_ratio_max_numerical_error": 1.1102230246251565e-16
+    },
+    "exploratory_condition_model": {
+      "all": {
+        "n": 255,
+        "mae_percentage_points": 5.644956725119529,
+        "rmse_percentage_points": 7.289755881094684,
+        "bias_percentage_points": -0.2078331613424362,
+        "max_absolute_error_percentage_points": 21.416308075032653,
+        "opposite_direction_count": 68
+      },
+      "by_muscle": {
+        "LG": {
+          "n": 123,
+          "mae_percentage_points": 6.810363826495016,
+          "rmse_percentage_points": 8.438193018331003,
+          "bias_percentage_points": -0.2978221607506499,
+          "max_absolute_error_percentage_points": 20.015836471259398,
+          "opposite_direction_count": 20
+        },
+        "MG": {
+          "n": 132,
+          "mae_percentage_points": 4.559009198837826,
+          "rmse_percentage_points": 6.025737998006254,
+          "bias_percentage_points": -0.12397977553023705,
+          "max_absolute_error_percentage_points": 21.416308075032653,
+          "opposite_direction_count": 48
+        }
+      },
+      "by_condition": {
+        "10": {
+          "n": 64,
+          "mae_percentage_points": 5.285004688695661,
+          "rmse_percentage_points": 6.4380668261716,
+          "bias_percentage_points": -0.7121457676078654,
+          "max_absolute_error_percentage_points": 14.959333745218295,
+          "opposite_direction_count": 29
+        },
+        "30": {
+          "n": 64,
+          "mae_percentage_points": 5.7203783736928795,
+          "rmse_percentage_points": 7.1729416592986786,
+          "bias_percentage_points": 0.5289009691946756,
+          "max_absolute_error_percentage_points": 18.13633576778947,
+          "opposite_direction_count": 16
+        },
+        "50": {
+          "n": 64,
+          "mae_percentage_points": 5.8599726505522405,
+          "rmse_percentage_points": 7.753078148394987,
+          "bias_percentage_points": -0.384471497577608,
+          "max_absolute_error_percentage_points": 21.416308075032653,
+          "opposite_direction_count": 16
+        },
+        "100": {
+          "n": 63,
+          "mae_percentage_points": 5.715574591702698,
+          "rmse_percentage_points": 7.723594852971792,
+          "bias_percentage_points": -0.2645017968080978,
+          "max_absolute_error_percentage_points": 20.015836471259398,
+          "opposite_direction_count": 7
+        }
+      },
+      "hypothetical_volume_ratio_max_numerical_error": 1.1102230246251565e-16
+    }
+  },
+  "scope": "Subject-held-out prediction of ultrasound-derived thickness change GIVEN measured fascicle length change; not forward dynamic muscle force, mesh geometry or volume validation."
+}
