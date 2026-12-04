@@ -410,6 +410,6 @@
     }
   },
   "rigid_bone_crossing_frames": 0,
-  "limitations": "Solver simulation, not measured pressure or ligament force. Raw CPRESS values preserved, expected N/mm^2 with N-mm units but signs/extremes, spatial node mapping and solver/contact definition require further audit; no pressure heatmap released. Source code uses positional ordering per frame without validating node identity across frames; final node IDs unique but frame-to-frame consistency unproven. Contact force magnitude/area is a proxy, not mean nodal pressure. Connector signed forces are not validated tension or injury. Rigid replay uses raw MRI geometry, not deformable FE surface, so no quantitative contact validation or clinical prediction.",
+  "limitations": "Solver simulation, not measured pressure or ligament force. Raw CPRESS values preserved, expected N/mm^2 with N-mm units but signs/extremes, spatial node mapping and solver/contact definition require further audit; no pressure heatmap released. Source code uses positional ordering per frame without validating node identity across frames; final node IDs unique but frame-to-frame consistency unproven. Contact force magnitude/area is a proxy, not mean nodal pressure. Connector signed forces are not validated tension or injury. Rigid replay uses raw MRI geometry, not the source FE contact surfaces (019 verifies rigid cartilage with compliant penalty contact), so no quantitative contact validation or clinical prediction.",
   "frame_results_file": "benchmark_018_frames.json"
 }
