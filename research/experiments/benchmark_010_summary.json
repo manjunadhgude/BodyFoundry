@@ -1,0 +1,1296 @@
+{
+  "mesh_asset_sha256": "2c9ea2228c745a332711867eb2bc1a9b02a8c76a82b570da772861f63396a7fb",
+  "scope": "24 actual low-resolution V20 animated anatomical meshes; static HD layer not tested",
+  "topology_all_612": {
+    "bone": {
+      "structures": 178,
+      "closed_oriented": 170
+    },
+    "cartilage": {
+      "structures": 51,
+      "closed_oriented": 50
+    },
+    "fascia": {
+      "structures": 32,
+      "closed_oriented": 6
+    },
+    "ligament": {
+      "structures": 47,
+      "closed_oriented": 45
+    },
+    "muscle": {
+      "structures": 153,
+      "closed_oriented": 44
+    },
+    "nerve": {
+      "structures": 42,
+      "closed_oriented": 0
+    },
+    "tendon": {
+      "structures": 109,
+      "closed_oriented": 2
+    }
+  },
+  "selected_topology": {
+    "Humerus.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 4,
+      "nonmanifold_edges": 2
+    },
+    "Radius.l": {
+      "watertight_oriented": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    "Ulna.l": {
+      "watertight_oriented": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    "Femur.l": {
+      "watertight_oriented": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    "Tibia.l": {
+      "watertight_oriented": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    "Patella.l": {
+      "watertight_oriented": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    "Long head of biceps brachii.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 61,
+      "nonmanifold_edges": 0
+    },
+    "Short head of biceps brachii.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 63,
+      "nonmanifold_edges": 0
+    },
+    "Brachialis muscle.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 93,
+      "nonmanifold_edges": 0
+    },
+    "Long head of triceps brachii.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 86,
+      "nonmanifold_edges": 0
+    },
+    "Rectus femoris muscle.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 60,
+      "nonmanifold_edges": 0
+    },
+    "Vastus medialis muscle.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 118,
+      "nonmanifold_edges": 0
+    },
+    "Vastus lateralis muscle.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 63,
+      "nonmanifold_edges": 0
+    },
+    "Anterior cruciate ligament.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 1182
+    },
+    "Posterior cruciate ligament.l": {
+      "watertight_oriented": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    "Medial meniscus.l": {
+      "watertight_oriented": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    "Lateral meniscus.l": {
+      "watertight_oriented": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    "Tendon portion \u2014 Long head of biceps brachii.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 61,
+      "nonmanifold_edges": 0
+    },
+    "Tendon portion \u2014 Short head of biceps brachii.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 63,
+      "nonmanifold_edges": 0
+    },
+    "Tendon portion \u2014 Brachialis muscle.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 93,
+      "nonmanifold_edges": 0
+    },
+    "Tendon portion \u2014 Long head of triceps brachii.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 86,
+      "nonmanifold_edges": 0
+    },
+    "Tendon portion \u2014 Rectus femoris muscle.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 60,
+      "nonmanifold_edges": 0
+    },
+    "Tendon portion \u2014 Vastus medialis muscle.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 118,
+      "nonmanifold_edges": 0
+    },
+    "Tendon portion \u2014 Vastus lateralis muscle.l": {
+      "watertight_oriented": false,
+      "boundary_edges": 63,
+      "nonmanifold_edges": 0
+    }
+  },
+  "composite_topology": {
+    "Long head of biceps brachii.l": {
+      "watertight_oriented": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    "Short head of biceps brachii.l": {
+      "watertight_oriented": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    "Brachialis muscle.l": {
+      "watertight_oriented": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    "Long head of triceps brachii.l": {
+      "watertight_oriented": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    "Rectus femoris muscle.l": {
+      "watertight_oriented": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    "Vastus medialis muscle.l": {
+      "watertight_oriented": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    "Vastus lateralis muscle.l": {
+      "watertight_oriented": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0
+    }
+  },
+  "skinning_cpu_check_max_m": 7.145904921345933e-08,
+  "rest_max_coordinate_difference_m": 4.1915999560160344e-08,
+  "limit": "DQS and a fixed-tendon geometric signed-volume constraint are graphical candidates, not material models. Closed oriented topology is necessary but not sufficient for valid volume. Muscle/tendon component seams may open during animation; intersection counts are surface-triangle crossing proxies, not penetration volumes, containment, or injury. Named structures can intentionally meet/overlap. Preset poses not independently validated.",
+  "model_summary": {
+    "LBS": {
+      "muscle_tendon_composite_measurements": 84,
+      "mean_abs_enclosed_signed_volume_error_pct": 3.1100368250503885,
+      "max_abs_enclosed_signed_volume_error_pct": 12.269829326060721
+    },
+    "DQS": {
+      "muscle_tendon_composite_measurements": 84,
+      "mean_abs_enclosed_signed_volume_error_pct": 5.421890993717533,
+      "max_abs_enclosed_signed_volume_error_pct": 25.089434806356902
+    },
+    "LBS_volume": {
+      "muscle_tendon_composite_measurements": 84,
+      "mean_abs_enclosed_signed_volume_error_pct": 7.412470452254165e-08,
+      "max_abs_enclosed_signed_volume_error_pct": 9.129891509473964e-07
+    }
+  },
+  "max_muscle_volume_constraint_displacement_mm": 5.585016797595258,
+  "max_composite_seam_gap_mm": 0.0,
+  "selected_pose_details": [
+    {
+      "motion": "rest",
+      "phase": 0,
+      "muscle_volume_constraint_max_displacement_mm": {
+        "Long head of biceps brachii.l": 1.4653753134218068e-06,
+        "Short head of biceps brachii.l": 0.0,
+        "Brachialis muscle.l": 1.8519310598399807e-06,
+        "Long head of triceps brachii.l": 4.953695275636772e-07,
+        "Rectus femoris muscle.l": 4.5640533078560765e-07,
+        "Vastus medialis muscle.l": 0.0,
+        "Vastus lateralis muscle.l": 6.115812387805594e-07
+      },
+      "composite_seam_gap_mm": {
+        "Long head of biceps brachii.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Short head of biceps brachii.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Brachialis muscle.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Long head of triceps brachii.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Rectus femoris muscle.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Vastus medialis muscle.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Vastus lateralis muscle.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        }
+      },
+      "models": {
+        "LBS": {
+          "signed_volume_change_pct": {
+            "Radius.l": 0.0,
+            "Ulna.l": 0.0,
+            "Femur.l": 0.0,
+            "Tibia.l": 0.0,
+            "Patella.l": 0.0,
+            "Posterior cruciate ligament.l": 2.4176538704345774e-05,
+            "Medial meniscus.l": 4.5927394975997515e-05,
+            "Lateral meniscus.l": 3.5853136637342686e-05,
+            "combined Long head of biceps brachii.l": -4.963233168897574e-06,
+            "combined Short head of biceps brachii.l": -3.639995416193642e-07,
+            "combined Brachialis muscle.l": 6.760827764296096e-06,
+            "combined Long head of triceps brachii.l": 2.06868062679888e-06,
+            "combined Rectus femoris muscle.l": 1.5862786417741859e-06,
+            "combined Vastus medialis muscle.l": -1.8654908728876762e-07,
+            "combined Vastus lateralis muscle.l": -1.0504855096904464e-06
+          },
+          "intersecting_triangle_pairs": {
+            "Humerus.l / Radius.l": 0,
+            "Humerus.l / Ulna.l": 0,
+            "Femur.l / Tibia.l": 0,
+            "Femur.l / Patella.l": 0,
+            "Femur.l / Anterior cruciate ligament.l": 78,
+            "Tibia.l / Anterior cruciate ligament.l": 102,
+            "Femur.l / Medial meniscus.l": 11,
+            "Tibia.l / Medial meniscus.l": 50,
+            "Femur.l / Lateral meniscus.l": 34,
+            "Humerus.l / Brachialis muscle.l": 117,
+            "Humerus.l / Long head of biceps brachii.l": 0,
+            "Femur.l / Vastus medialis muscle.l": 127
+          }
+        },
+        "DQS": {
+          "signed_volume_change_pct": {
+            "Radius.l": 0.0,
+            "Ulna.l": 0.0,
+            "Femur.l": 0.0,
+            "Tibia.l": 0.0,
+            "Patella.l": 0.0,
+            "Posterior cruciate ligament.l": 0.0,
+            "Medial meniscus.l": 0.0,
+            "Lateral meniscus.l": 0.0,
+            "combined Long head of biceps brachii.l": 0.0,
+            "combined Short head of biceps brachii.l": 0.0,
+            "combined Brachialis muscle.l": 0.0,
+            "combined Long head of triceps brachii.l": 0.0,
+            "combined Rectus femoris muscle.l": 0.0,
+            "combined Vastus medialis muscle.l": 0.0,
+            "combined Vastus lateralis muscle.l": 0.0
+          },
+          "intersecting_triangle_pairs": {
+            "Humerus.l / Radius.l": 0,
+            "Humerus.l / Ulna.l": 0,
+            "Femur.l / Tibia.l": 0,
+            "Femur.l / Patella.l": 0,
+            "Femur.l / Anterior cruciate ligament.l": 78,
+            "Tibia.l / Anterior cruciate ligament.l": 102,
+            "Femur.l / Medial meniscus.l": 11,
+            "Tibia.l / Medial meniscus.l": 50,
+            "Femur.l / Lateral meniscus.l": 34,
+            "Humerus.l / Brachialis muscle.l": 117,
+            "Humerus.l / Long head of biceps brachii.l": 0,
+            "Femur.l / Vastus medialis muscle.l": 127
+          }
+        },
+        "LBS_volume": {
+          "signed_volume_change_pct": {
+            "Radius.l": 0.0,
+            "Ulna.l": 0.0,
+            "Femur.l": 0.0,
+            "Tibia.l": 0.0,
+            "Patella.l": 0.0,
+            "Posterior cruciate ligament.l": 2.4176538704345774e-05,
+            "Medial meniscus.l": 4.5927394975997515e-05,
+            "Lateral meniscus.l": 3.5853136637342686e-05,
+            "combined Long head of biceps brachii.l": 4.218847493575595e-12,
+            "combined Short head of biceps brachii.l": -3.639995416193642e-07,
+            "combined Brachialis muscle.l": 5.0182080713057076e-12,
+            "combined Long head of triceps brachii.l": 1.099120794378905e-11,
+            "combined Rectus femoris muscle.l": 2.886579864025407e-13,
+            "combined Vastus medialis muscle.l": -1.8654908728876762e-07,
+            "combined Vastus lateralis muscle.l": 1.9984014443252818e-13
+          },
+          "intersecting_triangle_pairs": {
+            "Humerus.l / Radius.l": 0,
+            "Humerus.l / Ulna.l": 0,
+            "Femur.l / Tibia.l": 0,
+            "Femur.l / Patella.l": 0,
+            "Femur.l / Anterior cruciate ligament.l": 78,
+            "Tibia.l / Anterior cruciate ligament.l": 102,
+            "Femur.l / Medial meniscus.l": 11,
+            "Tibia.l / Medial meniscus.l": 50,
+            "Femur.l / Lateral meniscus.l": 34,
+            "Humerus.l / Brachialis muscle.l": 117,
+            "Humerus.l / Long head of biceps brachii.l": 0,
+            "Femur.l / Vastus medialis muscle.l": 127
+          }
+        }
+      }
+    },
+    {
+      "motion": "curl",
+      "phase": 0.5,
+      "muscle_volume_constraint_max_displacement_mm": {
+        "Long head of biceps brachii.l": 0.2607072806611398,
+        "Short head of biceps brachii.l": 0.028655670578734648,
+        "Brachialis muscle.l": 2.569282968056402,
+        "Long head of triceps brachii.l": 2.803089136110502,
+        "Rectus femoris muscle.l": 4.5640525482276094e-07,
+        "Vastus medialis muscle.l": 0.0,
+        "Vastus lateralis muscle.l": 6.115813355584723e-07
+      },
+      "composite_seam_gap_mm": {
+        "Long head of biceps brachii.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Short head of biceps brachii.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Brachialis muscle.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Long head of triceps brachii.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Rectus femoris muscle.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Vastus medialis muscle.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Vastus lateralis muscle.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        }
+      },
+      "models": {
+        "LBS": {
+          "signed_volume_change_pct": {
+            "Radius.l": 2.879348692808037e-06,
+            "Ulna.l": 2.8793729622833553e-06,
+            "Femur.l": 8.881784197001252e-14,
+            "Tibia.l": 4.218847493575595e-13,
+            "Patella.l": 0.0,
+            "Posterior cruciate ligament.l": 2.4176451285384815e-05,
+            "Medial meniscus.l": 4.592739697439896e-05,
+            "Lateral meniscus.l": 3.585315968557268e-05,
+            "combined Long head of biceps brachii.l": -0.8809282064496715,
+            "combined Short head of biceps brachii.l": -0.09403962513160335,
+            "combined Brachialis muscle.l": -9.451088277854257,
+            "combined Long head of triceps brachii.l": -6.3477645074844435,
+            "combined Rectus femoris muscle.l": 1.58627837532066e-06,
+            "combined Vastus medialis muscle.l": -1.8654914279991885e-07,
+            "combined Vastus lateralis muscle.l": -1.0504856984283606e-06
+          },
+          "intersecting_triangle_pairs": {
+            "Humerus.l / Radius.l": 58,
+            "Humerus.l / Ulna.l": 187,
+            "Femur.l / Tibia.l": 0,
+            "Femur.l / Patella.l": 0,
+            "Femur.l / Anterior cruciate ligament.l": 78,
+            "Tibia.l / Anterior cruciate ligament.l": 102,
+            "Femur.l / Medial meniscus.l": 11,
+            "Tibia.l / Medial meniscus.l": 50,
+            "Femur.l / Lateral meniscus.l": 34,
+            "Humerus.l / Brachialis muscle.l": 270,
+            "Humerus.l / Long head of biceps brachii.l": 0,
+            "Femur.l / Vastus medialis muscle.l": 127
+          }
+        },
+        "DQS": {
+          "signed_volume_change_pct": {
+            "Radius.l": 1.0680345496894006e-11,
+            "Ulna.l": 2.6423307986078726e-12,
+            "Femur.l": 6.661338147750939e-14,
+            "Tibia.l": 1.7763568394002505e-13,
+            "Patella.l": -2.3314683517128287e-13,
+            "Posterior cruciate ligament.l": 3.2240876635114546e-11,
+            "Medial meniscus.l": 1.8474111129762605e-11,
+            "Lateral meniscus.l": 1.2811973704174306e-11,
+            "combined Long head of biceps brachii.l": -0.9330917572766606,
+            "combined Short head of biceps brachii.l": 6.598498212149373,
+            "combined Brachialis muscle.l": 6.9325087202373625,
+            "combined Long head of triceps brachii.l": -7.505263387772021,
+            "combined Rectus femoris muscle.l": -8.992806499463768e-13,
+            "combined Vastus medialis muscle.l": 4.440892098500626e-14,
+            "combined Vastus lateralis muscle.l": 1.3322676295501878e-13
+          },
+          "intersecting_triangle_pairs": {
+            "Humerus.l / Radius.l": 58,
+            "Humerus.l / Ulna.l": 187,
+            "Femur.l / Tibia.l": 0,
+            "Femur.l / Patella.l": 0,
+            "Femur.l / Anterior cruciate ligament.l": 78,
+            "Tibia.l / Anterior cruciate ligament.l": 102,
+            "Femur.l / Medial meniscus.l": 11,
+            "Tibia.l / Medial meniscus.l": 50,
+            "Femur.l / Lateral meniscus.l": 34,
+            "Humerus.l / Brachialis muscle.l": 214,
+            "Humerus.l / Long head of biceps brachii.l": 0,
+            "Femur.l / Vastus medialis muscle.l": 127
+          }
+        },
+        "LBS_volume": {
+          "signed_volume_change_pct": {
+            "Radius.l": 2.879348692808037e-06,
+            "Ulna.l": 2.8793729622833553e-06,
+            "Femur.l": 8.881784197001252e-14,
+            "Tibia.l": 4.218847493575595e-13,
+            "Patella.l": 0.0,
+            "Posterior cruciate ligament.l": 2.4176451285384815e-05,
+            "Medial meniscus.l": 4.592739697439896e-05,
+            "Lateral meniscus.l": 3.585315968557268e-05,
+            "combined Long head of biceps brachii.l": 7.835221360608102e-09,
+            "combined Short head of biceps brachii.l": -4.884981308350689e-13,
+            "combined Brachialis muscle.l": -2.7755575615628914e-12,
+            "combined Long head of triceps brachii.l": 1.5543122344752192e-12,
+            "combined Rectus femoris muscle.l": 1.0436096431476471e-12,
+            "combined Vastus medialis muscle.l": -1.8654914279991885e-07,
+            "combined Vastus lateralis muscle.l": 1.3322676295501878e-13
+          },
+          "intersecting_triangle_pairs": {
+            "Humerus.l / Radius.l": 58,
+            "Humerus.l / Ulna.l": 187,
+            "Femur.l / Tibia.l": 0,
+            "Femur.l / Patella.l": 0,
+            "Femur.l / Anterior cruciate ligament.l": 78,
+            "Tibia.l / Anterior cruciate ligament.l": 102,
+            "Femur.l / Medial meniscus.l": 11,
+            "Tibia.l / Medial meniscus.l": 50,
+            "Femur.l / Lateral meniscus.l": 34,
+            "Humerus.l / Brachialis muscle.l": 349,
+            "Humerus.l / Long head of biceps brachii.l": 0,
+            "Femur.l / Vastus medialis muscle.l": 127
+          }
+        }
+      }
+    },
+    {
+      "motion": "squat",
+      "phase": 0.5,
+      "muscle_volume_constraint_max_displacement_mm": {
+        "Long head of biceps brachii.l": 1.1119354576997724,
+        "Short head of biceps brachii.l": 0.8669443778392147,
+        "Brachialis muscle.l": 1.037312016649134,
+        "Long head of triceps brachii.l": 1.1752323495955717,
+        "Rectus femoris muscle.l": 0.14686823109380692,
+        "Vastus medialis muscle.l": 4.384312962736529,
+        "Vastus lateralis muscle.l": 3.521878851394278
+      },
+      "composite_seam_gap_mm": {
+        "Long head of biceps brachii.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Short head of biceps brachii.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Brachialis muscle.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Long head of triceps brachii.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Rectus femoris muscle.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Vastus medialis muscle.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        },
+        "Vastus lateralis muscle.l": {
+          "LBS": 0.0,
+          "DQS": 0.0,
+          "LBS_volume": 0.0
+        }
+      },
+      "models": {
+        "LBS": {
+          "signed_volume_change_pct": {
+            "Radius.l": -2.944891108747072e-07,
+            "Ulna.l": -2.9452551508768465e-07,
+            "Femur.l": -1.967301832550561e-06,
+            "Tibia.l": 1.5358866178871722e-06,
+            "Patella.l": 1.535891525072941e-06,
+            "Posterior cruciate ligament.l": -71.28591320559303,
+            "Medial meniscus.l": -63.08606125298037,
+            "Lateral meniscus.l": -48.738632614704294,
+            "combined Long head of biceps brachii.l": -3.8389809123743346,
+            "combined Short head of biceps brachii.l": -2.7858105341684203,
+            "combined Brachialis muscle.l": -3.959420982548245,
+            "combined Long head of triceps brachii.l": 3.3564748793736943,
+            "combined Rectus femoris muscle.l": -0.5218381965185204,
+            "combined Vastus medialis muscle.l": 11.25029521705294,
+            "combined Vastus lateralis muscle.l": 6.536802079450332
+          },
+          "intersecting_triangle_pairs": {
+            "Humerus.l / Radius.l": 0,
+            "Humerus.l / Ulna.l": 0,
+            "Femur.l / Tibia.l": 230,
+            "Femur.l / Patella.l": 0,
+            "Femur.l / Anterior cruciate ligament.l": 60,
+            "Tibia.l / Anterior cruciate ligament.l": 250,
+            "Femur.l / Medial meniscus.l": 22,
+            "Tibia.l / Medial meniscus.l": 52,
+            "Femur.l / Lateral meniscus.l": 51,
+            "Humerus.l / Brachialis muscle.l": 260,
+            "Humerus.l / Long head of biceps brachii.l": 0,
+            "Femur.l / Vastus medialis muscle.l": 93
+          }
+        },
+        "DQS": {
+          "signed_volume_change_pct": {
+            "Radius.l": -1.1191048088221578e-11,
+            "Ulna.l": 1.4122036873231991e-11,
+            "Femur.l": 1.9761969838327786e-12,
+            "Tibia.l": 1.2434497875801753e-12,
+            "Patella.l": 2.5579538487363607e-11,
+            "Posterior cruciate ligament.l": -41.61318531321563,
+            "Medial meniscus.l": -26.1977762769398,
+            "Lateral meniscus.l": -2.804215077010108,
+            "combined Long head of biceps brachii.l": -6.3330951142823055,
+            "combined Short head of biceps brachii.l": -5.985836117020504,
+            "combined Brachialis muscle.l": 0.13190058221095313,
+            "combined Long head of triceps brachii.l": 25.089434806356902,
+            "combined Rectus femoris muscle.l": 5.42715684763122,
+            "combined Vastus medialis muscle.l": 22.195187831837803,
+            "combined Vastus lateralis muscle.l": 10.90324610683695
+          },
+          "intersecting_triangle_pairs": {
+            "Humerus.l / Radius.l": 0,
+            "Humerus.l / Ulna.l": 0,
+            "Femur.l / Tibia.l": 230,
+            "Femur.l / Patella.l": 0,
+            "Femur.l / Anterior cruciate ligament.l": 70,
+            "Tibia.l / Anterior cruciate ligament.l": 216,
+            "Femur.l / Medial meniscus.l": 81,
+            "Tibia.l / Medial meniscus.l": 54,
+            "Femur.l / Lateral meniscus.l": 44,
+            "Humerus.l / Brachialis muscle.l": 241,
+            "Humerus.l / Long head of biceps brachii.l": 0,
+            "Femur.l / Vastus medialis muscle.l": 39
+          }
+        },
+        "LBS_volume": {
+          "signed_volume_change_pct": {
+            "Radius.l": -2.944891108747072e-07,
+            "Ulna.l": -2.9452551508768465e-07,
+            "Femur.l": -1.967301832550561e-06,
+            "Tibia.l": 1.5358866178871722e-06,
+            "Patella.l": 1.535891525072941e-06,
+            "Posterior cruciate ligament.l": -71.28591320559303,
+            "Medial meniscus.l": -63.08606125298037,
+            "Lateral meniscus.l": -48.738632614704294,
+            "combined Long head of biceps brachii.l": -1.1479706074624119e-11,
+            "combined Short head of biceps brachii.l": 8.478706625680843e-08,
+            "combined Brachialis muscle.l": -9.117780974676748e-08,
+            "combined Long head of triceps brachii.l": -1.5812906539736105e-09,
+            "combined Rectus femoris muscle.l": 2.0101698083863084e-10,
+            "combined Vastus medialis muscle.l": -7.549516567451064e-13,
+            "combined Vastus lateralis muscle.l": -4.773959005888173e-13
+          },
+          "intersecting_triangle_pairs": {
+            "Humerus.l / Radius.l": 0,
+            "Humerus.l / Ulna.l": 0,
+            "Femur.l / Tibia.l": 230,
+            "Femur.l / Patella.l": 0,
+            "Femur.l / Anterior cruciate ligament.l": 60,
+            "Tibia.l / Anterior cruciate ligament.l": 250,
+            "Femur.l / Medial meniscus.l": 22,
+            "Tibia.l / Medial meniscus.l": 52,
+            "Femur.l / Lateral meniscus.l": 51,
+            "Humerus.l / Brachialis muscle.l": 350,
+            "Humerus.l / Long head of biceps brachii.l": 6,
+            "Femur.l / Vastus medialis muscle.l": 70
+          }
+        }
+      }
+    }
+  ],
+  "per_pose_collision_counts": [
+    {
+      "motion": "rest",
+      "phase": 0,
+      "models": {
+        "LBS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 117,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        },
+        "DQS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 117,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        },
+        "LBS_volume": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 117,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        }
+      }
+    },
+    {
+      "motion": "curl",
+      "phase": 0,
+      "models": {
+        "LBS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 61,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 200,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        },
+        "DQS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 61,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 219,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        },
+        "LBS_volume": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 61,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 295,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        }
+      }
+    },
+    {
+      "motion": "curl",
+      "phase": 0.1,
+      "models": {
+        "LBS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 46,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 245,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        },
+        "DQS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 46,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 239,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        },
+        "LBS_volume": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 46,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 347,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        }
+      }
+    },
+    {
+      "motion": "curl",
+      "phase": 0.2,
+      "models": {
+        "LBS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 290,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        },
+        "DQS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 239,
+          "Humerus.l / Long head of biceps brachii.l": 3,
+          "Femur.l / Vastus medialis muscle.l": 127
+        },
+        "LBS_volume": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 388,
+          "Humerus.l / Long head of biceps brachii.l": 21,
+          "Femur.l / Vastus medialis muscle.l": 127
+        }
+      }
+    },
+    {
+      "motion": "curl",
+      "phase": 0.3,
+      "models": {
+        "LBS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 285,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        },
+        "DQS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 249,
+          "Humerus.l / Long head of biceps brachii.l": 3,
+          "Femur.l / Vastus medialis muscle.l": 127
+        },
+        "LBS_volume": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 383,
+          "Humerus.l / Long head of biceps brachii.l": 14,
+          "Femur.l / Vastus medialis muscle.l": 127
+        }
+      }
+    },
+    {
+      "motion": "curl",
+      "phase": 0.4,
+      "models": {
+        "LBS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 274,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        },
+        "DQS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 305,
+          "Humerus.l / Long head of biceps brachii.l": 11,
+          "Femur.l / Vastus medialis muscle.l": 127
+        },
+        "LBS_volume": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 368,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        }
+      }
+    },
+    {
+      "motion": "curl",
+      "phase": 0.5,
+      "models": {
+        "LBS": {
+          "Humerus.l / Radius.l": 58,
+          "Humerus.l / Ulna.l": 187,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 270,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        },
+        "DQS": {
+          "Humerus.l / Radius.l": 58,
+          "Humerus.l / Ulna.l": 187,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 214,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        },
+        "LBS_volume": {
+          "Humerus.l / Radius.l": 58,
+          "Humerus.l / Ulna.l": 187,
+          "Femur.l / Tibia.l": 0,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 102,
+          "Femur.l / Medial meniscus.l": 11,
+          "Tibia.l / Medial meniscus.l": 50,
+          "Femur.l / Lateral meniscus.l": 34,
+          "Humerus.l / Brachialis muscle.l": 349,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 127
+        }
+      }
+    },
+    {
+      "motion": "squat",
+      "phase": 0,
+      "models": {
+        "LBS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 39,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 82,
+          "Tibia.l / Anterior cruciate ligament.l": 106,
+          "Femur.l / Medial meniscus.l": 79,
+          "Tibia.l / Medial meniscus.l": 95,
+          "Femur.l / Lateral meniscus.l": 0,
+          "Humerus.l / Brachialis muscle.l": 260,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 135
+        },
+        "DQS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 39,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 82,
+          "Tibia.l / Anterior cruciate ligament.l": 106,
+          "Femur.l / Medial meniscus.l": 79,
+          "Tibia.l / Medial meniscus.l": 102,
+          "Femur.l / Lateral meniscus.l": 0,
+          "Humerus.l / Brachialis muscle.l": 241,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 135
+        },
+        "LBS_volume": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 39,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 82,
+          "Tibia.l / Anterior cruciate ligament.l": 106,
+          "Femur.l / Medial meniscus.l": 79,
+          "Tibia.l / Medial meniscus.l": 95,
+          "Femur.l / Lateral meniscus.l": 0,
+          "Humerus.l / Brachialis muscle.l": 350,
+          "Humerus.l / Long head of biceps brachii.l": 6,
+          "Femur.l / Vastus medialis muscle.l": 137
+        }
+      }
+    },
+    {
+      "motion": "squat",
+      "phase": 0.1,
+      "models": {
+        "LBS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 45,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 114,
+          "Femur.l / Medial meniscus.l": 108,
+          "Tibia.l / Medial meniscus.l": 148,
+          "Femur.l / Lateral meniscus.l": 0,
+          "Humerus.l / Brachialis muscle.l": 260,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 96
+        },
+        "DQS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 45,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 114,
+          "Femur.l / Medial meniscus.l": 108,
+          "Tibia.l / Medial meniscus.l": 148,
+          "Femur.l / Lateral meniscus.l": 0,
+          "Humerus.l / Brachialis muscle.l": 241,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 97
+        },
+        "LBS_volume": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 45,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 78,
+          "Tibia.l / Anterior cruciate ligament.l": 114,
+          "Femur.l / Medial meniscus.l": 108,
+          "Tibia.l / Medial meniscus.l": 148,
+          "Femur.l / Lateral meniscus.l": 0,
+          "Humerus.l / Brachialis muscle.l": 350,
+          "Humerus.l / Long head of biceps brachii.l": 6,
+          "Femur.l / Vastus medialis muscle.l": 96
+        }
+      }
+    },
+    {
+      "motion": "squat",
+      "phase": 0.2,
+      "models": {
+        "LBS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 79,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 80,
+          "Tibia.l / Anterior cruciate ligament.l": 202,
+          "Femur.l / Medial meniscus.l": 127,
+          "Tibia.l / Medial meniscus.l": 116,
+          "Femur.l / Lateral meniscus.l": 70,
+          "Humerus.l / Brachialis muscle.l": 260,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 64
+        },
+        "DQS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 79,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 76,
+          "Tibia.l / Anterior cruciate ligament.l": 232,
+          "Femur.l / Medial meniscus.l": 117,
+          "Tibia.l / Medial meniscus.l": 119,
+          "Femur.l / Lateral meniscus.l": 60,
+          "Humerus.l / Brachialis muscle.l": 241,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 64
+        },
+        "LBS_volume": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 79,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 80,
+          "Tibia.l / Anterior cruciate ligament.l": 202,
+          "Femur.l / Medial meniscus.l": 127,
+          "Tibia.l / Medial meniscus.l": 116,
+          "Femur.l / Lateral meniscus.l": 70,
+          "Humerus.l / Brachialis muscle.l": 350,
+          "Humerus.l / Long head of biceps brachii.l": 6,
+          "Femur.l / Vastus medialis muscle.l": 64
+        }
+      }
+    },
+    {
+      "motion": "squat",
+      "phase": 0.3,
+      "models": {
+        "LBS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 182,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 74,
+          "Tibia.l / Anterior cruciate ligament.l": 274,
+          "Femur.l / Medial meniscus.l": 94,
+          "Tibia.l / Medial meniscus.l": 92,
+          "Femur.l / Lateral meniscus.l": 96,
+          "Humerus.l / Brachialis muscle.l": 260,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 66
+        },
+        "DQS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 182,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 68,
+          "Tibia.l / Anterior cruciate ligament.l": 256,
+          "Femur.l / Medial meniscus.l": 99,
+          "Tibia.l / Medial meniscus.l": 77,
+          "Femur.l / Lateral meniscus.l": 89,
+          "Humerus.l / Brachialis muscle.l": 241,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 54
+        },
+        "LBS_volume": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 182,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 74,
+          "Tibia.l / Anterior cruciate ligament.l": 274,
+          "Femur.l / Medial meniscus.l": 94,
+          "Tibia.l / Medial meniscus.l": 92,
+          "Femur.l / Lateral meniscus.l": 96,
+          "Humerus.l / Brachialis muscle.l": 350,
+          "Humerus.l / Long head of biceps brachii.l": 6,
+          "Femur.l / Vastus medialis muscle.l": 59
+        }
+      }
+    },
+    {
+      "motion": "squat",
+      "phase": 0.4,
+      "models": {
+        "LBS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 228,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 56,
+          "Tibia.l / Anterior cruciate ligament.l": 274,
+          "Femur.l / Medial meniscus.l": 16,
+          "Tibia.l / Medial meniscus.l": 60,
+          "Femur.l / Lateral meniscus.l": 50,
+          "Humerus.l / Brachialis muscle.l": 260,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 82
+        },
+        "DQS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 228,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 68,
+          "Tibia.l / Anterior cruciate ligament.l": 212,
+          "Femur.l / Medial meniscus.l": 81,
+          "Tibia.l / Medial meniscus.l": 55,
+          "Femur.l / Lateral meniscus.l": 68,
+          "Humerus.l / Brachialis muscle.l": 241,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 39
+        },
+        "LBS_volume": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 228,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 56,
+          "Tibia.l / Anterior cruciate ligament.l": 274,
+          "Femur.l / Medial meniscus.l": 16,
+          "Tibia.l / Medial meniscus.l": 60,
+          "Femur.l / Lateral meniscus.l": 50,
+          "Humerus.l / Brachialis muscle.l": 350,
+          "Humerus.l / Long head of biceps brachii.l": 6,
+          "Femur.l / Vastus medialis muscle.l": 65
+        }
+      }
+    },
+    {
+      "motion": "squat",
+      "phase": 0.5,
+      "models": {
+        "LBS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 230,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 60,
+          "Tibia.l / Anterior cruciate ligament.l": 250,
+          "Femur.l / Medial meniscus.l": 22,
+          "Tibia.l / Medial meniscus.l": 52,
+          "Femur.l / Lateral meniscus.l": 51,
+          "Humerus.l / Brachialis muscle.l": 260,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 93
+        },
+        "DQS": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 230,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 70,
+          "Tibia.l / Anterior cruciate ligament.l": 216,
+          "Femur.l / Medial meniscus.l": 81,
+          "Tibia.l / Medial meniscus.l": 54,
+          "Femur.l / Lateral meniscus.l": 44,
+          "Humerus.l / Brachialis muscle.l": 241,
+          "Humerus.l / Long head of biceps brachii.l": 0,
+          "Femur.l / Vastus medialis muscle.l": 39
+        },
+        "LBS_volume": {
+          "Humerus.l / Radius.l": 0,
+          "Humerus.l / Ulna.l": 0,
+          "Femur.l / Tibia.l": 230,
+          "Femur.l / Patella.l": 0,
+          "Femur.l / Anterior cruciate ligament.l": 60,
+          "Tibia.l / Anterior cruciate ligament.l": 250,
+          "Femur.l / Medial meniscus.l": 22,
+          "Tibia.l / Medial meniscus.l": 52,
+          "Femur.l / Lateral meniscus.l": 51,
+          "Humerus.l / Brachialis muscle.l": 350,
+          "Humerus.l / Long head of biceps brachii.l": 6,
+          "Femur.l / Vastus medialis muscle.l": 70
+        }
+      }
+    }
+  ]
+}
