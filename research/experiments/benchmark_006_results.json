@@ -1,0 +1,220 @@
+{
+  "dataset": "10.5281/zenodo.13305826",
+  "exercise": "unweighted rehabilitation squat",
+  "participants": 9,
+  "repetitions": 191,
+  "class_counts": {
+    "1": 130,
+    "0": 61
+  },
+  "excluded_mocap_error": 4,
+  "primary_one_based_inclusive": {
+    "depth_only": {
+      "accuracy": 0.6701570680628273,
+      "balanced_accuracy": 0.6924337957124842,
+      "auc": 0.7518284993694829,
+      "confusion_matrix_actual_rows_predicted_cols_0_1": [
+        [
+          46,
+          15
+        ],
+        [
+          48,
+          82
+        ]
+      ],
+      "incorrect_labeled_correct": 15,
+      "incorrect_count": 61,
+      "abstention_sweep": [
+        {
+          "accept_score": 0.5,
+          "decisions": 191,
+          "coverage": 1.0,
+          "accepted_correct": 82,
+          "accepted_incorrect": 15,
+          "abstained": 0
+        },
+        {
+          "accept_score": 0.8,
+          "decisions": 59,
+          "coverage": 0.3089005235602094,
+          "accepted_correct": 40,
+          "accepted_incorrect": 5,
+          "abstained": 132
+        },
+        {
+          "accept_score": 0.9,
+          "decisions": 19,
+          "coverage": 0.09947643979057591,
+          "accepted_correct": 17,
+          "accepted_incorrect": 2,
+          "abstained": 172
+        },
+        {
+          "accept_score": 0.95,
+          "decisions": 11,
+          "coverage": 0.05759162303664921,
+          "accepted_correct": 11,
+          "accepted_incorrect": 0,
+          "abstained": 180
+        }
+      ]
+    },
+    "six_kinematic_features": {
+      "accuracy": 0.7329842931937173,
+      "balanced_accuracy": 0.7342370744010088,
+      "auc": 0.8332912988650694,
+      "confusion_matrix_actual_rows_predicted_cols_0_1": [
+        [
+          45,
+          16
+        ],
+        [
+          35,
+          95
+        ]
+      ],
+      "incorrect_labeled_correct": 16,
+      "incorrect_count": 61,
+      "abstention_sweep": [
+        {
+          "accept_score": 0.5,
+          "decisions": 191,
+          "coverage": 1.0,
+          "accepted_correct": 95,
+          "accepted_incorrect": 16,
+          "abstained": 0
+        },
+        {
+          "accept_score": 0.8,
+          "decisions": 111,
+          "coverage": 0.581151832460733,
+          "accepted_correct": 74,
+          "accepted_incorrect": 4,
+          "abstained": 80
+        },
+        {
+          "accept_score": 0.9,
+          "decisions": 76,
+          "coverage": 0.39790575916230364,
+          "accepted_correct": 56,
+          "accepted_incorrect": 3,
+          "abstained": 115
+        },
+        {
+          "accept_score": 0.95,
+          "decisions": 48,
+          "coverage": 0.2513089005235602,
+          "accepted_correct": 33,
+          "accepted_incorrect": 2,
+          "abstained": 143
+        }
+      ]
+    }
+  },
+  "alternate_zero_based_inclusive": {
+    "depth_only": {
+      "accuracy": 0.6701570680628273,
+      "balanced_accuracy": 0.6924337957124842,
+      "auc": 0.7518284993694829,
+      "confusion_matrix_actual_rows_predicted_cols_0_1": [
+        [
+          46,
+          15
+        ],
+        [
+          48,
+          82
+        ]
+      ],
+      "incorrect_labeled_correct": 15,
+      "incorrect_count": 61,
+      "abstention_sweep": [
+        {
+          "accept_score": 0.5,
+          "decisions": 191,
+          "coverage": 1.0,
+          "accepted_correct": 82,
+          "accepted_incorrect": 15,
+          "abstained": 0
+        },
+        {
+          "accept_score": 0.8,
+          "decisions": 59,
+          "coverage": 0.3089005235602094,
+          "accepted_correct": 40,
+          "accepted_incorrect": 5,
+          "abstained": 132
+        },
+        {
+          "accept_score": 0.9,
+          "decisions": 19,
+          "coverage": 0.09947643979057591,
+          "accepted_correct": 17,
+          "accepted_incorrect": 2,
+          "abstained": 172
+        },
+        {
+          "accept_score": 0.95,
+          "decisions": 11,
+          "coverage": 0.05759162303664921,
+          "accepted_correct": 11,
+          "accepted_incorrect": 0,
+          "abstained": 180
+        }
+      ]
+    },
+    "six_kinematic_features": {
+      "accuracy": 0.7486910994764397,
+      "balanced_accuracy": 0.7457755359394704,
+      "auc": 0.8360655737704918,
+      "confusion_matrix_actual_rows_predicted_cols_0_1": [
+        [
+          45,
+          16
+        ],
+        [
+          32,
+          98
+        ]
+      ],
+      "incorrect_labeled_correct": 16,
+      "incorrect_count": 61,
+      "abstention_sweep": [
+        {
+          "accept_score": 0.5,
+          "decisions": 191,
+          "coverage": 1.0,
+          "accepted_correct": 98,
+          "accepted_incorrect": 16,
+          "abstained": 0
+        },
+        {
+          "accept_score": 0.8,
+          "decisions": 110,
+          "coverage": 0.5759162303664922,
+          "accepted_correct": 73,
+          "accepted_incorrect": 4,
+          "abstained": 81
+        },
+        {
+          "accept_score": 0.9,
+          "decisions": 75,
+          "coverage": 0.39267015706806285,
+          "accepted_correct": 55,
+          "accepted_incorrect": 3,
+          "abstained": 116
+        },
+        {
+          "accept_score": 0.95,
+          "decisions": 47,
+          "coverage": 0.24607329842931938,
+          "accepted_correct": 32,
+          "accepted_incorrect": 2,
+          "abstained": 144
+        }
+      ]
+    }
+  },
+  "limitation": "Exploratory subject-held-out discrimination of binary source labels; no independent review of app animations, fault labels, injury inference, or commercial deployment. No tuning, weights or raw trajectories exported. Small sample and single dataset."
+}
