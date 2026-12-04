@@ -1,0 +1,1507 @@
+{
+  "source": "10.5281/zenodo.13305826",
+  "subjects": 9,
+  "repetitions": 191,
+  "frames": 18940,
+  "keyframe_count": 6507,
+  "rig_sha256": "b7d2c89fbb6f8e6d9b08da69c34bad7eb7dc2dfa1cfad84beb8405ed60dee4ce",
+  "solver_sha256": "8b8d15e7e7c2ffa2a66b38e6cb4c38fab8fe76b0621b0cd1d05fab0dfeb87db0",
+  "all": {
+    "translated": {
+      "ankle_trajectory_error_mm": {
+        "mean": 8.648466585646638,
+        "p95": 24.78767140863912,
+        "max": 50.028912113079706
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.12220890819135588,
+        "p95": 0.43725200883929455,
+        "max": 10.693750736142146
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 3.422699176761504e-14,
+        "p95": 1.1102230246251565e-13,
+        "max": 2.220446049250313e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 8.625433224119389,
+        "p95": 24.760982071261203,
+        "max": 49.46881232856
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 5.914645429482145,
+        "p95": 16.823167016441957,
+        "max": 45.043921573540196
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.13977082075655023,
+        "p95": 0.5644412155014448,
+        "max": 25.876904962648982,
+        "valid_count": 37028
+      }
+    },
+    "ik_unbounded": {
+      "ankle_trajectory_error_mm": {
+        "mean": 0.26331314543454415,
+        "p95": 1.0263019875546024,
+        "max": 28.63423599030737
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.949826331687758,
+        "p95": 2.813749375559472,
+        "max": 28.410559961200676
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 5.910296304930991e-14,
+        "p95": 2.220446049250313e-13,
+        "max": 1.942890293094024e-12
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 0.013786042516609347,
+        "p95": 1.3877787807814457e-13,
+        "max": 25.51095369680084
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.9440173088625367,
+        "p95": 2.7753625105909605,
+        "max": 28.410559961200704
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 5.795467548901974,
+        "p95": 13.850458416794522,
+        "max": 96.24942217242916
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.678163931900946,
+        "p95": 1.8664572628162799,
+        "max": 22.653752305706092,
+        "valid_count": 36633
+      },
+      "degenerate_bend_plane_count": 0
+    },
+    "ik_0deg": {
+      "ankle_trajectory_error_mm": {
+        "mean": 2.722180105342822,
+        "p95": 7.7170086671769,
+        "max": 29.273376434296825
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.12285003774848895,
+        "p95": 0.44075470431768654,
+        "max": 10.69899756742895
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 5.909856670681536e-14,
+        "p95": 2.220446049250313e-13,
+        "max": 5.551115123125783e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 2.658034454005145,
+        "p95": 7.670536007790921,
+        "max": 28.75535251838899
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.0031138638052736326,
+        "p95": 0.013730631885157144,
+        "max": 0.8236650136748893
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 5.433769353131697,
+        "p95": 14.723005901445058,
+        "max": 44.03006180308939
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.6815196279779494,
+        "p95": 1.8742104110957696,
+        "max": 22.653752305706107,
+        "valid_count": 37028
+      },
+      "source_angle_bound_violation_deg": {
+        "mean": 6.888192351365015e-14,
+        "p95": 2.717825964282383e-13,
+        "max": 1.2608469823760515e-11
+      },
+      "degenerate_bend_plane_count": 0
+    },
+    "ik_2deg": {
+      "ankle_trajectory_error_mm": {
+        "mean": 0.5698084526661827,
+        "p95": 1.7264099184005415,
+        "max": 28.63423599030737
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.7816568575503794,
+        "p95": 1.9999999999999716,
+        "max": 11.86880019697082
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 5.649666467378742e-14,
+        "p95": 1.6653345369377348e-13,
+        "max": 9.43689570931383e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 0.3327898386842544,
+        "p95": 0.7806116654030252,
+        "max": 27.633328930966922
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.7757774251742054,
+        "p95": 1.999999999999872,
+        "max": 2.6267259253327766
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 5.481744097719361,
+        "p95": 13.053526270031485,
+        "max": 43.34127054948966
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.6797979160195261,
+        "p95": 1.8718619091798137,
+        "max": 22.653752305706107,
+        "valid_count": 36750
+      },
+      "source_angle_bound_violation_deg": {
+        "mean": 6.4373239813883466e-15,
+        "p95": 0.0,
+        "max": 1.1220357976071682e-11
+      },
+      "degenerate_bend_plane_count": 0
+    },
+    "ik_5deg": {
+      "ankle_trajectory_error_mm": {
+        "mean": 0.33518667855160256,
+        "p95": 1.0942189809497644,
+        "max": 28.63423599030737
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.8927837735540529,
+        "p95": 2.813749375559402,
+        "max": 11.86880019697082
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 5.621163513539038e-14,
+        "p95": 1.6653345369377348e-13,
+        "max": 1.2212453270876722e-12
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 0.08707174310226451,
+        "p95": 1.8268538834391856e-13,
+        "max": 26.394647536987094
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.8869747507288318,
+        "p95": 2.775362510591023,
+        "max": 5.036575653038645
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 5.649271996997669,
+        "p95": 13.83984843265663,
+        "max": 44.353732133626515
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.6792614872630125,
+        "p95": 1.870523472953052,
+        "max": 22.653752305706107,
+        "valid_count": 36662
+      },
+      "source_angle_bound_violation_deg": {
+        "mean": 3.0589399369719653e-15,
+        "p95": 0.0,
+        "max": 1.3146816968401254e-11
+      },
+      "degenerate_bend_plane_count": 0
+    },
+    "ik_0deg_plane": {
+      "ankle_trajectory_error_mm": {
+        "mean": 2.722180105342822,
+        "p95": 7.7170086671769,
+        "max": 29.273376434296825
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.12285003774848831,
+        "p95": 0.44075470431771385,
+        "max": 10.698997567428979
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 4.841618716879387e-14,
+        "p95": 1.6653345369377348e-13,
+        "max": 5.551115123125783e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 2.658034454005145,
+        "p95": 7.670536007790921,
+        "max": 28.75535251838899
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.003113863805274235,
+        "p95": 0.0137306318851575,
+        "max": 0.8236650136748893
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 4.562134507533168,
+        "p95": 11.982717506768575,
+        "max": 49.96268578582541
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.441252240992998,
+        "p95": 1.4269999901495285,
+        "max": 26.17270696045158,
+        "valid_count": 37028
+      },
+      "source_angle_bound_violation_deg": {
+        "mean": 6.900455216029829e-14,
+        "p95": 2.717825964282383e-13,
+        "max": 1.2608469823760515e-11
+      },
+      "degenerate_bend_plane_count": 0
+    },
+    "ik_2deg_plane": {
+      "ankle_trajectory_error_mm": {
+        "mean": 0.5698084526661827,
+        "p95": 1.7264099184005415,
+        "max": 28.63423599030737
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.78165685755038,
+        "p95": 1.9999999999999787,
+        "max": 11.868800196970799
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 4.7399166605053295e-14,
+        "p95": 1.6653345369377348e-13,
+        "max": 9.43689570931383e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 0.3327898386842544,
+        "p95": 0.7806116654030252,
+        "max": 27.633328930966922
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.7757774251742064,
+        "p95": 1.999999999999872,
+        "max": 2.6267259253327766
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 4.493307682255191,
+        "p95": 10.779510648541256,
+        "max": 49.0034766498884
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.44013967035830864,
+        "p95": 1.4237032958412617,
+        "max": 26.17270696045158,
+        "valid_count": 36750
+      },
+      "source_angle_bound_violation_deg": {
+        "mean": 6.547232543752242e-15,
+        "p95": 0.0,
+        "max": 1.1220357976071682e-11
+      },
+      "degenerate_bend_plane_count": 0
+    }
+  },
+  "keyframes": {
+    "translated": {
+      "ankle_trajectory_error_mm": {
+        "mean": 8.385488471116135,
+        "p95": 24.59741891101966,
+        "max": 49.46881232856
+      },
+      "knee_angle_error_deg": {
+        "mean": 2.4352354738211684e-14,
+        "p95": 7.105427357601002e-14,
+        "max": 2.2924440123972545e-12
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 3.413462330783316e-14,
+        "p95": 1.1102230246251565e-13,
+        "max": 2.220446049250313e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 8.385488471116135,
+        "p95": 24.59741891101966,
+        "max": 49.46881232856
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 5.631111346044208,
+        "p95": 16.603144351965465,
+        "max": 39.62109836381524
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 1.5048361196327255e-07,
+        "p95": 8.537736462515939e-07,
+        "max": 1.4787793334710982e-06,
+        "valid_count": 12686
+      }
+    },
+    "ik_unbounded": {
+      "ankle_trajectory_error_mm": {
+        "mean": 0.016113565549932037,
+        "p95": 1.3877787807814457e-13,
+        "max": 25.510953696800836
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.9549351499897174,
+        "p95": 2.8793567162804954,
+        "max": 28.410559961200676
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 5.946099955153943e-14,
+        "p95": 2.220446049250313e-13,
+        "max": 1.942890293094024e-12
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 0.016113565549930504,
+        "p95": 1.3877787807814457e-13,
+        "max": 25.51095369680084
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.9549351499897155,
+        "p95": 2.879356716280472,
+        "max": 28.410559961200704
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 5.681343910572589,
+        "p95": 13.862452252715526,
+        "max": 96.24942217242916
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.6012017890446048,
+        "p95": 1.7883303252953187,
+        "max": 20.92091841351827,
+        "valid_count": 12519
+      },
+      "degenerate_bend_plane_count": 0
+    },
+    "ik_0deg": {
+      "ankle_trajectory_error_mm": {
+        "mean": 2.6013625615016283,
+        "p95": 7.5445725545096725,
+        "max": 28.755352518388985
+      },
+      "knee_angle_error_deg": {
+        "mean": 7.436098763026702e-14,
+        "p95": 2.913225216616411e-13,
+        "max": 1.2608469823760515e-11
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 5.93500966829354e-14,
+        "p95": 2.220446049250313e-13,
+        "max": 4.996003610813204e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 2.6013625615016283,
+        "p95": 7.5445725545096725,
+        "max": 28.75535251838899
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 8.036703911689133e-14,
+        "p95": 3.055333763768431e-13,
+        "max": 1.490091383615777e-11
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 5.18153358304142,
+        "p95": 14.611129882959514,
+        "max": 35.050597832058685
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.6028627040031825,
+        "p95": 1.7976191400799566,
+        "max": 20.920918413518216,
+        "valid_count": 12686
+      },
+      "source_angle_bound_violation_deg": {
+        "mean": 7.436098763026702e-14,
+        "p95": 2.913225216616411e-13,
+        "max": 1.2608469823760515e-11
+      },
+      "degenerate_bend_plane_count": 0
+    },
+    "ik_2deg": {
+      "ankle_trajectory_error_mm": {
+        "mean": 0.33745759409038184,
+        "p95": 0.8768049873350904,
+        "max": 27.633328930966922
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.7736525489419055,
+        "p95": 1.9999999999999858,
+        "max": 2.0000000000038107
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 5.685051664439868e-14,
+        "p95": 1.6653345369377348e-13,
+        "max": 5.551115123125783e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 0.33745759409038056,
+        "p95": 0.8768049873350947,
+        "max": 27.633328930966922
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.7736525489419038,
+        "p95": 1.9999999999999787,
+        "max": 2.0000000000036664
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 5.321842208888658,
+        "p95": 12.834316772767384,
+        "max": 33.27901227618311
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.6024607613811318,
+        "p95": 1.7952023134640624,
+        "max": 20.9209184135183,
+        "valid_count": 12573
+      },
+      "source_angle_bound_violation_deg": {
+        "mean": 7.108532637921915e-15,
+        "p95": 0.0,
+        "max": 3.810729509723387e-12
+      },
+      "degenerate_bend_plane_count": 0
+    },
+    "ik_5deg": {
+      "ankle_trajectory_error_mm": {
+        "mean": 0.09341046332717261,
+        "p95": 1.962615573354719e-13,
+        "max": 26.39464753698709
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.8922389135416289,
+        "p95": 2.879356716280486,
+        "max": 5.000000000013147
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 5.6628710907190634e-14,
+        "p95": 1.6653345369377348e-13,
+        "max": 1.2212453270876722e-12
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 0.09341046332717111,
+        "p95": 1.9478403400799703e-13,
+        "max": 26.394647536987094
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.892238913541627,
+        "p95": 2.879356716280463,
+        "max": 5.000000000013433
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 5.5180346561893145,
+        "p95": 13.862452252715526,
+        "max": 34.907692152963286
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.6025490403727967,
+        "p95": 1.7934075247563108,
+        "max": 20.920918413518216,
+        "valid_count": 12530
+      },
+      "source_angle_bound_violation_deg": {
+        "mean": 4.689178028335347e-15,
+        "p95": 0.0,
+        "max": 1.3146816968401254e-11
+      },
+      "degenerate_bend_plane_count": 0
+    },
+    "ik_0deg_plane": {
+      "ankle_trajectory_error_mm": {
+        "mean": 2.6013625615016283,
+        "p95": 7.5445725545096725,
+        "max": 28.755352518388985
+      },
+      "knee_angle_error_deg": {
+        "mean": 7.423049760886955e-14,
+        "p95": 2.9043434324194095e-13,
+        "max": 1.2608469823760515e-11
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 4.873327976157374e-14,
+        "p95": 1.6653345369377348e-13,
+        "max": 3.885780586188048e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 2.6013625615016283,
+        "p95": 7.5445725545096725,
+        "max": 28.75535251838899
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 7.930523799089666e-14,
+        "p95": 3.005151683055361e-13,
+        "max": 1.490091383615777e-11
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 4.335981886361593,
+        "p95": 11.726930492024074,
+        "max": 28.831001218816976
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.3385456991844644,
+        "p95": 1.3100550483092401,
+        "max": 3.9460289945165736,
+        "valid_count": 12686
+      },
+      "source_angle_bound_violation_deg": {
+        "mean": 7.423049760886955e-14,
+        "p95": 2.9043434324194095e-13,
+        "max": 1.2608469823760515e-11
+      },
+      "degenerate_bend_plane_count": 0
+    },
+    "ik_2deg_plane": {
+      "ankle_trajectory_error_mm": {
+        "mean": 0.33745759409038184,
+        "p95": 0.8768049873350904,
+        "max": 27.633328930966922
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.7736525489419063,
+        "p95": 1.9999999999999858,
+        "max": 2.0000000000038107
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 4.7651976792684554e-14,
+        "p95": 1.6653345369377348e-13,
+        "max": 5.551115123125783e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 0.33745759409038056,
+        "p95": 0.8768049873350947,
+        "max": 27.633328930966922
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.7736525489419045,
+        "p95": 1.9999999999999858,
+        "max": 2.0000000000036664
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 4.366260831843249,
+        "p95": 10.429424530343317,
+        "max": 28.94496421351494
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.3400551956306285,
+        "p95": 1.3130433989855992,
+        "max": 3.946028994516667,
+        "valid_count": 12573
+      },
+      "source_angle_bound_violation_deg": {
+        "mean": 7.26151034867632e-15,
+        "p95": 0.0,
+        "max": 3.810729509723387e-12
+      },
+      "degenerate_bend_plane_count": 0
+    }
+  },
+  "interpolated_frames": {
+    "translated": {
+      "ankle_trajectory_error_mm": {
+        "mean": 8.786100189060935,
+        "p95": 24.84499192453744,
+        "max": 50.028912113079706
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.18616880247278383,
+        "p95": 0.5098021330278382,
+        "max": 10.693750736142146
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 3.427533420852236e-14,
+        "p95": 1.1102230246251565e-13,
+        "max": 2.220446049250313e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 8.75101196680355,
+        "p95": 24.82076671770492,
+        "max": 49.05716426300773
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 6.063037312449301,
+        "p95": 16.970728747651258,
+        "max": 45.043921573540196
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.21261326275320191,
+        "p95": 0.7222395795670556,
+        "max": 25.876904962648982,
+        "valid_count": 24342
+      }
+    },
+    "ik_unbounded": {
+      "ankle_trajectory_error_mm": {
+        "mean": 0.3926888123137504,
+        "p95": 1.2523271695175269,
+        "max": 28.63423599030737
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.9471525537829198,
+        "p95": 2.786148066215665,
+        "max": 27.8054044019876
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 5.891557919022462e-14,
+        "p95": 2.220446049250313e-13,
+        "max": 1.0547118733938987e-12
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 0.012567897871083668,
+        "p95": 1.3877787807814457e-13,
+        "max": 25.476379368758813
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.9383032903461244,
+        "p95": 2.719479207319793,
+        "max": 28.031303598633922
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 5.855195894000446,
+        "p95": 13.842711529432167,
+        "max": 92.17607355157351
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.7181195206219603,
+        "p95": 1.9052714591232862,
+        "max": 22.653752305706092,
+        "valid_count": 24114
+      },
+      "degenerate_bend_plane_count": 0
+    },
+    "ik_0deg": {
+      "ankle_trajectory_error_mm": {
+        "mean": 2.7854118078904486,
+        "p95": 7.810215713371052,
+        "max": 29.273376434296825
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.18714547695293954,
+        "p95": 0.5123912730012314,
+        "max": 10.69899756742895
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 5.896692466108116e-14,
+        "p95": 2.220446049250313e-13,
+        "max": 5.551115123125783e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 2.687694552494679,
+        "p95": 7.717559754513919,
+        "max": 28.746101543489736
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.004743551875762861,
+        "p95": 0.018469418899692336,
+        "max": 0.8236650136748893
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 5.565780786894862,
+        "p95": 14.755550802489996,
+        "max": 44.03006180308939
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.7225122225693507,
+        "p95": 1.91353053335707,
+        "max": 22.653752305706107,
+        "valid_count": 24342
+      },
+      "source_angle_bound_violation_deg": {
+        "mean": 6.601437182002624e-14,
+        "p95": 2.6290081223123707e-13,
+        "max": 3.382849556032852e-12
+      },
+      "degenerate_bend_plane_count": 0
+    },
+    "ik_2deg": {
+      "ankle_trajectory_error_mm": {
+        "mean": 0.6914128149884491,
+        "p95": 1.9110903321765953,
+        "max": 28.63423599030737
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.7858460344276688,
+        "p95": 1.9839203437559063,
+        "max": 11.86880019697082
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 5.631147085308707e-14,
+        "p95": 1.6653345369377348e-13,
+        "max": 9.43689570931383e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 0.33034689776672327,
+        "p95": 0.747396830461485,
+        "max": 27.619253352706945
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.7768895115285518,
+        "p95": 1.9995899571340248,
+        "max": 2.6267259253327766
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 5.565431187771754,
+        "p95": 13.125023667115016,
+        "max": 43.34127054948966
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.720016307270241,
+        "p95": 1.9094888242529353,
+        "max": 22.653752305706107,
+        "valid_count": 24177
+      },
+      "source_angle_bound_violation_deg": {
+        "mean": 6.086036703332856e-15,
+        "p95": 0.0,
+        "max": 1.1220357976071682e-11
+      },
+      "degenerate_bend_plane_count": 0
+    },
+    "ik_5deg": {
+      "ankle_trajectory_error_mm": {
+        "mean": 0.4617239448964401,
+        "p95": 1.3170136181821392,
+        "max": 28.63423599030737
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.8930689343439545,
+        "p95": 2.786148066215665,
+        "max": 11.86880019697082
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 5.599335217495411e-14,
+        "p95": 1.6653345369377348e-13,
+        "max": 9.43689570931383e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 0.0837542772852077,
+        "p95": 1.7598673047500542e-13,
+        "max": 26.37332366252015
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.884219670907159,
+        "p95": 2.719479207319793,
+        "max": 5.036575653038645
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 5.717957059061528,
+        "p95": 13.822495832847894,
+        "max": 44.353732133626515
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.7190927055430724,
+        "p95": 1.907888655541521,
+        "max": 22.653752305706107,
+        "valid_count": 24132
+      },
+      "source_angle_bound_violation_deg": {
+        "mean": 2.205729990820471e-15,
+        "p95": 0.0,
+        "max": 7.825740055977803e-12
+      },
+      "degenerate_bend_plane_count": 0
+    },
+    "ik_0deg_plane": {
+      "ankle_trajectory_error_mm": {
+        "mean": 2.7854118078904486,
+        "p95": 7.810215713371052,
+        "max": 29.273376434296825
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.1871454769529386,
+        "p95": 0.5123912730012208,
+        "max": 10.698997567428979
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 4.825023192860898e-14,
+        "p95": 1.6653345369377348e-13,
+        "max": 5.551115123125783e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 2.687694552494679,
+        "p95": 7.717559754513919,
+        "max": 28.746101543489736
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.004743551875764335,
+        "p95": 0.018469418899702994,
+        "max": 0.8236650136748893
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 4.6804949278632115,
+        "p95": 12.115330846730462,
+        "max": 49.96268578582541
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.49477845861616193,
+        "p95": 1.4877525587470661,
+        "max": 26.17270696045158,
+        "valid_count": 24342
+      },
+      "source_angle_bound_violation_deg": {
+        "mean": 6.626947397853579e-14,
+        "p95": 2.646771690706373e-13,
+        "max": 3.382849556032852e-12
+      },
+      "degenerate_bend_plane_count": 0
+    },
+    "ik_2deg_plane": {
+      "ankle_trajectory_error_mm": {
+        "mean": 0.6914128149884491,
+        "p95": 1.9110903321765953,
+        "max": 28.63423599030737
+      },
+      "knee_angle_error_deg": {
+        "mean": 0.7858460344276693,
+        "p95": 1.9839203437559063,
+        "max": 11.868800196970799
+      },
+      "segment_length_absolute_error_mm": {
+        "mean": 4.7266854541117265e-14,
+        "p95": 1.6653345369377348e-13,
+        "max": 9.43689570931383e-13
+      },
+      "ankle_cue_residual_mm": {
+        "mean": 0.33034689776672327,
+        "p95": 0.747396830461485,
+        "max": 27.619253352706945
+      },
+      "change_from_baseline_knee_angle_deg": {
+        "mean": 0.7768895115285527,
+        "p95": 1.9995899571340194,
+        "max": 2.6267259253327766
+      },
+      "knee_trajectory_error_mm": {
+        "mean": 4.559799587316761,
+        "p95": 10.956491891708794,
+        "max": 49.0034766498884
+      },
+      "bend_plane_direction_error_deg": {
+        "mean": 0.49218757128692353,
+        "p95": 1.4785074610497815,
+        "max": 26.17270696045158,
+        "valid_count": 24177
+      },
+      "source_angle_bound_violation_deg": {
+        "mean": 6.173404370612937e-15,
+        "p95": 0.0,
+        "max": 1.1220357976071682e-11
+      },
+      "degenerate_bend_plane_count": 0
+    }
+  },
+  "by_source_label": {
+    "0": {
+      "translated": {
+        "ankle_trajectory_error_mm": {
+          "mean": 8.048921390256888,
+          "p95": 23.5017765536321,
+          "max": 45.887064103294314
+        },
+        "knee_angle_error_deg": {
+          "mean": 0.14891883802416303,
+          "p95": 0.5078102113518562,
+          "max": 10.693750736142146
+        },
+        "segment_length_absolute_error_mm": {
+          "mean": 3.46968813700415e-14,
+          "p95": 1.1102230246251565e-13,
+          "max": 2.220446049250313e-13
+        },
+        "ankle_cue_residual_mm": {
+          "mean": 8.008998626057279,
+          "p95": 23.42817693484219,
+          "max": 44.66794905552455
+        },
+        "change_from_baseline_knee_angle_deg": {
+          "mean": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "knee_trajectory_error_mm": {
+          "mean": 6.102318449623895,
+          "p95": 17.35263902882593,
+          "max": 39.662052493829854
+        },
+        "bend_plane_direction_error_deg": {
+          "mean": 0.17322734313902732,
+          "p95": 0.6693460042063797,
+          "max": 8.664723715325923,
+          "valid_count": 11303
+        }
+      },
+      "ik_unbounded": {
+        "ankle_trajectory_error_mm": {
+          "mean": 0.3889218163897741,
+          "p95": 1.3494633150897661,
+          "max": 28.63423599030737
+        },
+        "knee_angle_error_deg": {
+          "mean": 0.9330779001451049,
+          "p95": 2.9679668211992634,
+          "max": 27.793970454619213
+        },
+        "segment_length_absolute_error_mm": {
+          "mean": 5.816659863765403e-14,
+          "p95": 2.220446049250313e-13,
+          "max": 6.106226635438361e-13
+        },
+        "ankle_cue_residual_mm": {
+          "mean": 0.0325913857797584,
+          "p95": 1.2794688166302257e-13,
+          "max": 25.51095369680084
+        },
+        "change_from_baseline_knee_angle_deg": {
+          "mean": 0.9147711056931392,
+          "p95": 2.913197024910091,
+          "max": 27.793970454619245
+        },
+        "knee_trajectory_error_mm": {
+          "mean": 6.1012897393185295,
+          "p95": 14.527372003424329,
+          "max": 96.24942217242916
+        },
+        "bend_plane_direction_error_deg": {
+          "mean": 0.5847128503759561,
+          "p95": 1.69963794099924,
+          "max": 20.92091841351827,
+          "valid_count": 11172
+        },
+        "degenerate_bend_plane_count": 0
+      },
+      "ik_0deg": {
+        "ankle_trajectory_error_mm": {
+          "mean": 2.8969051265931016,
+          "p95": 9.49824918723492,
+          "max": 29.273376434296825
+        },
+        "knee_angle_error_deg": {
+          "mean": 0.14949657100005923,
+          "p95": 0.5103937045497369,
+          "max": 10.69899756742895
+        },
+        "segment_length_absolute_error_mm": {
+          "mean": 5.73369220638118e-14,
+          "p95": 1.6653345369377348e-13,
+          "max": 5.551115123125783e-13
+        },
+        "ankle_cue_residual_mm": {
+          "mean": 2.793249998365043,
+          "p95": 9.072607444560985,
+          "max": 28.75535251838899
+        },
+        "change_from_baseline_knee_angle_deg": {
+          "mean": 0.0036274629878917833,
+          "p95": 0.01533379262069054,
+          "max": 0.2756885457152336
+        },
+        "knee_trajectory_error_mm": {
+          "mean": 5.826127897850204,
+          "p95": 15.651961649034774,
+          "max": 38.595988109227264
+        },
+        "bend_plane_direction_error_deg": {
+          "mean": 0.5864609345821102,
+          "p95": 1.7069922812537712,
+          "max": 20.920918413518216,
+          "valid_count": 11303
+        },
+        "source_angle_bound_violation_deg": {
+          "mean": 6.463905994862958e-14,
+          "p95": 2.6703084188284233e-13,
+          "max": 1.8762769116165146e-12
+        },
+        "degenerate_bend_plane_count": 0
+      },
+      "ik_2deg": {
+        "ankle_trajectory_error_mm": {
+          "mean": 0.7964883684441196,
+          "p95": 2.5268169255372066,
+          "max": 28.63423599030737
+        },
+        "knee_angle_error_deg": {
+          "mean": 0.7559330720898206,
+          "p95": 2.0,
+          "max": 11.86880019697082
+        },
+        "segment_length_absolute_error_mm": {
+          "mean": 5.548462087569892e-14,
+          "p95": 1.6653345369377348e-13,
+          "max": 4.996003610813204e-13
+        },
+        "ankle_cue_residual_mm": {
+          "mean": 0.4535625300336355,
+          "p95": 1.4539267909844917,
+          "max": 27.633328930966922
+        },
+        "change_from_baseline_knee_angle_deg": {
+          "mean": 0.7375962943431651,
+          "p95": 1.9999999999999147,
+          "max": 2.1734514137862355
+        },
+        "knee_trajectory_error_mm": {
+          "mean": 5.845729639147369,
+          "p95": 14.010130232800403,
+          "max": 40.83467664879719
+        },
+        "bend_plane_direction_error_deg": {
+          "mean": 0.5863932393899355,
+          "p95": 1.704908146819967,
+          "max": 20.9209184135183,
+          "valid_count": 11210
+        },
+        "source_angle_bound_violation_deg": {
+          "mean": 4.421983190538641e-15,
+          "p95": 0.0,
+          "max": 1.5480949855373183e-12
+        },
+        "degenerate_bend_plane_count": 0
+      },
+      "ik_5deg": {
+        "ankle_trajectory_error_mm": {
+          "mean": 0.47965949420627274,
+          "p95": 1.443331441969633,
+          "max": 28.63423599030737
+        },
+        "knee_angle_error_deg": {
+          "mean": 0.8670573221331475,
+          "p95": 2.9679668211993144,
+          "max": 11.86880019697082
+        },
+        "segment_length_absolute_error_mm": {
+          "mean": 5.512284329989562e-14,
+          "p95": 1.6653345369377348e-13,
+          "max": 4.996003610813204e-13
+        },
+        "ankle_cue_residual_mm": {
+          "mean": 0.12452705859990874,
+          "p95": 1.6897310858696058e-13,
+          "max": 26.394647536987094
+        },
+        "change_from_baseline_knee_angle_deg": {
+          "mean": 0.8487505276811821,
+          "p95": 2.913197024910091,
+          "max": 5.029992595302279
+        },
+        "knee_trajectory_error_mm": {
+          "mean": 5.940769693104237,
+          "p95": 14.517035196023242,
+          "max": 40.83467664879719
+        },
+        "bend_plane_direction_error_deg": {
+          "mean": 0.5850166471989153,
+          "p95": 1.7025059903003747,
+          "max": 20.920918413518216,
+          "valid_count": 11185
+        },
+        "source_angle_bound_violation_deg": {
+          "mean": 2.435776062368435e-15,
+          "p95": 0.0,
+          "max": 7.7982065249671e-12
+        },
+        "degenerate_bend_plane_count": 0
+      },
+      "ik_0deg_plane": {
+        "ankle_trajectory_error_mm": {
+          "mean": 2.8969051265931016,
+          "p95": 9.49824918723492,
+          "max": 29.273376434296825
+        },
+        "knee_angle_error_deg": {
+          "mean": 0.1494965710000589,
+          "p95": 0.5103937045497643,
+          "max": 10.698997567428979
+        },
+        "segment_length_absolute_error_mm": {
+          "mean": 4.813571238588129e-14,
+          "p95": 1.6653345369377348e-13,
+          "max": 5.551115123125783e-13
+        },
+        "ankle_cue_residual_mm": {
+          "mean": 2.793249998365043,
+          "p95": 9.072607444560985,
+          "max": 28.75535251838899
+        },
+        "change_from_baseline_knee_angle_deg": {
+          "mean": 0.0036274629878921506,
+          "p95": 0.015333792620698,
+          "max": 0.2756885457152123
+        },
+        "knee_trajectory_error_mm": {
+          "mean": 5.285450260521459,
+          "p95": 14.063226091110467,
+          "max": 38.555973288605294
+        },
+        "bend_plane_direction_error_deg": {
+          "mean": 0.40987520654225035,
+          "p95": 1.3164288601206489,
+          "max": 6.144276255317694,
+          "valid_count": 11303
+        },
+        "source_angle_bound_violation_deg": {
+          "mean": 6.506092154422228e-14,
+          "p95": 2.7000623958883807e-13,
+          "max": 1.8762769116165146e-12
+        },
+        "degenerate_bend_plane_count": 0
+      },
+      "ik_2deg_plane": {
+        "ankle_trajectory_error_mm": {
+          "mean": 0.7964883684441196,
+          "p95": 2.5268169255372066,
+          "max": 28.63423599030737
+        },
+        "knee_angle_error_deg": {
+          "mean": 0.7559330720898211,
+          "p95": 2.0,
+          "max": 11.868800196970799
+        },
+        "segment_length_absolute_error_mm": {
+          "mean": 4.720956179182485e-14,
+          "p95": 1.6653345369377348e-13,
+          "max": 4.440892098500626e-13
+        },
+        "ankle_cue_residual_mm": {
+          "mean": 0.4535625300336355,
+          "p95": 1.4539267909844917,
+          "max": 27.633328930966922
+        },
+        "change_from_baseline_knee_angle_deg": {
+          "mean": 0.7375962943431659,
+          "p95": 1.999999999999929,
+          "max": 2.1734514137862355
+        },
+        "knee_trajectory_error_mm": {
+          "mean": 5.224344764226886,
+          "p95": 12.252595165732233,
+          "max": 40.9493457081272
+        },
+        "bend_plane_direction_error_deg": {
+          "mean": 0.4099080358752375,
+          "p95": 1.3142096454454477,
+          "max": 6.144276255317574,
+          "valid_count": 11210
+        },
+        "source_angle_bound_violation_deg": {
+          "mean": 4.526792566099361e-15,
+          "p95": 0.0,
+          "max": 1.5480949855373183e-12
+        },
+        "degenerate_bend_plane_count": 0
+      }
+    },
+    "1": {
+      "translated": {
+        "ankle_trajectory_error_mm": {
+          "mean": 8.91009126745102,
+          "p95": 24.95079208688717,
+          "max": 50.028912113079706
+        },
+        "knee_angle_error_deg": {
+          "mean": 0.11055344510490266,
+          "p95": 0.40371259172100155,
+          "max": 3.331378294142855
+        },
+        "segment_length_absolute_error_mm": {
+          "mean": 3.402194514450251e-14,
+          "p95": 1.1102230246251565e-13,
+          "max": 2.220446049250313e-13
+        },
+        "ankle_cue_residual_mm": {
+          "mean": 8.894427966819931,
+          "p95": 24.954517089456893,
+          "max": 49.46881232856
+        },
+        "change_from_baseline_knee_angle_deg": {
+          "mean": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "knee_trajectory_error_mm": {
+          "mean": 5.8327501953022844,
+          "p95": 16.633017170839096,
+          "max": 45.043921573540196
+        },
+        "bend_plane_direction_error_deg": {
+          "mean": 0.1250707596296644,
+          "p95": 0.5127218931292506,
+          "max": 25.876904962648982,
+          "valid_count": 25725
+        }
+      },
+      "ik_unbounded": {
+        "ankle_trajectory_error_mm": {
+          "mean": 0.2085010498273553,
+          "p95": 0.8261867284871416,
+          "max": 11.62964499618629
+        },
+        "knee_angle_error_deg": {
+          "mean": 0.9571348767428485,
+          "p95": 2.7447922065516184,
+          "max": 28.410559961200676
+        },
+        "segment_length_absolute_error_mm": {
+          "mean": 5.95115661757067e-14,
+          "p95": 2.220446049250313e-13,
+          "max": 1.942890293094024e-12
+        },
+        "ankle_cue_residual_mm": {
+          "mean": 0.005579918966164964,
+          "p95": 1.3877787807814457e-13,
+          "max": 2.6003401773121047
+        },
+        "change_from_baseline_knee_angle_deg": {
+          "mean": 0.956779530388148,
+          "p95": 2.6925155743827807,
+          "max": 28.410559961200704
+        },
+        "knee_trajectory_error_mm": {
+          "mean": 5.662015335671512,
+          "p95": 13.613876574673418,
+          "max": 93.72394554436818
+        },
+        "bend_plane_direction_error_deg": {
+          "mean": 0.7191692138143505,
+          "p95": 1.9068543645664189,
+          "max": 22.653752305706092,
+          "valid_count": 25461
+        },
+        "degenerate_bend_plane_count": 0
+      },
+      "ik_0deg": {
+        "ankle_trajectory_error_mm": {
+          "mean": 2.645935014164746,
+          "p95": 7.347441046797058,
+          "max": 28.503149881592385
+        },
+        "knee_angle_error_deg": {
+          "mean": 0.11122223914925225,
+          "p95": 0.407559768663274,
+          "max": 3.3281267215660826
+        },
+        "segment_length_absolute_error_mm": {
+          "mean": 5.986729894372135e-14,
+          "p95": 2.220446049250313e-13,
+          "max": 5.551115123125783e-13
+        },
+        "ankle_cue_residual_mm": {
+          "mean": 2.5990301887050653,
+          "p95": 7.309700489732574,
+          "max": 28.50314988159238
+        },
+        "change_from_baseline_knee_angle_deg": {
+          "mean": 0.00288974354918499,
+          "p95": 0.012930794844835336,
+          "max": 0.8236650136748893
+        },
+        "knee_trajectory_error_mm": {
+          "mean": 5.2625551057245765,
+          "p95": 14.471820136767574,
+          "max": 44.03006180308939
+        },
+        "bend_plane_direction_error_deg": {
+          "mean": 0.7232863300752543,
+          "p95": 1.9143728514878073,
+          "max": 22.653752305706107,
+          "valid_count": 25725
+        },
+        "source_angle_bound_violation_deg": {
+          "mean": 7.073338998969507e-14,
+          "p95": 2.7355895326763857e-13,
+          "max": 1.2608469823760515e-11
+        },
+        "degenerate_bend_plane_count": 0
+      },
+      "ik_2deg": {
+        "ankle_trajectory_error_mm": {
+          "mean": 0.4708917049499498,
+          "p95": 1.4094848494910428,
+          "max": 26.375859342313795
+        },
+        "knee_angle_error_deg": {
+          "mean": 0.7928819949339722,
+          "p95": 1.9999999999999476,
+          "max": 5.325840126184854
+        },
+        "segment_length_absolute_error_mm": {
+          "mean": 5.693829215855924e-14,
+          "p95": 1.6653345369377348e-13,
+          "max": 9.43689570931383e-13
+        },
+        "ankle_cue_residual_mm": {
+          "mean": 0.2800880287324616,
+          "p95": 0.6888370697395368,
+          "max": 26.37585934231379
+        },
+        "change_from_baseline_knee_angle_deg": {
+          "mean": 0.7924385981456757,
+          "p95": 1.99999999999985,
+          "max": 2.6267259253327766
+        },
+        "knee_trajectory_error_mm": {
+          "mean": 5.322911031939235,
+          "p95": 12.782497111852448,
+          "max": 43.34127054948966
+        },
+        "bend_plane_direction_error_deg": {
+          "mean": 0.7207950352449651,
+          "p95": 1.910874799543089,
+          "max": 22.653752305706107,
+          "valid_count": 25540
+        },
+        "source_angle_bound_violation_deg": {
+          "mean": 7.316762090788408e-15,
+          "p95": 0.0,
+          "max": 1.1220357976071682e-11
+        },
+        "degenerate_bend_plane_count": 0
+      },
+      "ik_5deg": {
+        "ankle_trajectory_error_mm": {
+          "mean": 0.27214280009892755,
+          "p95": 0.8707889183590273,
+          "max": 22.745831534434224
+        },
+        "knee_angle_error_deg": {
+          "mean": 0.9040100742878533,
+          "p95": 2.7447922065516184,
+          "max": 7.669875805826418
+        },
+        "segment_length_absolute_error_mm": {
+          "mean": 5.668675330780331e-14,
+          "p95": 1.6653345369377348e-13,
+          "max": 1.2212453270876722e-12
+        },
+        "ankle_cue_residual_mm": {
+          "mean": 0.0707272955538461,
+          "p95": 1.942890293094024e-13,
+          "max": 22.745831534434213
+        },
+        "change_from_baseline_knee_angle_deg": {
+          "mean": 0.9036547279331527,
+          "p95": 2.6925155743827807,
+          "max": 5.036575653038645
+        },
+        "knee_trajectory_error_mm": {
+          "mean": 5.522070590703327,
+          "p95": 13.608233347902573,
+          "max": 44.353732133626515
+        },
+        "bend_plane_direction_error_deg": {
+          "mean": 0.7206371804810885,
+          "p95": 1.9100203097989958,
+          "max": 22.653752305706107,
+          "valid_count": 25477
+        },
+        "source_angle_bound_violation_deg": {
+          "mean": 3.330871146927123e-15,
+          "p95": 0.0,
+          "max": 1.3146816968401254e-11
+        },
+        "degenerate_bend_plane_count": 0
+      },
+      "ik_0deg_plane": {
+        "ankle_trajectory_error_mm": {
+          "mean": 2.645935014164746,
+          "p95": 7.347441046797058,
+          "max": 28.503149881592385
+        },
+        "knee_angle_error_deg": {
+          "mean": 0.11122223914925146,
+          "p95": 0.4075597686632583,
+          "max": 3.328126721566111
+        },
+        "segment_length_absolute_error_mm": {
+          "mean": 4.8538578485408384e-14,
+          "p95": 1.6653345369377348e-13,
+          "max": 4.440892098500626e-13
+        },
+        "ankle_cue_residual_mm": {
+          "mean": 2.5990301887050653,
+          "p95": 7.309700489732574,
+          "max": 28.50314988159238
+        },
+        "change_from_baseline_knee_angle_deg": {
+          "mean": 0.002889743549185696,
+          "p95": 0.012930794844849547,
+          "max": 0.8236650136748893
+        },
+        "knee_trajectory_error_mm": {
+          "mean": 4.2464998311571165,
+          "p95": 11.515787251092979,
+          "max": 49.96268578582541
+        },
+        "bend_plane_direction_error_deg": {
+          "mean": 0.4550386207946228,
+          "p95": 1.4672554137260456,
+          "max": 26.17270696045158,
+          "valid_count": 25725
+        },
+        "source_angle_bound_violation_deg": {
+          "mean": 7.07254417829967e-14,
+          "p95": 2.721822767171008e-13,
+          "max": 1.2608469823760515e-11
+        },
+        "degenerate_bend_plane_count": 0
+      },
+      "ik_2deg_plane": {
+        "ankle_trajectory_error_mm": {
+          "mean": 0.4708917049499498,
+          "p95": 1.4094848494910428,
+          "max": 26.375859342313795
+        },
+        "knee_angle_error_deg": {
+          "mean": 0.7928819949339728,
+          "p95": 1.9999999999999432,
+          "max": 5.325840126184854
+        },
+        "segment_length_absolute_error_mm": {
+          "mean": 4.748190481947135e-14,
+          "p95": 1.6653345369377348e-13,
+          "max": 9.43689570931383e-13
+        },
+        "ankle_cue_residual_mm": {
+          "mean": 0.2800880287324616,
+          "p95": 0.6888370697395368,
+          "max": 26.37585934231379
+        },
+        "change_from_baseline_knee_angle_deg": {
+          "mean": 0.7924385981456767,
+          "p95": 1.9999999999998472,
+          "max": 2.6267259253327766
+        },
+        "knee_trajectory_error_mm": {
+          "mean": 4.174303634805992,
+          "p95": 9.772440177668914,
+          "max": 49.0034766498884
+        },
+        "bend_plane_direction_error_deg": {
+          "mean": 0.45340891947950007,
+          "p95": 1.4614110930709474,
+          "max": 26.17270696045158,
+          "valid_count": 25540
+        },
+        "source_angle_bound_violation_deg": {
+          "mean": 7.428895795035018e-15,
+          "p95": 0.0,
+          "max": 1.1220357976071682e-11
+        },
+        "degenerate_bend_plane_count": 0
+      }
+    }
+  },
+  "limitations": "Geometric two-link solver only. Source-derived angle tolerance, not anatomical joint limits or clinical safety. Position and angle cues exclusively from 10 Hz keyframes; no true contact, collision, force, tissue deformation, or clinician review. Reconstruction not unobserved-person prediction."
+}
