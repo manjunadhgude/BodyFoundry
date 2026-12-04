@@ -1,0 +1,415 @@
+{
+  "specimen": "S192803",
+  "source_model": "https://zenodo.org/records/10416664",
+  "source_results": "https://zenodo.org/records/10521352",
+  "results_archive_sha256": "df23adb4af0d03a7e0bcdb80e3bba034808933a6fa796bcf604d57bd35e5b71e",
+  "processing_archive_sha256": "6ee4b85cbb732ebed2d9b819086b24756b98172d5b4056ef373df2db6378bb2e",
+  "source_entry_sha256": {
+    "Results/MRI-KLA/MAT/PFLEX.odb_GSDynamics.mat": "c8ee7f3a3b06c424d19009b9be3918d9f8ba39bd5b6e459c3e00efbcbb8f7335",
+    "Results/MRI-KLA/MAT/PFLEX.odb_LigForce.mat": "0f405d479bea8b8c8574af11f6fc1eedd96511931e91b2b5ed81a334e6e0b4db",
+    "Results/MRI-KLA/MAT/PFLEX.odb_ContactPressureMap.mat": "0e580a58adebdd1126b799d99c8a35dfa7734ed704cdb87d52c3a6ac427374c6",
+    "Results/MRI-KLA/MAT/PFLEX.odb_ContactArea.mat": "f5408600f12246ce59523b3255bb1bbe0e9e3107a822350fd4b50d3c40a8fa40",
+    "Results/MRI-KLA/MAT/PFLEX.odb_COP.mat": "00a97273d67db59986d1a6717d7fb79ce3197e53d24dcbe4a1664807e3594dc6",
+    "Results/MRI-KLA/CSV/PFLEX.odb_GSDynamics.csv": "d08366a0ab04f0fa15c9ce46c926a6a433889410061244e35c7c017e905f926a",
+    "Results/MRI-KLA/CSV/PFLEX.odb_LigForceCombined.csv": "a60d30c747083368fa1090ff98f9efdb548f3d3b7f77cc2a0cdf1a3a67ce48df",
+    "Results/MRI-KLA/CSV/PFLEX.odb_LigForceIndividual.csv": "930d24f0c06395ce9b97a3cbd0d988e76580e73dd908d6f350f9e9a6bffc231d",
+    "Results/MRI-KLA/CSV/PFLEX.odbCAREA.csv": "e2cd437909b090a0b76f906169f83a580a1a5a23ec7863b7e0c596e268c5adf2",
+    "Results/MRI-KLA/CSV/PFLEX.odb_ContactLoad.csv": "cef8e320254b32e3b52bf88e375a0c35879072892c1364f1496273ee1ffac5f6"
+  },
+  "benchmark016_sha256": "38618c2a1f7fd779d3d5f8a3af4a4b0ecb5526267c0b13f9d3945258c47ae752",
+  "frames": 51,
+  "frame_time_s_range": [
+    0.0,
+    1.0
+  ],
+  "flexion_deg_range": [
+    -6.1251170987281744,
+    90.69911122022445
+  ],
+  "time_alignment_max_abs_s": {
+    "gskin_force": 0.0,
+    "ligament_motion": 0.0,
+    "ligament_force": 0.0,
+    "pressure": 0.0,
+    "area_lateral": 0.0,
+    "area_medial": 0.0,
+    "COP_global": 0.0,
+    "COP_tibial": 0.0,
+    "force_global": 0.0,
+    "force_tibial": 0.0
+  },
+  "transform_checks": {
+    "chain_max_abs": 1.4210854715202004e-14,
+    "kinematic_reconstruction_max_abs": 1.4210854715202004e-14,
+    "rotation_orthogonality_max_abs": 6.661338147750939e-16
+  },
+  "csv_mat_max_abs": {
+    "dynamics": 5.000001692678779e-07,
+    "ligament_combined": 4.997221934033291e-07,
+    "ligament_individual": 4.997221934033291e-07,
+    "area": 4.960937474152161e-07,
+    "contact_load": 4.990234430124474e-07
+  },
+  "contact_transform_checks": {
+    "LAT": {
+      "force_vector_N": 0.0,
+      "cop_position_mm": 0.0
+    },
+    "MED": {
+      "force_vector_N": 0.0,
+      "cop_position_mm": 0.0
+    }
+  },
+  "contact_load_header_issue": "CSV calls CFN vector components mm; original source reads CFN history output, force in N under model N-mm units. COP positions mm. Loads from CTM1/CTF1 connector histories, not total joint reaction.",
+  "ligament_bundle_sum_max_abs_N": 0.0,
+  "verified_bundle_order": [
+    "ACL_AM",
+    "ACL_PL",
+    "ALS",
+    "LCL",
+    "MCL_A",
+    "MCL_M",
+    "MCL_P",
+    "MCL_D",
+    "POL",
+    "PCAP_L",
+    "PCAP_M",
+    "PCL_AL",
+    "PCL_PM",
+    "PFL"
+  ],
+  "bundle_header_mismatches": [
+    {
+      "column": 6,
+      "csv_header": "MCL_D",
+      "verified_numeric_group": "MCL_M"
+    },
+    {
+      "column": 7,
+      "csv_header": "MCL_M",
+      "verified_numeric_group": "MCL_P"
+    },
+    {
+      "column": 8,
+      "csv_header": "MCL_P",
+      "verified_numeric_group": "MCL_D"
+    },
+    {
+      "column": 9,
+      "csv_header": "PCAP_L",
+      "verified_numeric_group": "POL"
+    },
+    {
+      "column": 10,
+      "csv_header": "PCAP_M",
+      "verified_numeric_group": "PCAP_L"
+    },
+    {
+      "column": 11,
+      "csv_header": "PCL_AL",
+      "verified_numeric_group": "PCAP_M"
+    },
+    {
+      "column": 12,
+      "csv_header": "PCL_PM",
+      "verified_numeric_group": "PCL_AL"
+    },
+    {
+      "column": 13,
+      "csv_header": "PFL",
+      "verified_numeric_group": "PCL_PM"
+    },
+    {
+      "column": 14,
+      "csv_header": "POL",
+      "verified_numeric_group": "PFL"
+    }
+  ],
+  "duplicate_fiber_labels": [
+    {
+      "label": "PCL_PM1",
+      "element_ids": [
+        70002,
+        70003
+      ]
+    }
+  ],
+  "ligament_bundle_stats": {
+    "ACL_AM": {
+      "element_ids": [
+        20000,
+        20001
+      ],
+      "signed_connector_force_range_N": [
+        81.14897537231445,
+        333.10943603515625
+      ],
+      "peak_positive_frame": 31,
+      "peak_positive_flexion_deg": 90.4032526981807,
+      "negative_frames": 0
+    },
+    "ACL_PL": {
+      "element_ids": [
+        20002,
+        20003
+      ],
+      "signed_connector_force_range_N": [
+        -1.3312119990587234,
+        31.0090970993042
+      ],
+      "peak_positive_frame": 0,
+      "peak_positive_flexion_deg": -6.1251170987281744,
+      "negative_frames": 7
+    },
+    "ALS": {
+      "element_ids": [
+        30000,
+        30001,
+        30002
+      ],
+      "signed_connector_force_range_N": [
+        -0.0022541353246197104,
+        37.659838914871216
+      ],
+      "peak_positive_frame": 19,
+      "peak_positive_flexion_deg": 19.532877682602262,
+      "negative_frames": 1
+    },
+    "LCL": {
+      "element_ids": [
+        40000,
+        40001,
+        40002
+      ],
+      "signed_connector_force_range_N": [
+        -12.182095289230347,
+        1.8675392270088196
+      ],
+      "peak_positive_frame": 1,
+      "peak_positive_flexion_deg": -6.1247779582514355,
+      "negative_frames": 21
+    },
+    "MCL_A": {
+      "element_ids": [
+        50000
+      ],
+      "signed_connector_force_range_N": [
+        -18.88149642944336,
+        1.7259933948516846
+      ],
+      "peak_positive_frame": 19,
+      "peak_positive_flexion_deg": 19.532877682602262,
+      "negative_frames": 31
+    },
+    "MCL_M": {
+      "element_ids": [
+        50001
+      ],
+      "signed_connector_force_range_N": [
+        -18.649702072143555,
+        0.7616993188858032
+      ],
+      "peak_positive_frame": 19,
+      "peak_positive_flexion_deg": 19.532877682602262,
+      "negative_frames": 35
+    },
+    "MCL_P": {
+      "element_ids": [
+        50002
+      ],
+      "signed_connector_force_range_N": [
+        -3.1116886138916016,
+        568.5634155273438
+      ],
+      "peak_positive_frame": 0,
+      "peak_positive_flexion_deg": -6.1251170987281744,
+      "negative_frames": 14
+    },
+    "MCL_D": {
+      "element_ids": [
+        50006,
+        50008,
+        50010
+      ],
+      "signed_connector_force_range_N": [
+        -57.90877723693848,
+        5.25241881608963
+      ],
+      "peak_positive_frame": 26,
+      "peak_positive_flexion_deg": 64.71797916512386,
+      "negative_frames": 26
+    },
+    "POL": {
+      "element_ids": [
+        50012,
+        50014
+      ],
+      "signed_connector_force_range_N": [
+        -35.17291831970215,
+        1.0903633551606617e-08
+      ],
+      "peak_positive_frame": 36,
+      "peak_positive_flexion_deg": 90.69911116043987,
+      "negative_frames": 39
+    },
+    "PCAP_L": {
+      "element_ids": [
+        60000,
+        60001,
+        60002
+      ],
+      "signed_connector_force_range_N": [
+        -20.601285934448242,
+        8.093081760307541e-09
+      ],
+      "peak_positive_frame": 36,
+      "peak_positive_flexion_deg": 90.69911116043987,
+      "negative_frames": 38
+    },
+    "PCAP_M": {
+      "element_ids": [
+        60003,
+        60004,
+        60005
+      ],
+      "signed_connector_force_range_N": [
+        -43.16041564941406,
+        4.391829122596391e-08
+      ],
+      "peak_positive_frame": 36,
+      "peak_positive_flexion_deg": 90.69911116043987,
+      "negative_frames": 43
+    },
+    "PCL_AL": {
+      "element_ids": [
+        70000,
+        70001
+      ],
+      "signed_connector_force_range_N": [
+        -16.79567527770996,
+        382.6510543823242
+      ],
+      "peak_positive_frame": 33,
+      "peak_positive_flexion_deg": 90.69910710769757,
+      "negative_frames": 15
+    },
+    "PCL_PM": {
+      "element_ids": [
+        70002,
+        70003
+      ],
+      "signed_connector_force_range_N": [
+        -20.777267456054688,
+        7.1683056354522705
+      ],
+      "peak_positive_frame": 0,
+      "peak_positive_flexion_deg": -6.1251170987281744,
+      "negative_frames": 38
+    },
+    "PFL": {
+      "element_ids": [
+        80003,
+        80004,
+        80005
+      ],
+      "signed_connector_force_range_N": [
+        89.74672508239746,
+        156.365385055542
+      ],
+      "peak_positive_frame": 31,
+      "peak_positive_flexion_deg": 90.4032526981807,
+      "negative_frames": 0
+    }
+  },
+  "pressure_map_audit": {
+    "LAT": {
+      "nodes": 14990,
+      "entries": 764490,
+      "min_raw": -26.70781135559082,
+      "max_raw": 42.97317123413086,
+      "positive_values": 37742,
+      "negative_values": 1771,
+      "zero_values": 724977,
+      "frames_with_negative_values": 49,
+      "positive_only_global_p99_raw": 21.499095916748047,
+      "peak_frame": 32,
+      "peak_node_id": 5077031,
+      "peak_flexion_deg": 90.69910755252614,
+      "zero_area_positive_pressure_frames": 0
+    },
+    "MED": {
+      "nodes": 15158,
+      "entries": 773058,
+      "min_raw": -46.14182662963867,
+      "max_raw": 573.921142578125,
+      "positive_values": 63017,
+      "negative_values": 8224,
+      "zero_values": 701817,
+      "frames_with_negative_values": 51,
+      "positive_only_global_p99_raw": 24.39786148071289,
+      "peak_frame": 18,
+      "peak_node_id": 5001006,
+      "peak_flexion_deg": 13.077907024931868,
+      "zero_area_positive_pressure_frames": 0
+    }
+  },
+  "contact_compartments": {
+    "LAT": {
+      "contact_area_mm2_range": [
+        0.0,
+        218.71485900878906
+      ],
+      "resultant_normal_contact_force_N_range": [
+        0.0,
+        474.9679019298973
+      ],
+      "force_magnitude_over_area_N_per_mm2_range": [
+        0.7397438742434083,
+        2.6404701365679686
+      ],
+      "zero_area_frames": 1
+    },
+    "MED": {
+      "contact_area_mm2_range": [
+        103.08753967285156,
+        483.21014404296875
+      ],
+      "resultant_normal_contact_force_N_range": [
+        269.6545220554259,
+        718.3769007242953
+      ],
+      "force_magnitude_over_area_N_per_mm2_range": [
+        0.9802773715811652,
+        3.183483307179978
+      ],
+      "zero_area_frames": 0
+    }
+  },
+  "rigid_vs_fe_same_pose": {
+    "LAT": {
+      "rigid_crossing_frames": 50,
+      "fe_positive_area_frames": 50,
+      "fe_area_positive_rigid_crossing_zero": 0,
+      "fe_area_zero_rigid_crossing_positive": 0,
+      "rigid_crossing_range": [
+        0.0,
+        297.0
+      ],
+      "pearson_crossings_vs_FE_area": 0.9230126443101583
+    },
+    "MED": {
+      "rigid_crossing_frames": 51,
+      "fe_positive_area_frames": 51,
+      "fe_area_positive_rigid_crossing_zero": 0,
+      "fe_area_zero_rigid_crossing_positive": 0,
+      "rigid_crossing_range": [
+        227.0,
+        595.0
+      ],
+      "pearson_crossings_vs_FE_area": 0.9289560001611068
+    }
+  },
+  "rigid_bone_crossing_frames": 0,
+  "limitations": "Solver simulation, not measured pressure or ligament force. Raw CPRESS values preserved, expected N/mm^2 with N-mm units but signs/extremes, spatial node mapping and solver/contact definition require further audit; no pressure heatmap released. Source code uses positional ordering per frame without validating node identity across frames; final node IDs unique but frame-to-frame consistency unproven. Contact force magnitude/area is a proxy, not mean nodal pressure. Connector signed forces are not validated tension or injury. Rigid replay uses raw MRI geometry, not deformable FE surface, so no quantitative contact validation or clinical prediction.",
+  "frame_results_file": "benchmark_018_frames.json"
+}
