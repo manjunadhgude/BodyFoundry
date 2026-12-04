@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "B003-001",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 0,
+      "F": [
+        [
+          1.12,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9449111825230679,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9449111825230679
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 2
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 5,
+    "tetrahedra": 48,
+    "nodes": 27,
+    "max_coordinate_error": 2.49931186857566e-11,
+    "max_F_error": 3.0393021432928435e-11,
+    "normalized_free_residual": 5.684746297074793e-16,
+    "energy_error": 1.409665786877845e-12,
+    "normalized_net_force": 3.3428326569604464e-17,
+    "normalized_net_moment": 6.631241427764522e-17,
+    "min_final_J": 0.9999999999881503,
+    "min_iterate_J": 0.8928571428571426,
+    "signed_potential_difference_from_affine": 2.6020852139652106e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-002",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 0,
+      "F": [
+        [
+          1.12,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9449111825230679,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9449111825230679
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 3
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 5,
+    "tetrahedra": 162,
+    "nodes": 64,
+    "max_coordinate_error": 2.284794575757587e-11,
+    "max_F_error": 3.312250210576191e-11,
+    "normalized_free_residual": 1.6027607015122991e-15,
+    "energy_error": 1.4892739819138967e-12,
+    "normalized_net_force": 5.89348000390398e-17,
+    "normalized_net_moment": 1.1246662790718902e-16,
+    "min_final_J": 0.9999999999855173,
+    "min_iterate_J": 0.8928571428571423,
+    "signed_potential_difference_from_affine": 1.0408340855860843e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-003",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 0,
+      "F": [
+        [
+          1.12,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9449111825230679,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9449111825230679
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 4
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 5,
+    "tetrahedra": 384,
+    "nodes": 125,
+    "max_coordinate_error": 2.0807355838314834e-11,
+    "max_F_error": 3.8330928684488006e-11,
+    "normalized_free_residual": 1.059490519513548e-15,
+    "energy_error": 1.5428682637042002e-12,
+    "normalized_net_force": 7.136814946969344e-17,
+    "normalized_net_moment": 5.692174987500402e-17,
+    "min_final_J": 0.9999999999848226,
+    "min_iterate_J": 0.8928571428571423,
+    "signed_potential_difference_from_affine": 2.42861286636753e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-004",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 0,
+      "F": [
+        [
+          1.12,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9449111825230679,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9449111825230679
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 5
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 5,
+    "tetrahedra": 750,
+    "nodes": 216,
+    "max_coordinate_error": 1.9256198856843654e-11,
+    "max_F_error": 4.5273198222271897e-11,
+    "normalized_free_residual": 4.638803506423954e-15,
+    "energy_error": 1.5801075725629943e-12,
+    "normalized_net_force": 1.6115381414439487e-16,
+    "normalized_net_moment": 3.131333744429387e-16,
+    "min_final_J": 0.9999999999848479,
+    "min_iterate_J": 0.892857142857142,
+    "signed_potential_difference_from_affine": 3.122502256758253e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-005",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 1,
+      "F": [
+        [
+          0.94,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0314212462587935,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0314212462587935
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 2
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 4,
+    "tetrahedra": 48,
+    "nodes": 27,
+    "max_coordinate_error": 2.8342217461840846e-11,
+    "max_F_error": 2.9091173914252977e-11,
+    "normalized_free_residual": 1.7353653385391068e-13,
+    "energy_error": 4.67923443048246e-13,
+    "normalized_net_force": 5.3714193613805787e-14,
+    "normalized_net_moment": 4.603229297434447e-15,
+    "min_final_J": 0.9999999999972549,
+    "min_iterate_J": 0.996812319278708,
+    "signed_potential_difference_from_affine": 2.992397996059992e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-006",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 1,
+      "F": [
+        [
+          0.94,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0314212462587935,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0314212462587935
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 3
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 4,
+    "tetrahedra": 162,
+    "nodes": 64,
+    "max_coordinate_error": 2.8138158469914742e-11,
+    "max_F_error": 2.94266833122947e-11,
+    "normalized_free_residual": 3.0012772114614715e-13,
+    "energy_error": 5.065327497721928e-13,
+    "normalized_net_force": 1.0673852619680997e-13,
+    "normalized_net_moment": 1.990522766469705e-14,
+    "min_final_J": 0.9999999999954036,
+    "min_iterate_J": 0.9953051113292427,
+    "signed_potential_difference_from_affine": 3.144186300207963e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-007",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 1,
+      "F": [
+        [
+          0.94,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0314212462587935,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0314212462587935
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 4
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 4,
+    "tetrahedra": 384,
+    "nodes": 125,
+    "max_coordinate_error": 2.781008756613801e-11,
+    "max_F_error": 2.95872215616555e-11,
+    "normalized_free_residual": 5.938192532689928e-13,
+    "energy_error": 5.360104721185976e-13,
+    "normalized_net_force": 1.5285237655565398e-13,
+    "normalized_net_moment": 1.5695484232372902e-14,
+    "min_final_J": 0.999999999994793,
+    "min_iterate_J": 0.9948743286976643,
+    "signed_potential_difference_from_affine": 2.8406096919120216e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-008",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 1,
+      "F": [
+        [
+          0.94,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0314212462587935,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0314212462587935
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 5
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 4,
+    "tetrahedra": 750,
+    "nodes": 216,
+    "max_coordinate_error": 2.7395641311045438e-11,
+    "max_F_error": 2.9493629760679596e-11,
+    "normalized_free_residual": 7.40525461624997e-13,
+    "energy_error": 5.588997147032426e-13,
+    "normalized_net_force": 1.6341570361916955e-13,
+    "normalized_net_moment": 2.2154224548080143e-14,
+    "min_final_J": 0.9999999999946498,
+    "min_iterate_J": 0.9946365173222307,
+    "signed_potential_difference_from_affine": 2.862293735361732e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-009",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 2,
+      "F": [
+        [
+          1.0,
+          0.12,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 2
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 9,
+    "tetrahedra": 48,
+    "nodes": 27,
+    "max_coordinate_error": 1.221336305423648e-07,
+    "max_F_error": 1.267980380692535e-07,
+    "normalized_free_residual": 3.701847292789388e-11,
+    "energy_error": 4.3706075568590574e-09,
+    "normalized_net_force": 4.38296816375495e-12,
+    "normalized_net_moment": 5.768596309065951e-12,
+    "min_final_J": 0.999999990821239,
+    "min_iterate_J": 0.76,
+    "signed_potential_difference_from_affine": -3.101251894177537e-15,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-010",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 2,
+      "F": [
+        [
+          1.0,
+          0.12,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 3
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 10,
+    "tetrahedra": 162,
+    "nodes": 64,
+    "max_coordinate_error": 1.222134804468311e-07,
+    "max_F_error": 1.3095137108010135e-07,
+    "normalized_free_residual": 2.9624087882980256e-11,
+    "energy_error": 4.635060169878857e-09,
+    "normalized_net_force": 3.303773541655729e-12,
+    "normalized_net_moment": 1.854983983101798e-12,
+    "min_final_J": 0.999999983890853,
+    "min_iterate_J": 0.64,
+    "signed_potential_difference_from_affine": -3.323296499102568e-15,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-011",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 2,
+      "F": [
+        [
+          1.0,
+          0.12,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 4
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 13,
+    "tetrahedra": 384,
+    "nodes": 125,
+    "max_coordinate_error": 1.21637732553026e-07,
+    "max_F_error": 1.3548844037191627e-07,
+    "normalized_free_residual": 3.83650799999095e-11,
+    "energy_error": 4.813341164013052e-09,
+    "normalized_net_force": 2.544696116151779e-11,
+    "normalized_net_moment": 1.0479163189512892e-11,
+    "min_final_J": 0.9999999824119724,
+    "min_iterate_J": 0.485183653036676,
+    "signed_potential_difference_from_affine": -3.460122813270239e-15,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-012",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 2,
+      "F": [
+        [
+          1.0,
+          0.12,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 5
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 20,
+    "tetrahedra": 750,
+    "nodes": 216,
+    "max_coordinate_error": 1.2157878415131051e-07,
+    "max_F_error": 1.5066815547891382e-07,
+    "normalized_free_residual": 6.813127195074647e-11,
+    "energy_error": 4.962006961675876e-09,
+    "normalized_net_force": 5.8137479856329563e-11,
+    "normalized_net_moment": 2.3948813943333044e-11,
+    "min_final_J": 0.9999999822658826,
+    "min_iterate_J": 0.4,
+    "signed_potential_difference_from_affine": -3.564097801611599e-15,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-013",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 3,
+      "F": [
+        [
+          1.08,
+          0.07,
+          0.01
+        ],
+        [
+          0.025,
+          0.96,
+          0.03
+        ],
+        [
+          0.0,
+          0.02,
+          1.02
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 2
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 17,
+    "tetrahedra": 48,
+    "nodes": 27,
+    "max_coordinate_error": 1.1777911979038436e-10,
+    "max_F_error": 1.7037907196204571e-10,
+    "normalized_free_residual": 5.513633181018085e-13,
+    "energy_error": 3.236614101731483e-12,
+    "normalized_net_force": 1.4044165202608894e-13,
+    "normalized_net_moment": 6.141908154345024e-14,
+    "min_final_J": 1.0551079999732518,
+    "min_iterate_J": 0.8124999999999999,
+    "signed_potential_difference_from_affine": -2.6020852139652106e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-014",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 3,
+      "F": [
+        [
+          1.08,
+          0.07,
+          0.01
+        ],
+        [
+          0.025,
+          0.96,
+          0.03
+        ],
+        [
+          0.0,
+          0.02,
+          1.02
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 3
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 10,
+    "tetrahedra": 162,
+    "nodes": 64,
+    "max_coordinate_error": 2.340658777910676e-10,
+    "max_F_error": 4.0847172866342873e-10,
+    "normalized_free_residual": 1.141153719967536e-14,
+    "energy_error": 1.7397906032501353e-12,
+    "normalized_net_force": 1.5674152104003242e-15,
+    "normalized_net_moment": 7.837768819849655e-16,
+    "min_final_J": 1.05510799995672,
+    "min_iterate_J": 0.735,
+    "signed_potential_difference_from_affine": -2.6020852139652106e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-015",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 3,
+      "F": [
+        [
+          1.08,
+          0.07,
+          0.01
+        ],
+        [
+          0.025,
+          0.96,
+          0.03
+        ],
+        [
+          0.0,
+          0.02,
+          1.02
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 4
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 15,
+    "tetrahedra": 384,
+    "nodes": 125,
+    "max_coordinate_error": 4.2911474373852343e-10,
+    "max_F_error": 8.489744740547422e-10,
+    "normalized_free_residual": 3.3748532407560028e-12,
+    "energy_error": 7.347577407612604e-13,
+    "normalized_net_force": 3.778102347755166e-13,
+    "normalized_net_moment": 2.2213039130860203e-13,
+    "min_final_J": 1.0551079999107484,
+    "min_iterate_J": 0.6574999999999999,
+    "signed_potential_difference_from_affine": -8.673617379884035e-18,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-016",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 3,
+      "F": [
+        [
+          1.08,
+          0.07,
+          0.01
+        ],
+        [
+          0.025,
+          0.96,
+          0.03
+        ],
+        [
+          0.0,
+          0.02,
+          1.02
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 5
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 8,
+    "tetrahedra": 750,
+    "nodes": 216,
+    "max_coordinate_error": 9.3983332227765e-10,
+    "max_F_error": 2.112785751906543e-09,
+    "normalized_free_residual": 5.68542265327366e-14,
+    "energy_error": 7.861399031749983e-12,
+    "normalized_net_force": 3.4381666717746276e-15,
+    "normalized_net_moment": 2.453891176729005e-15,
+    "min_final_J": 1.0551079998044317,
+    "min_iterate_J": 0.5799999999999998,
+    "signed_potential_difference_from_affine": 4.5102810375396984e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-017",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 4,
+      "F": [
+        [
+          1.03,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.98,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.97
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 2
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 4,
+    "tetrahedra": 48,
+    "nodes": 27,
+    "max_coordinate_error": 6.176863200476257e-11,
+    "max_F_error": 7.217537477573792e-11,
+    "normalized_free_residual": 1.266680478085185e-12,
+    "energy_error": 8.911517357379495e-13,
+    "normalized_net_force": 3.2602112688538645e-13,
+    "normalized_net_moment": 3.310888947164288e-13,
+    "min_final_J": 0.9791179999882307,
+    "min_iterate_J": 0.9506,
+    "signed_potential_difference_from_affine": -1.9949319973733282e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-018",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 4,
+      "F": [
+        [
+          1.03,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.98,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.97
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 3
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 4,
+    "tetrahedra": 162,
+    "nodes": 64,
+    "max_coordinate_error": 6.227580312197425e-11,
+    "max_F_error": 8.393894770273632e-11,
+    "normalized_free_residual": 9.836331891781139e-12,
+    "energy_error": 8.544744772853718e-13,
+    "normalized_net_force": 4.2376320434709835e-13,
+    "normalized_net_moment": 3.2844730710596183e-13,
+    "min_final_J": 0.9791179999846068,
+    "min_iterate_J": 0.9505999999999998,
+    "signed_potential_difference_from_affine": -2.3418766925686896e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-019",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 4,
+      "F": [
+        [
+          1.03,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.98,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.97
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 4
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 4,
+    "tetrahedra": 384,
+    "nodes": 125,
+    "max_coordinate_error": 8.316892116203034e-11,
+    "max_F_error": 1.1402523369952178e-10,
+    "normalized_free_residual": 6.482553327328793e-11,
+    "energy_error": 5.012396747661185e-14,
+    "normalized_net_force": 3.608631114180644e-12,
+    "normalized_net_moment": 2.85216808448014e-12,
+    "min_final_J": 0.9791179999846413,
+    "min_iterate_J": 0.9505999999999998,
+    "signed_potential_difference_from_affine": -2.0816681711721685e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-020",
+    "family": "active_muscle",
+    "configuration": {
+      "state": 4,
+      "F": [
+        [
+          1.03,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.98,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.97
+        ]
+      ],
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "mesh_n": 5
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 5,
+    "tetrahedra": 750,
+    "nodes": 216,
+    "max_coordinate_error": 6.590025277108382e-11,
+    "max_F_error": 1.0050770606910919e-10,
+    "normalized_free_residual": 2.094238450252217e-15,
+    "energy_error": 1.0470691154396139e-12,
+    "normalized_net_force": 1.71964229452383e-17,
+    "normalized_net_moment": 4.5198618808333844e-17,
+    "min_final_J": 0.9791179999840846,
+    "min_iterate_J": 0.9505999999999993,
+    "signed_potential_difference_from_affine": -2.905661822261152e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-021",
+    "family": "tendon_ligament",
+    "configuration": {
+      "state": 0,
+      "F": [
+        [
+          1.12,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9449111825230679,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9449111825230679
+        ]
+      ],
+      "coefficients": [
+        0.12,
+        0.05,
+        10.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "mesh_n": 2
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 5,
+    "tetrahedra": 48,
+    "nodes": 27,
+    "max_coordinate_error": 2.7514863436232527e-11,
+    "max_F_error": 4.9198031900511055e-11,
+    "normalized_free_residual": 3.651184673647602e-11,
+    "energy_error": 9.557458990894219e-13,
+    "normalized_net_force": 3.640476373143432e-13,
+    "normalized_net_moment": 8.676218077990595e-12,
+    "min_final_J": 0.9999999999894401,
+    "min_iterate_J": 0.8928571428571426,
+    "signed_potential_difference_from_affine": 2.42861286636753e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-022",
+    "family": "tendon_ligament",
+    "configuration": {
+      "state": 0,
+      "F": [
+        [
+          1.12,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9449111825230679,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9449111825230679
+        ]
+      ],
+      "coefficients": [
+        0.12,
+        0.05,
+        10.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "mesh_n": 3
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 5,
+    "tetrahedra": 162,
+    "nodes": 64,
+    "max_coordinate_error": 2.6065021861073907e-11,
+    "max_F_error": 4.4202951541713724e-11,
+    "normalized_free_residual": 2.7019382877219168e-11,
+    "energy_error": 3.694683448074443e-13,
+    "normalized_net_force": 2.960181825867873e-13,
+    "normalized_net_moment": 3.6377120234153505e-14,
+    "min_final_J": 0.9999999999847251,
+    "min_iterate_J": 0.8928571428571423,
+    "signed_potential_difference_from_affine": -2.0816681711721685e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-023",
+    "family": "tendon_ligament",
+    "configuration": {
+      "state": 0,
+      "F": [
+        [
+          1.12,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9449111825230679,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9449111825230679
+        ]
+      ],
+      "coefficients": [
+        0.12,
+        0.05,
+        10.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "mesh_n": 4
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 5,
+    "tetrahedra": 384,
+    "nodes": 125,
+    "max_coordinate_error": 3.470623788359717e-11,
+    "max_F_error": 6.10071992923622e-11,
+    "normalized_free_residual": 3.2825083807609496e-11,
+    "energy_error": 1.3827619604889207e-12,
+    "normalized_net_force": 9.284483541848194e-13,
+    "normalized_net_moment": 3.7683151251531216e-12,
+    "min_final_J": 0.9999999999823904,
+    "min_iterate_J": 0.8928571428571423,
+    "signed_potential_difference_from_affine": 5.551115123125783e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-024",
+    "family": "tendon_ligament",
+    "configuration": {
+      "state": 0,
+      "F": [
+        [
+          1.12,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9449111825230679,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.9449111825230679
+        ]
+      ],
+      "coefficients": [
+        0.12,
+        0.05,
+        10.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "mesh_n": 5
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 5,
+    "tetrahedra": 750,
+    "nodes": 216,
+    "max_coordinate_error": 5.1522178357946846e-11,
+    "max_F_error": 7.681340681458984e-11,
+    "normalized_free_residual": 5.041560270816324e-11,
+    "energy_error": 2.975900775803453e-12,
+    "normalized_net_force": 5.8734398454072355e-12,
+    "normalized_net_moment": 7.483739601239654e-12,
+    "min_final_J": 0.9999999999749076,
+    "min_iterate_J": 0.892857142857142,
+    "signed_potential_difference_from_affine": 2.42861286636753e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-025",
+    "family": "tendon_ligament",
+    "configuration": {
+      "state": 1,
+      "F": [
+        [
+          0.94,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0314212462587935,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0314212462587935
+        ]
+      ],
+      "coefficients": [
+        0.12,
+        0.05,
+        10.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "mesh_n": 2
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 5,
+    "tetrahedra": 48,
+    "nodes": 27,
+    "max_coordinate_error": 2.78370659856364e-11,
+    "max_F_error": 2.9083513375383063e-11,
+    "normalized_free_residual": 2.169302031571141e-15,
+    "energy_error": 5.428512457258949e-13,
+    "normalized_net_force": 5.854138379508337e-17,
+    "normalized_net_moment": 1.6522273550852503e-16,
+    "min_final_J": 0.9999999999984137,
+    "min_iterate_J": 0.9944200786217842,
+    "signed_potential_difference_from_affine": 3.5561831257524545e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-026",
+    "family": "tendon_ligament",
+    "configuration": {
+      "state": 1,
+      "F": [
+        [
+          0.94,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0314212462587935,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0314212462587935
+        ]
+      ],
+      "coefficients": [
+        0.12,
+        0.05,
+        10.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "mesh_n": 3
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 5,
+    "tetrahedra": 162,
+    "nodes": 64,
+    "max_coordinate_error": 2.772670981698866e-11,
+    "max_F_error": 2.987099456674969e-11,
+    "normalized_free_residual": 3.656820559162294e-15,
+    "energy_error": 5.80559472024289e-13,
+    "normalized_net_force": 6.276288046733574e-16,
+    "normalized_net_moment": 6.288944210685239e-16,
+    "min_final_J": 0.999999999996687,
+    "min_iterate_J": 0.991687258348514,
+    "signed_potential_difference_from_affine": 3.7730235602495554e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-027",
+    "family": "tendon_ligament",
+    "configuration": {
+      "state": 1,
+      "F": [
+        [
+          0.94,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0314212462587935,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0314212462587935
+        ]
+      ],
+      "coefficients": [
+        0.12,
+        0.05,
+        10.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "mesh_n": 4
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 5,
+    "tetrahedra": 384,
+    "nodes": 125,
+    "max_coordinate_error": 2.7638669131135885e-11,
+    "max_F_error": 3.051059405123624e-11,
+    "normalized_free_residual": 2.0841715331066283e-15,
+    "energy_error": 6.10477380452723e-13,
+    "normalized_net_force": 3.8800811626968367e-16,
+    "normalized_net_moment": 4.3085438605747494e-16,
+    "min_final_J": 0.9999999999958776,
+    "min_iterate_J": 0.9906842547724054,
+    "signed_potential_difference_from_affine": 3.642919299551295e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-028",
+    "family": "tendon_ligament",
+    "configuration": {
+      "state": 1,
+      "F": [
+        [
+          0.94,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0314212462587935,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0314212462587935
+        ]
+      ],
+      "coefficients": [
+        0.12,
+        0.05,
+        10.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "mesh_n": 5
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 5,
+    "tetrahedra": 750,
+    "nodes": 216,
+    "max_coordinate_error": 2.7512436773236004e-11,
+    "max_F_error": 3.101763290658255e-11,
+    "normalized_free_residual": 4.6406656955436306e-15,
+    "energy_error": 6.339850519565537e-13,
+    "normalized_net_force": 1.6975309346949687e-16,
+    "normalized_net_moment": 3.1828166203900883e-16,
+    "min_final_J": 0.9999999999955478,
+    "min_iterate_J": 0.990302633032576,
+    "signed_potential_difference_from_affine": 3.9898639947466563e-17,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-029",
+    "family": "tendon_ligament",
+    "configuration": {
+      "state": 2,
+      "F": [
+        [
+          1.0,
+          0.12,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "coefficients": [
+        0.12,
+        0.05,
+        10.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "mesh_n": 2
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 17,
+    "tetrahedra": 48,
+    "nodes": 27,
+    "max_coordinate_error": 2.803422581002689e-07,
+    "max_F_error": 3.998001858385723e-07,
+    "normalized_free_residual": 5.145989454406254e-11,
+    "energy_error": 2.6039995968969026e-09,
+    "normalized_net_force": 3.6047621728965953e-11,
+    "normalized_net_moment": 1.3283478484304737e-11,
+    "min_final_J": 0.999999975683399,
+    "min_iterate_J": 0.76,
+    "signed_potential_difference_from_affine": -6.664222125529751e-14,
+    "initial": "undeformed"
+  },
+  {
+    "id": "B003-030",
+    "family": "tendon_ligament",
+    "configuration": {
+      "state": 2,
+      "F": [
+        [
+          1.0,
+          0.12,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "coefficients": [
+        0.12,
+        0.05,
+        10.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "mesh_n": 3
+    },
+    "status": "pass",
+    "converged": true,
+    "iterations": 16,
+    "tetrahedra": 162,
+    "nodes": 64,
+    "max_coordinate_error": 2.3951202583814116e-07,
+    "max_F_error": 4.319695018496338e-07,
+    "normalized_free_residual": 8.207139792358746e-11,
+    "energy_error": 2.2100616245933347e-09,
+    "normalized_net_force": 4.270170508017717e-11,
+    "normalized_net_moment": 1.4271022312880632e-11,
+    "min_final_J": 0.9999999647094587,
+    "min_iterate_J": 0.64,
+    "signed_potential_difference_from_affine": -6.974022054295759e-14,
+    "initial": "undeformed"
+  }
+]
