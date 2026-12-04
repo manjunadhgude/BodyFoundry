@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "B002-001",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 0,
+      "state": 0,
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.82,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.1043152607484654,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1043152607484654
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9999999999999999,
+    "fiber_length": 0.82,
+    "stress_fd_relative_errors": [
+      5.408651705962255e-08,
+      5.4091311571883e-10,
+      2.77011170490882e-11
+    ],
+    "energy_rotation_error": 4.336808689942018e-18,
+    "stress_rotation_error": 2.9248010124359563e-15,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 1.7247515307393885e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-002",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 0,
+      "state": 1,
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.8944271909999159,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8944271909999159
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.25,
+    "stress_fd_relative_errors": [
+      5.172734069853143e-08,
+      5.183331711610009e-10,
+      3.320798501276194e-11
+    ],
+    "energy_rotation_error": 6.245004513516506e-17,
+    "stress_rotation_error": 4.938549040867465e-15,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.817578783712564e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-003",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 0,
+      "state": 2,
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.31,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.12
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      7.4743631868143926e-06,
+      7.497448655313405e-07,
+      7.501338562390941e-08
+    ],
+    "energy_rotation_error": 1.8214596497756474e-17,
+    "stress_rotation_error": 1.990579554497526e-15,
+    "angular_momentum_symmetry_error": 1.5332934166833742e-19,
+    "tangent_symmetry_error": 4.495718341642787e-11,
+    "tangent_at_nonsmooth_switch": true,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-004",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 0,
+      "state": 3,
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.08,
+          0.12,
+          0.03
+        ],
+        [
+          0.08,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.11,
+          1.04
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0123920000000002,
+    "fiber_length": 1.0829589096544707,
+    "stress_fd_relative_errors": [
+      4.607141887920926e-08,
+      4.609371356841734e-10,
+      2.2845099592469085e-11
+    ],
+    "energy_rotation_error": 8.673617379884035e-18,
+    "stress_rotation_error": 1.9145139504103774e-15,
+    "angular_momentum_symmetry_error": 1.0971354589302191e-17,
+    "tangent_symmetry_error": 1.4068583039430753e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-005",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 0,
+      "state": 4,
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.7357624361666711,
+          -0.6508056396629228,
+          -0.28352354431395876
+        ],
+        [
+          0.5677320157436727,
+          0.6567360623767327,
+          -0.4795833443342756
+        ],
+        [
+          0.6250871905788115,
+          0.16955755293362215,
+          0.7693019465424605
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.1199999999999999,
+    "stress_fd_relative_errors": [
+      2.3008625253291178e-08,
+      2.332815254135418e-10,
+      4.24842248769696e-11
+    ],
+    "energy_rotation_error": 4.423544863740858e-17,
+    "stress_rotation_error": 3.914996379937449e-15,
+    "angular_momentum_symmetry_error": 4.220764384040162e-17,
+    "tangent_symmetry_error": 1.5196767214369716e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-006",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 1,
+      "state": 0,
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "F": [
+        [
+          0.82,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.1043152607484654,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1043152607484654
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9999999999999999,
+    "fiber_length": 0.82,
+    "stress_fd_relative_errors": [
+      5.408651882919567e-08,
+      5.411709284613648e-10,
+      2.82971422936524e-11
+    ],
+    "energy_rotation_error": 9.540979117872439e-18,
+    "stress_rotation_error": 2.9205152934128e-15,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 1.724619220174549e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-007",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 1,
+      "state": 1,
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "F": [
+        [
+          1.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.8944271909999159,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8944271909999159
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.25,
+    "stress_fd_relative_errors": [
+      5.1727365232148885e-08,
+      5.180266335367682e-10,
+      3.400874351367993e-11
+    ],
+    "energy_rotation_error": 6.938893903907228e-17,
+    "stress_rotation_error": 4.947315785004065e-15,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.64236837729976e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-008",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 1,
+      "state": 2,
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "F": [
+        [
+          1.0,
+          0.31,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.12
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      7.474363184773515e-06,
+      7.497449155251979e-07,
+      7.501222131850843e-08
+    ],
+    "energy_rotation_error": 1.3010426069826053e-17,
+    "stress_rotation_error": 1.985997210359285e-15,
+    "angular_momentum_symmetry_error": 1.5332934166833742e-19,
+    "tangent_symmetry_error": 4.4860156118327444e-11,
+    "tangent_at_nonsmooth_switch": true,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-009",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 1,
+      "state": 3,
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "F": [
+        [
+          1.08,
+          0.12,
+          0.03
+        ],
+        [
+          0.08,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.11,
+          1.04
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0123920000000002,
+    "fiber_length": 1.0829589096544707,
+    "stress_fd_relative_errors": [
+      4.6071874381169455e-08,
+      4.6073717152205804e-10,
+      3.014726893630832e-11
+    ],
+    "energy_rotation_error": 8.673617379884035e-18,
+    "stress_rotation_error": 1.9037070723347783e-15,
+    "angular_momentum_symmetry_error": 1.0971354589302191e-17,
+    "tangent_symmetry_error": 1.4023296129508426e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-010",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 1,
+      "state": 4,
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.05
+      ],
+      "F": [
+        [
+          0.7357624361666711,
+          -0.6508056396629228,
+          -0.28352354431395876
+        ],
+        [
+          0.5677320157436727,
+          0.6567360623767327,
+          -0.4795833443342756
+        ],
+        [
+          0.6250871905788115,
+          0.16955755293362215,
+          0.7693019465424605
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.1199999999999999,
+    "stress_fd_relative_errors": [
+      2.3037117612020527e-08,
+      2.3366247287997503e-10,
+      4.0874723620895684e-11
+    ],
+    "energy_rotation_error": 4.5102810375396984e-17,
+    "stress_rotation_error": 3.914737720360865e-15,
+    "angular_momentum_symmetry_error": 5.374844106186573e-17,
+    "tangent_symmetry_error": 1.5198647934242124e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-011",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 2,
+      "state": 0,
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.2
+      ],
+      "F": [
+        [
+          0.82,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.1043152607484654,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1043152607484654
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9999999999999999,
+    "fiber_length": 0.82,
+    "stress_fd_relative_errors": [
+      5.4086531667629754e-08,
+      5.420430424572422e-10,
+      3.042472203998125e-11
+    ],
+    "energy_rotation_error": 2.42861286636753e-17,
+    "stress_rotation_error": 2.912655603786455e-15,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 1.8123214302567493e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-012",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 2,
+      "state": 1,
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.2
+      ],
+      "F": [
+        [
+          1.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.8944271909999159,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8944271909999159
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.25,
+    "stress_fd_relative_errors": [
+      5.172735761454416e-08,
+      5.183748141392172e-10,
+      3.9519996731508167e-11
+    ],
+    "energy_rotation_error": 5.551115123125783e-17,
+    "stress_rotation_error": 4.944823715084515e-15,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.81487430727452e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-013",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 2,
+      "state": 2,
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.2
+      ],
+      "F": [
+        [
+          1.0,
+          0.31,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.12
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      7.474363161299515e-06,
+      7.497450655163113e-07,
+      7.500786103640212e-08
+    ],
+    "energy_rotation_error": 4.336808689942018e-18,
+    "stress_rotation_error": 1.9822250327477816e-15,
+    "angular_momentum_symmetry_error": 1.5332934166833742e-19,
+    "tangent_symmetry_error": 4.531495738728108e-11,
+    "tangent_at_nonsmooth_switch": true,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-014",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 2,
+      "state": 3,
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.2
+      ],
+      "F": [
+        [
+          1.08,
+          0.12,
+          0.03
+        ],
+        [
+          0.08,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.11,
+          1.04
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0123920000000002,
+    "fiber_length": 1.0829589096544707,
+    "stress_fd_relative_errors": [
+      4.6073265059200106e-08,
+      4.600605119172283e-10,
+      5.654600130865763e-11
+    ],
+    "energy_rotation_error": 1.0408340855860843e-17,
+    "stress_rotation_error": 1.9272723168770427e-15,
+    "angular_momentum_symmetry_error": 1.0971354589302191e-17,
+    "tangent_symmetry_error": 1.404643571571702e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-015",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 2,
+      "state": 4,
+      "coefficients": [
+        0.1,
+        0.02,
+        5.0,
+        0.3,
+        4.0,
+        0.2
+      ],
+      "F": [
+        [
+          0.7357624361666711,
+          -0.6508056396629228,
+          -0.28352354431395876
+        ],
+        [
+          0.5677320157436727,
+          0.6567360623767327,
+          -0.4795833443342756
+        ],
+        [
+          0.6250871905788115,
+          0.16955755293362215,
+          0.7693019465424605
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.1199999999999999,
+    "stress_fd_relative_errors": [
+      2.3126788299189025e-08,
+      2.346497070592941e-10,
+      4.8106720338933084e-11
+    ],
+    "energy_rotation_error": 4.5102810375396984e-17,
+    "stress_rotation_error": 3.919615936740501e-15,
+    "angular_momentum_symmetry_error": 1.962615573354719e-17,
+    "tangent_symmetry_error": 1.5244083074113955e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-016",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 3,
+      "state": 0,
+      "coefficients": [
+        0.05,
+        0.08,
+        20.0,
+        0.5,
+        12.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.82,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.1043152607484654,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1043152607484654
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9999999999999999,
+    "fiber_length": 0.82,
+    "stress_fd_relative_errors": [
+      2.120290032416254e-07,
+      2.120920626298226e-09,
+      5.102957931455786e-11
+    ],
+    "energy_rotation_error": 1.734723475976807e-17,
+    "stress_rotation_error": 1.1706146599690102e-14,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 1.7457679352076786e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-017",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 3,
+      "state": 1,
+      "coefficients": [
+        0.05,
+        0.08,
+        20.0,
+        0.5,
+        12.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.8944271909999159,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8944271909999159
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.25,
+    "stress_fd_relative_errors": [
+      1.9991037987382732e-07,
+      2.001824167129278e-09,
+      5.6087770256625633e-11
+    ],
+    "energy_rotation_error": 9.020562075079397e-17,
+    "stress_rotation_error": 1.9751099034981572e-14,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.645181206873821e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-018",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 3,
+      "state": 2,
+      "coefficients": [
+        0.05,
+        0.08,
+        20.0,
+        0.5,
+        12.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.31,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.12
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      1.2399831523460589e-05,
+      1.2489933794431264e-06,
+      1.2503358777626844e-07
+    ],
+    "energy_rotation_error": 6.938893903907228e-18,
+    "stress_rotation_error": 7.839261176693409e-15,
+    "angular_momentum_symmetry_error": 9.813077866773595e-18,
+    "tangent_symmetry_error": 4.333003933439718e-11,
+    "tangent_at_nonsmooth_switch": true,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-019",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 3,
+      "state": 3,
+      "coefficients": [
+        0.05,
+        0.08,
+        20.0,
+        0.5,
+        12.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.08,
+          0.12,
+          0.03
+        ],
+        [
+          0.08,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.11,
+          1.04
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0123920000000002,
+    "fiber_length": 1.0829589096544707,
+    "stress_fd_relative_errors": [
+      1.8013062122670502e-07,
+      1.7997240683065913e-09,
+      5.317429767894351e-11
+    ],
+    "energy_rotation_error": 3.469446951953614e-17,
+    "stress_rotation_error": 7.583446005965345e-15,
+    "angular_momentum_symmetry_error": 7.178695726944351e-18,
+    "tangent_symmetry_error": 1.4183481296102296e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-020",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 3,
+      "state": 4,
+      "coefficients": [
+        0.05,
+        0.08,
+        20.0,
+        0.5,
+        12.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.7357624361666711,
+          -0.6508056396629228,
+          -0.28352354431395876
+        ],
+        [
+          0.5677320157436727,
+          0.6567360623767327,
+          -0.4795833443342756
+        ],
+        [
+          0.6250871905788115,
+          0.16955755293362215,
+          0.7693019465424605
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.1199999999999999,
+    "stress_fd_relative_errors": [
+      8.951143993310391e-08,
+      8.988638804071989e-10,
+      6.886012172631747e-11
+    ],
+    "energy_rotation_error": 9.974659986866641e-17,
+    "stress_rotation_error": 1.5603049115406912e-14,
+    "angular_momentum_symmetry_error": 5.96906223549092e-17,
+    "tangent_symmetry_error": 1.51649217145494e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-021",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 4,
+      "state": 0,
+      "coefficients": [
+        0.05,
+        0.08,
+        20.0,
+        0.5,
+        12.0,
+        0.05
+      ],
+      "F": [
+        [
+          0.82,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.1043152607484654,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1043152607484654
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9999999999999999,
+    "fiber_length": 0.82,
+    "stress_fd_relative_errors": [
+      2.12029005009427e-07,
+      2.1211780441303554e-09,
+      5.139477128690254e-11
+    ],
+    "energy_rotation_error": 2.2551405187698492e-17,
+    "stress_rotation_error": 1.1702132868717643e-14,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 1.745758262742512e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-022",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 4,
+      "state": 1,
+      "coefficients": [
+        0.05,
+        0.08,
+        20.0,
+        0.5,
+        12.0,
+        0.05
+      ],
+      "F": [
+        [
+          1.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.8944271909999159,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8944271909999159
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.25,
+    "stress_fd_relative_errors": [
+      1.9991033052035582e-07,
+      2.002307505433456e-09,
+      5.6509396447083574e-11
+    ],
+    "energy_rotation_error": 8.326672684688674e-17,
+    "stress_rotation_error": 1.9723777333989377e-14,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.645128676119644e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-023",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 4,
+      "state": 2,
+      "coefficients": [
+        0.05,
+        0.08,
+        20.0,
+        0.5,
+        12.0,
+        0.05
+      ],
+      "F": [
+        [
+          1.0,
+          0.31,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.12
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      1.239983152142069e-05,
+      1.2489934294369572e-06,
+      1.25032423471683e-07
+    ],
+    "energy_rotation_error": 1.214306433183765e-17,
+    "stress_rotation_error": 7.834528153141527e-15,
+    "angular_momentum_symmetry_error": 9.813077866773595e-18,
+    "tangent_symmetry_error": 4.3343342113317947e-11,
+    "tangent_at_nonsmooth_switch": true,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-024",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 4,
+      "state": 3,
+      "coefficients": [
+        0.05,
+        0.08,
+        20.0,
+        0.5,
+        12.0,
+        0.05
+      ],
+      "F": [
+        [
+          1.08,
+          0.12,
+          0.03
+        ],
+        [
+          0.08,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.11,
+          1.04
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0123920000000002,
+    "fiber_length": 1.0829589096544707,
+    "stress_fd_relative_errors": [
+      1.8013109600844173e-07,
+      1.799580041018083e-09,
+      6.01574583513817e-11
+    ],
+    "energy_rotation_error": 3.469446951953614e-17,
+    "stress_rotation_error": 7.575568999675188e-15,
+    "angular_momentum_symmetry_error": 5.240185877925385e-18,
+    "tangent_symmetry_error": 1.418014615063011e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-025",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 4,
+      "state": 4,
+      "coefficients": [
+        0.05,
+        0.08,
+        20.0,
+        0.5,
+        12.0,
+        0.05
+      ],
+      "F": [
+        [
+          0.7357624361666711,
+          -0.6508056396629228,
+          -0.28352354431395876
+        ],
+        [
+          0.5677320157436727,
+          0.6567360623767327,
+          -0.4795833443342756
+        ],
+        [
+          0.6250871905788115,
+          0.16955755293362215,
+          0.7693019465424605
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.1199999999999999,
+    "stress_fd_relative_errors": [
+      8.95396263267984e-08,
+      8.991788318307137e-10,
+      6.873621510666929e-11
+    ],
+    "energy_rotation_error": 1.0061396160665481e-16,
+    "stress_rotation_error": 1.558614005755487e-14,
+    "angular_momentum_symmetry_error": 8.384297404680616e-17,
+    "tangent_symmetry_error": 1.5152007409099042e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-026",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 5,
+      "state": 0,
+      "coefficients": [
+        0.05,
+        0.08,
+        20.0,
+        0.5,
+        12.0,
+        0.2
+      ],
+      "F": [
+        [
+          0.82,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.1043152607484654,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1043152607484654
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9999999999999999,
+    "fiber_length": 0.82,
+    "stress_fd_relative_errors": [
+      2.120289905648632e-07,
+      2.1220255735920234e-09,
+      5.2420417732525204e-11
+    ],
+    "energy_rotation_error": 3.8163916471489756e-17,
+    "stress_rotation_error": 1.1694054085575157e-14,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 1.7235317622407898e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-027",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 5,
+      "state": 1,
+      "coefficients": [
+        0.05,
+        0.08,
+        20.0,
+        0.5,
+        12.0,
+        0.2
+      ],
+      "F": [
+        [
+          1.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.8944271909999159,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8944271909999159
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.25,
+    "stress_fd_relative_errors": [
+      1.9991042841505063e-07,
+      2.0022923869430993e-09,
+      5.939458348863061e-11
+    ],
+    "energy_rotation_error": 8.326672684688674e-17,
+    "stress_rotation_error": 1.973234871015175e-14,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.557433325109308e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-028",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 5,
+      "state": 2,
+      "coefficients": [
+        0.05,
+        0.08,
+        20.0,
+        0.5,
+        12.0,
+        0.2
+      ],
+      "F": [
+        [
+          1.0,
+          0.31,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.12
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      1.2399831497954907e-05,
+      1.2489935794279902e-06,
+      1.2502806320326047e-07
+    ],
+    "energy_rotation_error": 2.949029909160572e-17,
+    "stress_rotation_error": 7.811994033893978e-15,
+    "angular_momentum_symmetry_error": 9.813077866773595e-18,
+    "tangent_symmetry_error": 4.33048875696758e-11,
+    "tangent_at_nonsmooth_switch": true,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-029",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 5,
+      "state": 3,
+      "coefficients": [
+        0.05,
+        0.08,
+        20.0,
+        0.5,
+        12.0,
+        0.2
+      ],
+      "F": [
+        [
+          1.08,
+          0.12,
+          0.03
+        ],
+        [
+          0.08,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.11,
+          1.04
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0123920000000002,
+    "fiber_length": 1.0829589096544707,
+    "stress_fd_relative_errors": [
+      1.8013252561396795e-07,
+      1.798893682653058e-09,
+      8.292452172836704e-11
+    ],
+    "energy_rotation_error": 3.469446951953614e-17,
+    "stress_rotation_error": 7.592431044497826e-15,
+    "angular_momentum_symmetry_error": 5.240185877925385e-18,
+    "tangent_symmetry_error": 1.4179585709204623e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-030",
+    "family": "active_muscle_surrogate",
+    "configuration": {
+      "parameter_set": 5,
+      "state": 4,
+      "coefficients": [
+        0.05,
+        0.08,
+        20.0,
+        0.5,
+        12.0,
+        0.2
+      ],
+      "F": [
+        [
+          0.7357624361666711,
+          -0.6508056396629228,
+          -0.28352354431395876
+        ],
+        [
+          0.5677320157436727,
+          0.6567360623767327,
+          -0.4795833443342756
+        ],
+        [
+          0.6250871905788115,
+          0.16955755293362215,
+          0.7693019465424605
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.1199999999999999,
+    "stress_fd_relative_errors": [
+      8.962527929207834e-08,
+      9.002163507142649e-10,
+      7.402810169230713e-11
+    ],
+    "energy_rotation_error": 1.0061396160665481e-16,
+    "stress_rotation_error": 1.563177097900364e-14,
+    "angular_momentum_symmetry_error": 3.925231146709438e-17,
+    "tangent_symmetry_error": 1.5187786112947778e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  }
+]
