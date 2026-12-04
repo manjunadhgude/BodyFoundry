@@ -1,0 +1,32 @@
+# BodyFoundry empirical biomechanics research lab
+Checkpoint: 2026-12-05 (India). Baseline: [V20 development](https://github.com/manjunadhgude/BodyFoundry/releases/tag/v20.0.0-development). Do not replace this baseline with V15. V20 has source ZIP in release assets, not on main. Local copy unavailable in initial lab session. No new Android release is claimed.
+
+## Six open validation areas
+1. Muscle contraction/deformation: need dynamic, spatially resolved in-vivo evidence, not just static equilibrium and affine mesh-volume checks.
+2. Tendon: experimental force–elongation and time-dependent behavior.
+3. Ligament: individual anatomical paths, state-dependent strains and joint-level mechanical response.
+4. Cartilage: local contact, compression, fluid transport and time-dependent recovery.
+5. Incorrect-form gym animations: independent reviews of actual rendered motions, not merely labels inherited from source recordings.
+6. Coupled biomechanics: contact and force transmission validated under observed task-specific conditions.
+
+## Candidate empirical benchmarks (source discovery only)
+| Source | Measurement/data | Proposed use | Limit / access task |
+|---|---|---|---|
+| [Rosa et al. ultrasound data](https://doi.org/10.5061/dryad.vq83bk3rp) | Dynamic soleus ultrasound, 6 subjects and 5 tasks | Fascicle length tracking during calf raises and ankle motion | Raw imaging is 8.77 GB; verify licensing and extract measured trajectories; not whole-body |
+| [Open Knee(s), 2021 data paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC7890148/) / [project](https://simtk.org/projects/openknee) | Specimen-specific MRI and mechanical testing | Tissue geometry and joint mechanics | Cadaver measurements; identify independent trials and license per file |
+| [University of Denver Natural Knee Data](https://digitalcommons.du.edu/natural_knee_data/) | Experimental, imaging and computational modeling data for 7 knees, 5 cadaver donors | External knee validation distinct from Open Knee(s) | Confirm access/license and compatible load boundary conditions |
+| [Grand Challenge Knee Loads](https://pmc.ncbi.nlm.nih.gov/articles/PMC4067494/) / [project](https://simtk.org/home/kneeloads) | Instrumented implant in-vivo forces, motion, EMG and strength | Joint force prediction benchmark | Knee arthroplasty subjects, not healthy knees/cartilage; verify trial conditions |
+| [BodyMTS repository](https://github.com/Privcy/mts-squats-deadlifts) | Authors report 1,905 repetitions, five squat/deadlift variants, two physical therapist label reviewers | Candidate independently labeled gym motions | Actual raw video access and license unverified; no independent review of our rendered animation |
+| [Multi-view gym video dataset v3](https://doi.org/10.17632/kgbb3yn47p.3) | 26 subjects, seven exercises, three views, good/bad labels | Candidate observed gym motion reconstruction | Verify labeler qualifications, license, camera calibration and files |
+| [Stanford FAIR movement datasets](https://faircenter.stanford.edu/resources/datasets/) | Collection of movement datasets including motion capture and force plate data | Identify task-specific coupled dynamics benchmark | Check individual datasets and exact measured signals |
+
+## Research release gates
+- Separate numerical verification (code solves equations) from empirical validation (real measured outcomes match), and independent review (qualified reviewers actually examine our output). Never merge these evidence levels.
+- Pin exact data files, versions, licenses, hashes, units, coordinate conventions, split IDs and source citations.
+- Use subject-level holdouts, report uncertainties and residuals, record failed cases, sensitivity and range of applicability. Do not fit and validate against the same measurements.
+- For animation, compare motion reconstruction to source with joint/path errors; independently review the actual rendered animation before teaching it as a validated example. Inherited labels alone are insufficient.
+- Do not estimate personal injury probability from tissue stress or form labels. Do not claim universal 100% accuracy.
+- Keep experiments in this branch; do not automatically merge into production or publish an APK. No data redistributed until rights confirmed.
+
+## Current activity
+2026-12-05: verified V20 release metadata, established benchmark candidates and research branch. No new experiments executed or scientific acceptance gates closed in this checkpoint. Next: retrieve a small, licensed measured dataset and implement a reproducible test that compares predictions against it. Maintain a dated ledger of numerical results and failures here.
