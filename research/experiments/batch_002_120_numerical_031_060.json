@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "B002-031",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 0,
+      "state": 0,
+      "coefficients": [
+        0.03,
+        0.01,
+        10.0,
+        1.0,
+        2.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.82,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.1043152607484654,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1043152607484654
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9999999999999999,
+    "fiber_length": 0.82,
+    "stress_fd_relative_errors": [
+      1.0538680497852059e-07,
+      1.0538758699216533e-09,
+      1.3734843165228925e-11
+    ],
+    "energy_rotation_error": 2.168404344971009e-18,
+    "stress_rotation_error": 5.8825113524709734e-15,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 1.8989708886335927e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-032",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 0,
+      "state": 1,
+      "coefficients": [
+        0.03,
+        0.01,
+        10.0,
+        1.0,
+        2.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.8944271909999159,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8944271909999159
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.25,
+    "stress_fd_relative_errors": [
+      1.0128845074347428e-07,
+      1.0129772285452015e-09,
+      2.8435443510706125e-11
+    ],
+    "energy_rotation_error": 2.0816681711721685e-17,
+    "stress_rotation_error": 9.840613188372442e-15,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.728690282443364e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-033",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 0,
+      "state": 2,
+      "coefficients": [
+        0.03,
+        0.01,
+        10.0,
+        1.0,
+        2.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.31,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.12
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      2.4949847902374666e-05,
+      2.4994982241205843e-06,
+      2.500020920319737e-07
+    ],
+    "energy_rotation_error": 4.336808689942018e-18,
+    "stress_rotation_error": 3.9268296698746185e-15,
+    "angular_momentum_symmetry_error": 1.3100464694813462e-18,
+    "tangent_symmetry_error": 4.2593051545752115e-11,
+    "tangent_at_nonsmooth_switch": true,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-034",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 0,
+      "state": 3,
+      "coefficients": [
+        0.03,
+        0.01,
+        10.0,
+        1.0,
+        2.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.08,
+          0.12,
+          0.03
+        ],
+        [
+          0.08,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.11,
+          1.04
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0123920000000002,
+    "fiber_length": 1.0829589096544707,
+    "stress_fd_relative_errors": [
+      9.009220918046887e-08,
+      8.995576865100127e-10,
+      3.675545246254096e-11
+    ],
+    "energy_rotation_error": 2.5153490401663703e-17,
+    "stress_rotation_error": 3.7982205274294434e-15,
+    "angular_momentum_symmetry_error": 5.485677294651096e-18,
+    "tangent_symmetry_error": 1.4030533520404158e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-035",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 0,
+      "state": 4,
+      "coefficients": [
+        0.03,
+        0.01,
+        10.0,
+        1.0,
+        2.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.7357624361666711,
+          -0.6508056396629228,
+          -0.28352354431395876
+        ],
+        [
+          0.5677320157436727,
+          0.6567360623767327,
+          -0.4795833443342756
+        ],
+        [
+          0.6250871905788115,
+          0.16955755293362215,
+          0.7693019465424605
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.1199999999999999,
+    "stress_fd_relative_errors": [
+      4.421542737234307e-08,
+      4.433987985689633e-10,
+      2.1336813338932092e-11
+    ],
+    "energy_rotation_error": 1.734723475976807e-17,
+    "stress_rotation_error": 7.772333950366867e-15,
+    "angular_momentum_symmetry_error": 2.1942709178604383e-17,
+    "tangent_symmetry_error": 1.5016058094565994e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-036",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 1,
+      "state": 0,
+      "coefficients": [
+        0.03,
+        0.01,
+        10.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.82,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.1043152607484654,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1043152607484654
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9999999999999999,
+    "fiber_length": 0.82,
+    "stress_fd_relative_errors": [
+      1.0538680497852059e-07,
+      1.0538758699216533e-09,
+      1.3734843165228925e-11
+    ],
+    "energy_rotation_error": 2.168404344971009e-18,
+    "stress_rotation_error": 5.8825113524709734e-15,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 1.8989708886335927e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-037",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 1,
+      "state": 1,
+      "coefficients": [
+        0.03,
+        0.01,
+        10.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.8944271909999159,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8944271909999159
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.25,
+    "stress_fd_relative_errors": [
+      1.016488804038406e-07,
+      1.0188075505861097e-09,
+      7.439841912880128e-11
+    ],
+    "energy_rotation_error": 2.7755575615628914e-17,
+    "stress_rotation_error": 9.460407119258165e-15,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.002517105777839e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-038",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 1,
+      "state": 2,
+      "coefficients": [
+        0.03,
+        0.01,
+        10.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.31,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.12
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      7.494978197861535e-05,
+      7.499498158633545e-06,
+      7.500020894683444e-07
+    ],
+    "energy_rotation_error": 4.336808689942018e-18,
+    "stress_rotation_error": 3.9268296698746185e-15,
+    "angular_momentum_symmetry_error": 1.3100464694813462e-18,
+    "tangent_symmetry_error": 4.212024873921072e-11,
+    "tangent_at_nonsmooth_switch": true,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-039",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 1,
+      "state": 3,
+      "coefficients": [
+        0.03,
+        0.01,
+        10.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.08,
+          0.12,
+          0.03
+        ],
+        [
+          0.08,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.11,
+          1.04
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0123920000000002,
+    "fiber_length": 1.0829589096544707,
+    "stress_fd_relative_errors": [
+      8.57719883410345e-08,
+      8.559847028049485e-10,
+      6.499889181156573e-11
+    ],
+    "energy_rotation_error": 2.42861286636753e-17,
+    "stress_rotation_error": 3.815875926324732e-15,
+    "angular_momentum_symmetry_error": 5.485677294651096e-18,
+    "tangent_symmetry_error": 1.3727647954551513e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-040",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 1,
+      "state": 4,
+      "coefficients": [
+        0.03,
+        0.01,
+        10.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.7357624361666711,
+          -0.6508056396629228,
+          -0.28352354431395876
+        ],
+        [
+          0.5677320157436727,
+          0.6567360623767327,
+          -0.4795833443342756
+        ],
+        [
+          0.6250871905788115,
+          0.16955755293362215,
+          0.7693019465424605
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.1199999999999999,
+    "stress_fd_relative_errors": [
+      4.349362664960899e-08,
+      4.3620184334820903e-10,
+      6.480409970453231e-11
+    ],
+    "energy_rotation_error": 1.734723475976807e-17,
+    "stress_rotation_error": 7.738093293363584e-15,
+    "angular_momentum_symmetry_error": 3.925231146709438e-17,
+    "tangent_symmetry_error": 1.4453579825303857e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-041",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 2,
+      "state": 0,
+      "coefficients": [
+        0.03,
+        0.01,
+        10.0,
+        8.0,
+        12.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.82,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.1043152607484654,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1043152607484654
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9999999999999999,
+    "fiber_length": 0.82,
+    "stress_fd_relative_errors": [
+      1.0538680497852059e-07,
+      1.0538758699216533e-09,
+      1.3734843165228925e-11
+    ],
+    "energy_rotation_error": 2.168404344971009e-18,
+    "stress_rotation_error": 5.8825113524709734e-15,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 1.8989708886335927e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-042",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 2,
+      "state": 1,
+      "coefficients": [
+        0.03,
+        0.01,
+        10.0,
+        8.0,
+        12.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.8944271909999159,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8944271909999159
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.25,
+    "stress_fd_relative_errors": [
+      1.7486924042284144e-07,
+      1.7550834079362164e-09,
+      6.78390585969442e-11
+    ],
+    "energy_rotation_error": 0.0,
+    "stress_rotation_error": 2.316550145727406e-15,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 3.6639270760227264e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-043",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 2,
+      "state": 2,
+      "coefficients": [
+        0.03,
+        0.01,
+        10.0,
+        8.0,
+        12.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.31,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.12
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      0.00019994977103210298,
+      1.9999498152744305e-05,
+      2.0000019758765825e-06
+    ],
+    "energy_rotation_error": 4.336808689942018e-18,
+    "stress_rotation_error": 3.9268296698746185e-15,
+    "angular_momentum_symmetry_error": 1.3100464694813462e-18,
+    "tangent_symmetry_error": 4.083516936805532e-11,
+    "tangent_at_nonsmooth_switch": true,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-044",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 2,
+      "state": 3,
+      "coefficients": [
+        0.03,
+        0.01,
+        10.0,
+        8.0,
+        12.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.08,
+          0.12,
+          0.03
+        ],
+        [
+          0.08,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.11,
+          1.04
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0123920000000002,
+    "fiber_length": 1.0829589096544707,
+    "stress_fd_relative_errors": [
+      9.546440355409913e-08,
+      9.576536307392421e-10,
+      1.4789766414044777e-10
+    ],
+    "energy_rotation_error": 2.42861286636753e-17,
+    "stress_rotation_error": 3.805667026337352e-15,
+    "angular_momentum_symmetry_error": 2.4532694666933987e-18,
+    "tangent_symmetry_error": 1.2759852298596495e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-045",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 2,
+      "state": 4,
+      "coefficients": [
+        0.03,
+        0.01,
+        10.0,
+        8.0,
+        12.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.7357624361666711,
+          -0.6508056396629228,
+          -0.28352354431395876
+        ],
+        [
+          0.5677320157436727,
+          0.6567360623767327,
+          -0.4795833443342756
+        ],
+        [
+          0.6250871905788115,
+          0.16955755293362215,
+          0.7693019465424605
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.1199999999999999,
+    "stress_fd_relative_errors": [
+      7.540614311640894e-08,
+      7.508199542576735e-10,
+      1.6885338569746427e-10
+    ],
+    "energy_rotation_error": 1.3877787807814457e-17,
+    "stress_rotation_error": 6.872794456892742e-15,
+    "angular_momentum_symmetry_error": 1.9316928548883748e-16,
+    "tangent_symmetry_error": 1.3423664901178987e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-046",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 3,
+      "state": 0,
+      "coefficients": [
+        0.12,
+        0.05,
+        50.0,
+        1.0,
+        2.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.82,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.1043152607484654,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1043152607484654
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9999999999999999,
+    "fiber_length": 0.82,
+    "stress_fd_relative_errors": [
+      5.265640818585964e-07,
+      5.265922689319986e-09,
+      6.666598732321554e-11
+    ],
+    "energy_rotation_error": 1.0408340855860843e-17,
+    "stress_rotation_error": 2.940863283692853e-14,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 1.9163026948436754e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-047",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 3,
+      "state": 1,
+      "coefficients": [
+        0.12,
+        0.05,
+        50.0,
+        1.0,
+        2.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.8944271909999159,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8944271909999159
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.25,
+    "stress_fd_relative_errors": [
+      5.11385979073913e-07,
+      5.115601466142219e-09,
+      9.546270947837623e-11
+    ],
+    "energy_rotation_error": 9.71445146547012e-17,
+    "stress_rotation_error": 4.9226252364627504e-14,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.707910176458824e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-048",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 3,
+      "state": 2,
+      "coefficients": [
+        0.12,
+        0.05,
+        50.0,
+        1.0,
+        2.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.31,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.12
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      2.4751444469739565e-05,
+      2.497494354962037e-06,
+      2.5000736298821276e-07
+    ],
+    "energy_rotation_error": 1.3877787807814457e-17,
+    "stress_rotation_error": 1.9624842829006758e-14,
+    "angular_momentum_symmetry_error": 9.199760500100244e-19,
+    "tangent_symmetry_error": 4.269798512927305e-11,
+    "tangent_at_nonsmooth_switch": true,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-049",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 3,
+      "state": 3,
+      "coefficients": [
+        0.12,
+        0.05,
+        50.0,
+        1.0,
+        2.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.08,
+          0.12,
+          0.03
+        ],
+        [
+          0.08,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.11,
+          1.04
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0123920000000002,
+    "fiber_length": 1.0829589096544707,
+    "stress_fd_relative_errors": [
+      4.0759498579894423e-07,
+      4.070630319384389e-09,
+      1.1985424202241136e-10
+    ],
+    "energy_rotation_error": 1.231653667943533e-16,
+    "stress_rotation_error": 1.695551981215643e-14,
+    "angular_momentum_symmetry_error": 1.779037887454988e-17,
+    "tangent_symmetry_error": 1.4085436532352687e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-050",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 3,
+      "state": 4,
+      "coefficients": [
+        0.12,
+        0.05,
+        50.0,
+        1.0,
+        2.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.7357624361666711,
+          -0.6508056396629228,
+          -0.28352354431395876
+        ],
+        [
+          0.5677320157436727,
+          0.6567360623767327,
+          -0.4795833443342756
+        ],
+        [
+          0.6250871905788115,
+          0.16955755293362215,
+          0.7693019465424605
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.1199999999999999,
+    "stress_fd_relative_errors": [
+      2.2427345939024633e-07,
+      2.2472678128799552e-09,
+      6.451355580114757e-11
+    ],
+    "energy_rotation_error": 8.326672684688674e-17,
+    "stress_rotation_error": 3.8789250221115806e-14,
+    "angular_momentum_symmetry_error": 5.2845041577819695e-17,
+    "tangent_symmetry_error": 1.522331556056033e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-051",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 4,
+      "state": 0,
+      "coefficients": [
+        0.12,
+        0.05,
+        50.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.82,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.1043152607484654,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1043152607484654
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9999999999999999,
+    "fiber_length": 0.82,
+    "stress_fd_relative_errors": [
+      5.265640818585964e-07,
+      5.265922689319986e-09,
+      6.666598732321554e-11
+    ],
+    "energy_rotation_error": 1.0408340855860843e-17,
+    "stress_rotation_error": 2.940863283692853e-14,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 1.9163026948436754e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-052",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 4,
+      "state": 1,
+      "coefficients": [
+        0.12,
+        0.05,
+        50.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.8944271909999159,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8944271909999159
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.25,
+    "stress_fd_relative_errors": [
+      4.5873997875782224e-07,
+      4.589078143669131e-09,
+      1.0840354325045348e-10
+    ],
+    "energy_rotation_error": 8.326672684688674e-17,
+    "stress_rotation_error": 4.5054974114283865e-14,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.649279179549901e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-053",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 4,
+      "state": 2,
+      "coefficients": [
+        0.12,
+        0.05,
+        50.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.31,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.12
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      7.47497414291212e-05,
+      7.497492654964681e-06,
+      7.500075662352952e-07
+    ],
+    "energy_rotation_error": 1.3877787807814457e-17,
+    "stress_rotation_error": 1.9624842829006758e-14,
+    "angular_momentum_symmetry_error": 9.199760500100244e-19,
+    "tangent_symmetry_error": 4.2608147592964576e-11,
+    "tangent_at_nonsmooth_switch": true,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-054",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 4,
+      "state": 3,
+      "coefficients": [
+        0.12,
+        0.05,
+        50.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.08,
+          0.12,
+          0.03
+        ],
+        [
+          0.08,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.11,
+          1.04
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0123920000000002,
+    "fiber_length": 1.0829589096544707,
+    "stress_fd_relative_errors": [
+      3.6594756906689955e-07,
+      3.6541545194178833e-09,
+      1.2787881983558694e-10
+    ],
+    "energy_rotation_error": 1.214306433183765e-16,
+    "stress_rotation_error": 1.5419440112483353e-14,
+    "angular_momentum_symmetry_error": 2.0031239937374944e-18,
+    "tangent_symmetry_error": 1.405136386185628e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-055",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 4,
+      "state": 4,
+      "coefficients": [
+        0.12,
+        0.05,
+        50.0,
+        3.0,
+        5.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.7357624361666711,
+          -0.6508056396629228,
+          -0.28352354431395876
+        ],
+        [
+          0.5677320157436727,
+          0.6567360623767327,
+          -0.4795833443342756
+        ],
+        [
+          0.6250871905788115,
+          0.16955755293362215,
+          0.7693019465424605
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.1199999999999999,
+    "stress_fd_relative_errors": [
+      2.2115937460836305e-07,
+      2.2166117168590278e-09,
+      7.697604241905739e-11
+    ],
+    "energy_rotation_error": 8.326672684688674e-17,
+    "stress_rotation_error": 3.875779713474778e-14,
+    "angular_momentum_symmetry_error": 5.551115123125783e-17,
+    "tangent_symmetry_error": 1.5099574576434644e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-056",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 5,
+      "state": 0,
+      "coefficients": [
+        0.12,
+        0.05,
+        50.0,
+        8.0,
+        12.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.82,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.1043152607484654,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.1043152607484654
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9999999999999999,
+    "fiber_length": 0.82,
+    "stress_fd_relative_errors": [
+      5.265640818585964e-07,
+      5.265922689319986e-09,
+      6.666598732321554e-11
+    ],
+    "energy_rotation_error": 1.0408340855860843e-17,
+    "stress_rotation_error": 2.940863283692853e-14,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 1.9163026948436754e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-057",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 5,
+      "state": 1,
+      "coefficients": [
+        0.12,
+        0.05,
+        50.0,
+        8.0,
+        12.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.8944271909999159,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.8944271909999159
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.25,
+    "stress_fd_relative_errors": [
+      1.8725144842691675e-07,
+      1.87798082657097e-09,
+      7.119085974426666e-11
+    ],
+    "energy_rotation_error": 1.1102230246251565e-16,
+    "stress_rotation_error": 1.1415777251477245e-14,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.22720114398487e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-058",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 5,
+      "state": 2,
+      "coefficients": [
+        0.12,
+        0.05,
+        50.0,
+        8.0,
+        12.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.31,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.12
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      0.00019974922349818157,
+      1.99974921238401e-05,
+      2.000007666037089e-06
+    ],
+    "energy_rotation_error": 1.3877787807814457e-17,
+    "stress_rotation_error": 1.9624842829006758e-14,
+    "angular_momentum_symmetry_error": 9.199760500100244e-19,
+    "tangent_symmetry_error": 4.237848622222892e-11,
+    "tangent_at_nonsmooth_switch": true,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-059",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 5,
+      "state": 3,
+      "coefficients": [
+        0.12,
+        0.05,
+        50.0,
+        8.0,
+        12.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.08,
+          0.12,
+          0.03
+        ],
+        [
+          0.08,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.11,
+          1.04
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0123920000000002,
+    "fiber_length": 1.0829589096544707,
+    "stress_fd_relative_errors": [
+      2.6639508514911646e-07,
+      2.659294309238554e-09,
+      1.4520086305000427e-10
+    ],
+    "energy_rotation_error": 1.1796119636642288e-16,
+    "stress_rotation_error": 1.1966308070423819e-14,
+    "angular_momentum_symmetry_error": 1.551731322570582e-18,
+    "tangent_symmetry_error": 1.3881573471256853e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-060",
+    "family": "tendon_ligament",
+    "configuration": {
+      "parameter_set": 5,
+      "state": 4,
+      "coefficients": [
+        0.12,
+        0.05,
+        50.0,
+        8.0,
+        12.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.7357624361666711,
+          -0.6508056396629228,
+          -0.28352354431395876
+        ],
+        [
+          0.5677320157436727,
+          0.6567360623767327,
+          -0.4795833443342756
+        ],
+        [
+          0.6250871905788115,
+          0.16955755293362215,
+          0.7693019465424605
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.1199999999999999,
+    "stress_fd_relative_errors": [
+      1.8475406051058796e-07,
+      1.8519002150622867e-09,
+      1.5912773613032728e-10
+    ],
+    "energy_rotation_error": 8.326672684688674e-17,
+    "stress_rotation_error": 3.306854764548267e-14,
+    "angular_momentum_symmetry_error": 1.4915705572981802e-16,
+    "tangent_symmetry_error": 1.4663876072716864e-10,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  }
+]
