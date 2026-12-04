@@ -1,0 +1,157 @@
+{
+  "dataset": "10.7910/DVN/XUTODT v3.1",
+  "donors": 8,
+  "rows": 32,
+  "geometry": {
+    "length_mm": {
+      "n": 31,
+      "mae": {
+        "pooled": 9.480073391363716,
+        "specific": 5.5222734254992325
+      },
+      "by_tissue": {
+        "ACL": {
+          "pooled": 6.874173280423281,
+          "specific": 5.000000000000001
+        },
+        "PCL": {
+          "pooled": 2.9158399470899488,
+          "specific": 2.8571428571428577
+        },
+        "MCL": {
+          "pooled": 19.021164021164022,
+          "specific": 11.190476190476192
+        },
+        "LCL": {
+          "pooled": 10.301752645502646,
+          "specific": 3.75
+        }
+      }
+    },
+    "ultrasound_area_mm2": {
+      "n": 29,
+      "mae": {
+        "pooled": 22.787402037281822,
+        "specific": 11.789545032721845
+      },
+      "by_tissue": {
+        "ACL": {
+          "pooled": 19.71756216049489,
+          "specific": 8.698882983801678
+        },
+        "PCL": {
+          "pooled": 30.114811704965422,
+          "specific": 29.714858543105382
+        },
+        "MCL": {
+          "pooled": 15.81435401310652,
+          "specific": 6.962522144077058
+        },
+        "LCL": {
+          "pooled": 26.463101684459446,
+          "specific": 5.659866976418548
+        }
+      }
+    },
+    "micrometer_area_mm2": {
+      "n": 31,
+      "mae": {
+        "pooled": 23.225972344256697,
+        "specific": 10.366421397849464
+      },
+      "by_tissue": {
+        "ACL": {
+          "pooled": 19.196273713624347,
+          "specific": 10.819925357142859
+        },
+        "PCL": {
+          "pooled": 27.2179243154762,
+          "specific": 17.75068571428572
+        },
+        "MCL": {
+          "pooled": 18.418862592592586,
+          "specific": 7.133714761904762
+        },
+        "LCL": {
+          "pooled": 27.469940036375654,
+          "specific": 5.357271428571429
+        }
+      }
+    }
+  },
+  "morphology": {
+    "ACL": {
+      "length_mm": {
+        "n": 8,
+        "mean": 34.375,
+        "sd": 5.629958132298016
+      },
+      "ultrasound_area_mm2": {
+        "n": 8,
+        "mean": 65.05429939852975,
+        "sd": 11.908220252960964
+      },
+      "micrometer_area_mm2": {
+        "n": 8,
+        "mean": 61.69221625,
+        "sd": 14.112711767298848
+      }
+    },
+    "PCL": {
+      "length_mm": {
+        "n": 8,
+        "mean": 40.0,
+        "sd": 3.779644730092272
+      },
+      "ultrasound_area_mm2": {
+        "n": 6,
+        "mean": 72.083983069726,
+        "sd": 38.25433476479343
+      },
+      "micrometer_area_mm2": {
+        "n": 8,
+        "mean": 66.00677499999999,
+        "sd": 23.702459222685853
+      }
+    },
+    "MCL": {
+      "length_mm": {
+        "n": 7,
+        "mean": 57.142857142857146,
+        "sd": 13.801311186847084
+      },
+      "ultrasound_area_mm2": {
+        "n": 7,
+        "mean": 30.080832511217903,
+        "sd": 8.126721810844185
+      },
+      "micrometer_area_mm2": {
+        "n": 7,
+        "mean": 25.02848857142857,
+        "sd": 10.002389210347744
+      }
+    },
+    "LCL": {
+      "length_mm": {
+        "n": 8,
+        "mean": 29.375,
+        "sd": 4.172614801981401
+      },
+      "ultrasound_area_mm2": {
+        "n": 8,
+        "mean": 18.873635553575408,
+        "sd": 5.732686497425952
+      },
+      "micrometer_area_mm2": {
+        "n": 8,
+        "mean": 15.0260025,
+        "sd": 5.505948519215377
+      }
+    }
+  },
+  "missing_constitutive_measurements": {
+    "failure_strain": 0,
+    "max_modulus": 0
+  },
+  "limitation": "Cross-donor comparison of static specimen morphology only. Not validation of stress-strain, stiffness, injury risk, or dynamic geometry."
+}
