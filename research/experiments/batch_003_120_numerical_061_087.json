@@ -1,0 +1,731 @@
+[
+  {
+    "id": "B003-061",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        1.0,
+        1.0,
+        0.02,
+        0.02,
+        1
+      ],
+      "elements": 8,
+      "time_steps": 10
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.035788767820851115,
+    "displacement_relative_nodal_l2": 0.022473173156416212,
+    "tolerance": 0.5084251375340425,
+    "max_step_mass_balance": 1.249000902703301e-16,
+    "max_momentum_residual": 5.9119376061289586e-15,
+    "max_fluid_residual": 1.1102230246251565e-16,
+    "max_BE_energy_identity_residual": 1.6668524199792145e-15,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.01372775044588459,
+    "initial_fluid_content": 0.6409857852460602,
+    "time_final": 5.167380365759226
+  },
+  {
+    "id": "B003-062",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        1.0,
+        1.0,
+        0.02,
+        0.02,
+        1
+      ],
+      "elements": 8,
+      "time_steps": 40
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.0003034927168162917,
+    "displacement_relative_nodal_l2": 0.013155377116844955,
+    "tolerance": 0.3584251375340424,
+    "max_step_mass_balance": 2.7929047963226594e-16,
+    "max_momentum_residual": 6.869504964868156e-15,
+    "max_fluid_residual": 2.0643209364124004e-16,
+    "max_BE_energy_identity_residual": 1.898153400951841e-15,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.005216997175254756,
+    "initial_fluid_content": 0.6409857852460602,
+    "time_final": 5.167380365759226
+  },
+  {
+    "id": "B003-063",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        1.0,
+        1.0,
+        0.02,
+        0.02,
+        1
+      ],
+      "elements": 8,
+      "time_steps": 160
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.009676148318652933,
+    "displacement_relative_nodal_l2": 0.022407469115290672,
+    "tolerance": 0.32092513753404245,
+    "max_step_mass_balance": 2.5500435096859064e-16,
+    "max_momentum_residual": 7.41073868937292e-15,
+    "max_fluid_residual": 2.484991379336776e-16,
+    "max_BE_energy_identity_residual": 2.639161540132426e-15,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.0030068735052546924,
+    "initial_fluid_content": 0.6409857852460602,
+    "time_final": 5.167380365759226
+  },
+  {
+    "id": "B003-064",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        1.0,
+        1.0,
+        0.02,
+        0.02,
+        1
+      ],
+      "elements": 16,
+      "time_steps": 10
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.04495539286796652,
+    "displacement_relative_nodal_l2": 0.04159798258701416,
+    "tolerance": 0.2771062843835106,
+    "max_step_mass_balance": 2.1510571102112408e-16,
+    "max_momentum_residual": 2.01574867908505e-14,
+    "max_fluid_residual": 2.185751579730777e-16,
+    "max_BE_energy_identity_residual": 2.6641015782313815e-15,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.01202415564525361,
+    "initial_fluid_content": 0.6472646122101416,
+    "time_final": 5.167380365759226
+  },
+  {
+    "id": "B003-065",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        1.0,
+        1.0,
+        0.02,
+        0.02,
+        1
+      ],
+      "elements": 16,
+      "time_steps": 40
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.009199260971118922,
+    "displacement_relative_nodal_l2": 0.0059567353872153495,
+    "tolerance": 0.12710628438351063,
+    "max_step_mass_balance": 2.0296264668928643e-16,
+    "max_momentum_residual": 1.6479873021779667e-14,
+    "max_fluid_residual": 2.393918396847994e-16,
+    "max_BE_energy_identity_residual": 5.119629763530864e-15,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.0035100720046059575,
+    "initial_fluid_content": 0.6472646122101416,
+    "time_final": 5.167380365759226
+  },
+  {
+    "id": "B003-066",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        1.0,
+        1.0,
+        0.02,
+        0.02,
+        1
+      ],
+      "elements": 16,
+      "time_steps": 160
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 8.481833763444281e-05,
+    "displacement_relative_nodal_l2": 0.0032975187482901956,
+    "tolerance": 0.0896062843835106,
+    "max_step_mass_balance": 2.458970527197124e-16,
+    "max_momentum_residual": 1.90056304028019e-14,
+    "max_fluid_residual": 3.434752482434078e-16,
+    "max_BE_energy_identity_residual": 6.537439250424264e-15,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.0012993902678543057,
+    "initial_fluid_content": 0.6472646122101416,
+    "time_final": 5.167380365759226
+  },
+  {
+    "id": "B003-067",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        1.0,
+        1.0,
+        0.02,
+        0.02,
+        1
+      ],
+      "elements": 32,
+      "time_steps": 10
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.04725014690824503,
+    "displacement_relative_nodal_l2": 0.0464089945188773,
+    "tolerance": 0.21927657109587767,
+    "max_step_mass_balance": 1.1518563880486e-15,
+    "max_momentum_residual": 3.366404377480592e-14,
+    "max_fluid_residual": 2.42861286636753e-16,
+    "max_BE_energy_identity_residual": 2.0635836789351103e-14,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.011607941971081226,
+    "initial_fluid_content": 0.6488305305467815,
+    "time_final": 5.167380365759226
+  },
+  {
+    "id": "B003-068",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        1.0,
+        1.0,
+        0.02,
+        0.02,
+        1
+      ],
+      "elements": 32,
+      "time_steps": 40
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.011578166159509014,
+    "displacement_relative_nodal_l2": 0.010765665544168166,
+    "tolerance": 0.06927657109587765,
+    "max_step_mass_balance": 5.2562121322097255e-16,
+    "max_momentum_residual": 4.6254666763445584e-14,
+    "max_fluid_residual": 2.706168622523819e-16,
+    "max_BE_energy_identity_residual": 1.7742561976910598e-14,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.003093346481925885,
+    "initial_fluid_content": 0.6488305305467815,
+    "time_final": 5.167380365759226
+  },
+  {
+    "id": "B003-069",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        1.0,
+        1.0,
+        0.02,
+        0.02,
+        1
+      ],
+      "elements": 32,
+      "time_steps": 160
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.0023162623973364475,
+    "displacement_relative_nodal_l2": 0.001511200973069049,
+    "tolerance": 0.031776571095877656,
+    "max_step_mass_balance": 7.411606051110908e-16,
+    "max_momentum_residual": 4.491892968694344e-14,
+    "max_fluid_residual": 3.157196726277789e-16,
+    "max_BE_energy_identity_residual": 1.8510304169972423e-14,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.0008826095858942562,
+    "initial_fluid_content": 0.6488305305467815,
+    "time_final": 5.167380365759226
+  },
+  {
+    "id": "B003-070",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        2.0,
+        0.8,
+        0.1,
+        0.01,
+        2
+      ],
+      "elements": 8,
+      "time_steps": 10
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.0006129846299339814,
+    "displacement_relative_nodal_l2": 0.05203828462725159,
+    "tolerance": 1.4337005501361697,
+    "max_step_mass_balance": 3.8163916471489756e-17,
+    "max_momentum_residual": 2.3314683517128287e-15,
+    "max_fluid_residual": 2.797880446221607e-17,
+    "max_BE_energy_identity_residual": 1.119980844177526e-16,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 2.962040335230398e-16,
+    "initial_fluid_content": 1.551710149261254e-15,
+    "time_final": 1.0638724282445466
+  },
+  {
+    "id": "B003-071",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        2.0,
+        0.8,
+        0.1,
+        0.01,
+        2
+      ],
+      "elements": 8,
+      "time_steps": 40
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.038038657180499674,
+    "displacement_relative_nodal_l2": 0.08753329857256487,
+    "tolerance": 1.2837005501361698,
+    "max_step_mass_balance": 4.0115480381963664e-17,
+    "max_momentum_residual": 2.886579864025407e-15,
+    "max_fluid_residual": 3.109296190632542e-17,
+    "max_BE_energy_identity_residual": 2.330899145572274e-16,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 3.7068872277279397e-16,
+    "initial_fluid_content": 1.551710149261254e-15,
+    "time_final": 1.0638724282445466
+  },
+  {
+    "id": "B003-072",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        2.0,
+        0.8,
+        0.1,
+        0.01,
+        2
+      ],
+      "elements": 8,
+      "time_steps": 160
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.04776266115096019,
+    "displacement_relative_nodal_l2": 0.09675631396518047,
+    "tolerance": 1.2462005501361697,
+    "max_step_mass_balance": 4.700016417724662e-17,
+    "max_momentum_residual": 3.747002708109903e-15,
+    "max_fluid_residual": 3.020638503682148e-17,
+    "max_BE_energy_identity_residual": 1.7109260853236975e-16,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 6.575957226667706e-16,
+    "initial_fluid_content": 1.551710149261254e-15,
+    "time_final": 1.0638724282445466
+  },
+  {
+    "id": "B003-073",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        2.0,
+        0.8,
+        0.1,
+        0.01,
+        2
+      ],
+      "elements": 16,
+      "time_steps": 10
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.03578876782085248,
+    "displacement_relative_nodal_l2": 0.022475647547521366,
+    "tolerance": 0.5084251375340425,
+    "max_step_mass_balance": 4.0440741033709315e-17,
+    "max_momentum_residual": 4.232725281383409e-15,
+    "max_fluid_residual": 2.216843339120636e-17,
+    "max_BE_energy_identity_residual": 4.985161589088349e-16,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 1.4411215276677325e-15,
+    "initial_fluid_content": 9.026850447679813e-15,
+    "time_final": 1.0638724282445466
+  },
+  {
+    "id": "B003-074",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        2.0,
+        0.8,
+        0.1,
+        0.01,
+        2
+      ],
+      "elements": 16,
+      "time_steps": 40
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.000303492716824195,
+    "displacement_relative_nodal_l2": 0.013153007317357806,
+    "tolerance": 0.3584251375340424,
+    "max_step_mass_balance": 4.386275414061669e-17,
+    "max_momentum_residual": 6.25888230132432e-15,
+    "max_fluid_residual": 2.970713952610282e-17,
+    "max_BE_energy_identity_residual": 7.211706275558893e-16,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 1.3771535994910877e-15,
+    "initial_fluid_content": 9.026850447679813e-15,
+    "time_final": 1.0638724282445466
+  },
+  {
+    "id": "B003-075",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        2.0,
+        0.8,
+        0.1,
+        0.01,
+        2
+      ],
+      "elements": 16,
+      "time_steps": 160
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.009676148318681325,
+    "displacement_relative_nodal_l2": 0.02240511677790916,
+    "tolerance": 0.32092513753404245,
+    "max_step_mass_balance": 5.584996441015955e-17,
+    "max_momentum_residual": 8.881784197001252e-15,
+    "max_fluid_residual": 4.683753385137379e-17,
+    "max_BE_energy_identity_residual": 7.044963604727148e-16,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 1.2472119691187e-15,
+    "initial_fluid_content": 9.026850447679813e-15,
+    "time_final": 1.0638724282445466
+  },
+  {
+    "id": "B003-076",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        2.0,
+        0.8,
+        0.1,
+        0.01,
+        2
+      ],
+      "elements": 32,
+      "time_steps": 10
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.04495539286794546,
+    "displacement_relative_nodal_l2": 0.04159806348941571,
+    "tolerance": 0.2771062843835106,
+    "max_step_mass_balance": 5.345116710353537e-17,
+    "max_momentum_residual": 1.354472090042691e-14,
+    "max_fluid_residual": 5.0906775018012516e-17,
+    "max_BE_energy_identity_residual": 1.6192559446071009e-15,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 6.116201295425228e-15,
+    "initial_fluid_content": 3.7558281137939353e-14,
+    "time_final": 1.0638724282445466
+  },
+  {
+    "id": "B003-077",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        2.0,
+        0.8,
+        0.1,
+        0.01,
+        2
+      ],
+      "elements": 32,
+      "time_steps": 40
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.009199260971093751,
+    "displacement_relative_nodal_l2": 0.0059568135653664984,
+    "tolerance": 0.12710628438351063,
+    "max_step_mass_balance": 5.605325231750058e-17,
+    "max_momentum_residual": 1.692396223162973e-14,
+    "max_fluid_residual": 4.9873299934333204e-17,
+    "max_BE_energy_identity_residual": 2.363398105692527e-15,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 6.17659135643267e-15,
+    "initial_fluid_content": 3.7558281137939353e-14,
+    "time_final": 1.0638724282445466
+  },
+  {
+    "id": "B003-078",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        2.0,
+        0.8,
+        0.1,
+        0.01,
+        2
+      ],
+      "elements": 32,
+      "time_steps": 160
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 8.481833768490906e-05,
+    "displacement_relative_nodal_l2": 0.0032974414324647757,
+    "tolerance": 0.0896062843835106,
+    "max_step_mass_balance": 1.2559126915528962e-16,
+    "max_momentum_residual": 1.7104373473131318e-14,
+    "max_fluid_residual": 6.787105599759258e-17,
+    "max_BE_energy_identity_residual": 2.3962731484413607e-15,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 5.584291709603839e-15,
+    "initial_fluid_content": 3.7558281137939353e-14,
+    "time_final": 1.0638724282445466
+  },
+  {
+    "id": "B003-079",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        0.6,
+        0.9,
+        0.0,
+        0.05,
+        3
+      ],
+      "elements": 8,
+      "time_steps": 10
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.059770259078374896,
+    "displacement_relative_nodal_l2": 0.16901751062330037,
+    "tolerance": 2.9758262378063822,
+    "max_step_mass_balance": 6.245004513516506e-17,
+    "max_momentum_residual": 1.4432899320127035e-15,
+    "max_fluid_residual": 5.724587470723463e-17,
+    "max_BE_energy_identity_residual": 1.3357370765021415e-16,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.015892567552141662,
+    "initial_fluid_content": 0.25255222244979836,
+    "time_final": 0.3039635509270133
+  },
+  {
+    "id": "B003-080",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        0.6,
+        0.9,
+        0.0,
+        0.05,
+        3
+      ],
+      "elements": 8,
+      "time_steps": 40
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.09934961512948522,
+    "displacement_relative_nodal_l2": 0.203982798475284,
+    "tolerance": 2.825826237806382,
+    "max_step_mass_balance": 1.3357370765021415e-16,
+    "max_momentum_residual": 1.942890293094024e-15,
+    "max_fluid_residual": 6.418476861114186e-17,
+    "max_BE_energy_identity_residual": 2.366813342535856e-16,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.012215298245777717,
+    "initial_fluid_content": 0.25255222244979836,
+    "time_final": 0.3039635509270133
+  },
+  {
+    "id": "B003-081",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        0.6,
+        0.9,
+        0.0,
+        0.05,
+        3
+      ],
+      "elements": 8,
+      "time_steps": 160
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.1096407972374714,
+    "displacement_relative_nodal_l2": 0.21307528974250392,
+    "tolerance": 2.7883262378063822,
+    "max_step_mass_balance": 1.5569143196891844e-16,
+    "max_momentum_residual": 2.0539125955565396e-15,
+    "max_fluid_residual": 8.59772322781005e-17,
+    "max_BE_energy_identity_residual": 4.0963445065459944e-16,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.011259157169531436,
+    "initial_fluid_content": 0.25255222244979836,
+    "time_final": 0.3039635509270133
+  },
+  {
+    "id": "B003-082",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        0.6,
+        0.9,
+        0.0,
+        0.05,
+        3
+      ],
+      "elements": 16,
+      "time_steps": 10
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.020563185171638257,
+    "displacement_relative_nodal_l2": 0.008971640517551713,
+    "tolerance": 0.8939565594515955,
+    "max_step_mass_balance": 6.938893903907228e-17,
+    "max_momentum_residual": 2.4528989950312052e-15,
+    "max_fluid_residual": 9.020562075079397e-17,
+    "max_BE_energy_identity_residual": 5.479557779741739e-16,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.0073708209245970935,
+    "initial_fluid_content": 0.27814709887916017,
+    "time_final": 0.3039635509270133
+  },
+  {
+    "id": "B003-083",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        0.6,
+        0.9,
+        0.0,
+        0.05,
+        3
+      ],
+      "elements": 16,
+      "time_steps": 40
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.01608717263531817,
+    "displacement_relative_nodal_l2": 0.044555981594647596,
+    "tolerance": 0.7439565594515956,
+    "max_step_mass_balance": 1.5005358067199381e-16,
+    "max_momentum_residual": 4.9682480351975755e-15,
+    "max_fluid_residual": 1.6046192152785466e-16,
+    "max_BE_energy_identity_residual": 8.124197928977006e-16,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.003620587747829057,
+    "initial_fluid_content": 0.27814709887916017,
+    "time_final": 0.3039635509270133
+  },
+  {
+    "id": "B003-084",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        0.6,
+        0.9,
+        0.0,
+        0.05,
+        3
+      ],
+      "elements": 16,
+      "time_steps": 160
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.02560689295394747,
+    "displacement_relative_nodal_l2": 0.05380002559219846,
+    "tolerance": 0.7064565594515955,
+    "max_step_mass_balance": 1.951563910473908e-16,
+    "max_momentum_residual": 5.2735593669694936e-15,
+    "max_fluid_residual": 1.5493249044817858e-16,
+    "max_BE_energy_identity_residual": 1.0461703931537863e-15,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.002646486180781976,
+    "initial_fluid_content": 0.27814709887916017,
+    "time_final": 0.3039635509270133
+  },
+  {
+    "id": "B003-085",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        0.6,
+        0.9,
+        0.0,
+        0.05,
+        3
+      ],
+      "elements": 32,
+      "time_steps": 10
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.04113345721377254,
+    "displacement_relative_nodal_l2": 0.033606497935962897,
+    "tolerance": 0.3734891398628989,
+    "max_step_mass_balance": 4.2327252813834093e-16,
+    "max_momentum_residual": 7.417677583276827e-15,
+    "max_fluid_residual": 1.0408340855860843e-16,
+    "max_BE_energy_identity_residual": 2.3247462982434186e-15,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.005614598925194975,
+    "initial_fluid_content": 0.28440502335340134,
+    "time_final": 0.3039635509270133
+  },
+  {
+    "id": "B003-086",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        0.6,
+        0.9,
+        0.0,
+        0.05,
+        3
+      ],
+      "elements": 32,
+      "time_steps": 40
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.005237173931405519,
+    "displacement_relative_nodal_l2": 0.002030395070760241,
+    "tolerance": 0.22348913986289887,
+    "max_step_mass_balance": 4.0766001685454967e-16,
+    "max_momentum_residual": 8.354428260304303e-15,
+    "max_fluid_residual": 1.468009741545373e-16,
+    "max_BE_energy_identity_residual": 2.3944876029885487e-15,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.0018588870713535377,
+    "initial_fluid_content": 0.28440502335340134,
+    "time_final": 0.3039635509270133
+  },
+  {
+    "id": "B003-087",
+    "family": "coupled_biot",
+    "configuration": {
+      "parameters": [
+        0.6,
+        0.9,
+        0.0,
+        0.05,
+        3
+      ],
+      "elements": 32,
+      "time_steps": 160
+    },
+    "status": "pass",
+    "pressure_relative_nodal_l2": 0.004083838061039024,
+    "displacement_relative_nodal_l2": 0.011283923244654792,
+    "tolerance": 0.1859891398628989,
+    "max_step_mass_balance": 4.566659550508945e-16,
+    "max_momentum_residual": 8.965050923848139e-15,
+    "max_fluid_residual": 1.5525775109992423e-16,
+    "max_BE_energy_identity_residual": 3.041431039310649e-15,
+    "max_energy_increase": 0.0,
+    "net_outflow_error": 0.0008836597768028809,
+    "initial_fluid_content": 0.28440502335340134,
+    "time_final": 0.3039635509270133
+  }
+]
