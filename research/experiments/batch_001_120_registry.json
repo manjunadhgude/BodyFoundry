@@ -1,0 +1,851 @@
+{
+  "batch": "B001",
+  "code_sha256": "becca2da88e76843a6b71149f42946ae7822f6d6fc8c5ad288a77b2cd1b006f5",
+  "source_sha256": {
+    "padua-tendon.xlsx": "55e367b6fc3f204b03a6f749ffcfe3495a1c0a765e71005fc0ddfa42f1e680c3",
+    "kelp-isometric.csv": "4fdf5f69fc8bdafe829e71d722dc43a52d045b299a415eeed5b6536475a8ee8d",
+    "ashton-ligaments.xlsx": "a59f9cd203029f4cd62e18e91d6deb3b5126f5d704e5958ab0e3fe6247d05def"
+  },
+  "cases": [
+    {
+      "id": "B001-001",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        0,
+        16,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-002",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        0,
+        32,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-003",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        0,
+        64,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-004",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        0,
+        128,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-005",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        1,
+        16,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-006",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        1,
+        32,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-007",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        1,
+        64,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-008",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        1,
+        128,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-009",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        2,
+        16,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-010",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        2,
+        32,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-011",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        2,
+        64,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-012",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        2,
+        128,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-013",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        3,
+        16,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-014",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        3,
+        32,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-015",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        3,
+        64,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-016",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        3,
+        128,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-017",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        4,
+        16,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-018",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        4,
+        32,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-019",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        4,
+        64,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-020",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        4,
+        128,
+        "step"
+      ]
+    },
+    {
+      "id": "B001-021",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        0,
+        16,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-022",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        0,
+        32,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-023",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        0,
+        64,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-024",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        0,
+        128,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-025",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        1,
+        16,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-026",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        1,
+        32,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-027",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        1,
+        64,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-028",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        1,
+        128,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-029",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        2,
+        16,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-030",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        2,
+        32,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-031",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        2,
+        64,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-032",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        2,
+        128,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-033",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        3,
+        16,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-034",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        3,
+        32,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-035",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        3,
+        64,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-036",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        3,
+        128,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-037",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        4,
+        16,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-038",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        4,
+        32,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-039",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        4,
+        64,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-040",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        4,
+        128,
+        "ramp_hold"
+      ]
+    },
+    {
+      "id": "B001-041",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        0,
+        16,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-042",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        0,
+        32,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-043",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        0,
+        64,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-044",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        0,
+        128,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-045",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        1,
+        16,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-046",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        1,
+        32,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-047",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        1,
+        64,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-048",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        1,
+        128,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-049",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        2,
+        16,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-050",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        2,
+        32,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-051",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        2,
+        64,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-052",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        2,
+        128,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-053",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        3,
+        16,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-054",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        3,
+        32,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-055",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        3,
+        64,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-056",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        3,
+        128,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-057",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        4,
+        16,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-058",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        4,
+        32,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-059",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        4,
+        64,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-060",
+      "family": "cartilage_coupled_solid_fluid",
+      "parameters": [
+        4,
+        128,
+        "load_unload_reload"
+      ]
+    },
+    {
+      "id": "B001-061",
+      "family": "heterogeneous_permeability",
+      "parameters": null
+    },
+    {
+      "id": "B001-062",
+      "family": "tendon_flexor",
+      "parameters": null
+    },
+    {
+      "id": "B001-063",
+      "family": "tendon_flexor",
+      "parameters": null
+    },
+    {
+      "id": "B001-064",
+      "family": "tendon_flexor",
+      "parameters": null
+    },
+    {
+      "id": "B001-065",
+      "family": "tendon_flexor",
+      "parameters": null
+    },
+    {
+      "id": "B001-066",
+      "family": "tendon_flexor",
+      "parameters": null
+    },
+    {
+      "id": "B001-067",
+      "family": "tendon_flexor",
+      "parameters": null
+    },
+    {
+      "id": "B001-068",
+      "family": "tendon_flexor",
+      "parameters": null
+    },
+    {
+      "id": "B001-069",
+      "family": "tendon_flexor",
+      "parameters": null
+    },
+    {
+      "id": "B001-070",
+      "family": "tendon_flexor",
+      "parameters": null
+    },
+    {
+      "id": "B001-071",
+      "family": "tendon_flexor",
+      "parameters": null
+    },
+    {
+      "id": "B001-072",
+      "family": "tendon_flexor",
+      "parameters": null
+    },
+    {
+      "id": "B001-073",
+      "family": "tendon_flexor",
+      "parameters": null
+    },
+    {
+      "id": "B001-074",
+      "family": "tendon_flexor",
+      "parameters": null
+    },
+    {
+      "id": "B001-075",
+      "family": "tendon_extensor",
+      "parameters": null
+    },
+    {
+      "id": "B001-076",
+      "family": "tendon_extensor",
+      "parameters": null
+    },
+    {
+      "id": "B001-077",
+      "family": "tendon_extensor",
+      "parameters": null
+    },
+    {
+      "id": "B001-078",
+      "family": "tendon_extensor",
+      "parameters": null
+    },
+    {
+      "id": "B001-079",
+      "family": "tendon_extensor",
+      "parameters": null
+    },
+    {
+      "id": "B001-080",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-081",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-082",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-083",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-084",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-085",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-086",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-087",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-088",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-089",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-090",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-091",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-092",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-093",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-094",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-095",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-096",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-097",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-098",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-099",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-100",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-101",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-102",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-103",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-104",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-105",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-106",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-107",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-108",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-109",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-110",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-111",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-112",
+      "family": "muscle_subject_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-113",
+      "family": "ligament_donor_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-114",
+      "family": "ligament_donor_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-115",
+      "family": "ligament_donor_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-116",
+      "family": "ligament_donor_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-117",
+      "family": "ligament_donor_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-118",
+      "family": "ligament_donor_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-119",
+      "family": "ligament_donor_holdout",
+      "parameters": null
+    },
+    {
+      "id": "B001-120",
+      "family": "ligament_donor_holdout",
+      "parameters": null
+    }
+  ]
+}
