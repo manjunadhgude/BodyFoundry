@@ -1,0 +1,328 @@
+{
+  "specimen": "S192803",
+  "source": "https://zenodo.org/records/10416664",
+  "source_results": "https://zenodo.org/records/10521352",
+  "manifest": [
+    {
+      "entry": "Working Models/MRI-LKA/Abaqus Input Files/CART1-FEMUR-S192803L_2.inp",
+      "crc32": "0f255ee4",
+      "sha256": "7f4af50bca195d1030985649b68606b9154b94d055833fb0915b5a2660d91463"
+    },
+    {
+      "entry": "Working Models/MRI-LKA/Abaqus Input Files/CART2-TIBIA-S192803L.inp",
+      "crc32": "62f923cb",
+      "sha256": "491b8314fe3d4f41c69679610e70faf37461a6e815afbf4c31827625ddfd292d"
+    },
+    {
+      "entry": "Working Models/MRI-LKA/Abaqus Input Files/CART2-TIBIA-S192803L_2.inp",
+      "crc32": "e209fd91",
+      "sha256": "387971dd319642506705da12d2af709add198852058cf1ca71bc003241abcfe6"
+    },
+    {
+      "entry": "Working Models/MRI-LKA/Abaqus Input Files/CART-ART-SURFACE.inp",
+      "crc32": "0b4ed35f",
+      "sha256": "9decbaf31682dbb9d10efc2bc7a4d2db48af9c1c16cd8146c6780ec3b4fcbe96"
+    },
+    {
+      "entry": "Working Models/MRI-LKA/Abaqus Input Files/CART-BONE-NODES.inp",
+      "crc32": "b51d2fb5",
+      "sha256": "40d61d3d9df1ab5309b08582a220f6eaf7f5ec1ff8de99816ae34c8f03c77dae"
+    },
+    {
+      "entry": "Working Models/MRI-LKA/Abaqus Input Files/CART-FEMUR-TIBIA-ART-SURF.inp",
+      "crc32": "e46d20a2",
+      "sha256": "4fe071e541e7dc6fd77883857b2cabfe83c024e717c2e1b47bfdfc4eec5f3347"
+    },
+    {
+      "entry": "Working Models/MRI-LKA/Abaqus Input Files/CONTACT-INCLUSIONS-PFTF.inp",
+      "crc32": "3b2253de",
+      "sha256": "f12d09990f70964873afa0487940fa6eb77184bdf6088aaaf4f358f46ef3b5c7"
+    },
+    {
+      "entry": "Working Models/MRI-LKA/Abaqus Input Files/CONTACT-TF.inp",
+      "crc32": "a55688db",
+      "sha256": "e836173063e04d7a6d1615c86a39e22d4a88d3c09173f842ab1f829fa8796a57"
+    },
+    {
+      "entry": "Working Models/MRI-LKA/Abaqus Input Files/MAIN_S192803_Lax_v1.inp",
+      "crc32": "5cf30f2e",
+      "sha256": "5bf58623b6dd87f2559cb5b91a9641f703f9e078d77526ccd965ff7b9c74be9e"
+    },
+    {
+      "entry": "Working Models/MRI-LKA/Abaqus Input Files/OUTPUTS-CONTACT.inp",
+      "crc32": "f4d6a974",
+      "sha256": "7581bfcecd0f381d3f1ee49ae2ac7393b84ea96d9526988dd7d0a6649906633f"
+    },
+    {
+      "entry": "Working Models/MRI-LKA/Abaqus Input Files/PROPS-CART.inp",
+      "crc32": "6789aee9",
+      "sha256": "9d00df110c89462ae3882142c51041aeeb71cc3c897c749145695e9b3305d007"
+    },
+    {
+      "entry": "Working Models/MRI-LKA/Abaqus Input Files/S192803_MAIN_LAXITY_Passive_Flex.inp",
+      "crc32": "95a71d9c",
+      "sha256": "37977c7c23bd0f50ba854d8630775b835b8506aed8c0df5a261815fe0e49a19b"
+    }
+  ],
+  "benchmark016_sha256": "38618c2a1f7fd779d3d5f8a3af4a4b0ecb5526267c0b13f9d3945258c47ae752",
+  "source_deck": {
+    "active_cartilage_rigid_body_reference_nodes": {
+      "CART-FEMUR": 2050000,
+      "CART-TIBIA-LAT": 5130000,
+      "CART-TIBIA-MED": 5130001
+    },
+    "material_card_E_N_per_mm2": 12,
+    "material_card_poisson": 0.45,
+    "material_card_density_model_units": 1.81e-08,
+    "contact_penalty": true,
+    "pressure_overclosure_table_mm_N_per_mm2": [
+      [
+        -0.01,
+        0.0
+      ],
+      [
+        0.0,
+        1e-07
+      ],
+      [
+        0.05,
+        0.3233403
+      ],
+      [
+        0.1,
+        0.6466806
+      ],
+      [
+        0.2,
+        1.3390380808840983
+      ]
+    ],
+    "friction_coefficient": 0.03,
+    "contact_damping_coefficient": 0.001,
+    "classification": "Rigid cartilage geometry + compliant penalty pressure-overclosure; no cartilage strain/deformation solution in supplied active deck. Material card does not override rigid-body assignment. Source deck intended for PFLEX; exact ODB/deck hash correspondence not supplied."
+  },
+  "tibia_variant_checks": {
+    "max_node_position_difference_mm": 0.1805775677562173,
+    "element_comparison": {
+      "CART-TIBIA-LAT": {
+        "same_element_ids": true,
+        "same_node_sets_per_element": true,
+        "same_ordered_connectivity": true
+      },
+      "CART-TIBIA-MED": {
+        "same_element_ids": true,
+        "same_node_sets_per_element": true,
+        "same_ordered_connectivity": true
+      }
+    }
+  },
+  "mesh_topology": {
+    "CART-TIBIA-LAT": {
+      "elements": 44716,
+      "volume_nodes": 52376,
+      "exterior_quads": 14988,
+      "exterior_nodes": 14990,
+      "nonmanifold_volume_faces": 0,
+      "boundary_edge_incidence_not_two": 0,
+      "surface_triangles": 29976,
+      "zero_area_triangles": 0,
+      "approx_surface_area_mm2": 1996.3129575696344,
+      "center_jacobian_min_mm3": 0.00032294512061390156,
+      "elements_nonpositive_center_jacobian": 0,
+      "elements_nonpositive_any_sampled_jacobian": 0
+    },
+    "CART-TIBIA-MED": {
+      "elements": 27864,
+      "volume_nodes": 35600,
+      "exterior_quads": 15156,
+      "exterior_nodes": 15158,
+      "nonmanifold_volume_faces": 0,
+      "boundary_edge_incidence_not_two": 0,
+      "surface_triangles": 30312,
+      "zero_area_triangles": 0,
+      "approx_surface_area_mm2": 1710.3244918461996,
+      "center_jacobian_min_mm3": 0.001145551974606133,
+      "elements_nonpositive_center_jacobian": 0,
+      "elements_nonpositive_any_sampled_jacobian": 0
+    },
+    "CART-FEMUR": {
+      "elements": 14775,
+      "volume_nodes": 20584,
+      "exterior_quads": 11170,
+      "exterior_nodes": 11172,
+      "nonmanifold_volume_faces": 0,
+      "boundary_edge_incidence_not_two": 0,
+      "surface_triangles": 22340,
+      "zero_area_triangles": 0,
+      "approx_surface_area_mm2": 10037.863987194909,
+      "center_jacobian_min_mm3": 0.021350575949578454,
+      "elements_nonpositive_center_jacobian": 0,
+      "elements_nonpositive_any_sampled_jacobian": 0
+    }
+  },
+  "pressure_node_mapping": {
+    "CART-TIBIA-MED": {
+      "fe_boundary_to_mri": {
+        "n": 5000,
+        "median_mm": 0.006000363271440132,
+        "p95_mm": 0.20504942199590423,
+        "max_mm": 0.8081813305642908,
+        "within_1mm_fraction": 1.0
+      },
+      "mri_to_fe_boundary": {
+        "n": 2988,
+        "median_mm": 0.009840231758318201,
+        "p95_mm": 0.6920096866631766,
+        "max_mm": 1.4542019420596022,
+        "within_1mm_fraction": 0.9866131191432396
+      },
+      "exported_ids": 15158,
+      "ids_present_in_volume": 15158,
+      "ids_on_reconstructed_free_boundary": 15158,
+      "free_boundary_missing_from_export": 0,
+      "export_ids_not_on_free_boundary": 0,
+      "exact_boundary_set_match": true,
+      "export_node_to_mri": {
+        "n": 5000,
+        "median_mm": 0.005973939372532794,
+        "p95_mm": 0.20469817798378057,
+        "max_mm": 0.8081813305642908,
+        "within_1mm_fraction": 1.0
+      },
+      "peak_column_diagnostic": {
+        "frame": 18,
+        "final_label_id": 5001006,
+        "raw_value": 573.921142578125,
+        "fold_over_last_tabulated_pressure": 428.60703573060016,
+        "source_ref_xyz_mm": [
+          -23.75344542477,
+          51.244380558572,
+          -53.31319785239
+        ],
+        "source_tibia_local_xyz_mm": [
+          23.56047265590741,
+          2.204000424443385,
+          -7.867180634273005
+        ],
+        "mri_surface_distance_mm": 0.00591083856998949,
+        "raw_pressure_at_same_export_column_last_frame": 0.0,
+        "edge_neighbors": 4,
+        "edge_neighbors_with_exported_values": 4,
+        "neighbor_raw_pressure_range": [
+          1.4744654893875122,
+          518.0287475585938
+        ],
+        "edge_length_mm_range": [
+          0.2628891632319959,
+          0.3256751893529148
+        ],
+        "triangulated_boundary_lumped_area_mm2": 0.09562101400138845
+      },
+      "final_frame_positive_nodes": 691,
+      "final_frame_positive_reference_bounds_mm": [
+        [
+          -25.66093482804,
+          -13.01210766653
+        ],
+        [
+          62.427181233202,
+          68.784965136085
+        ],
+        [
+          -56.44366044285,
+          -51.74577894566
+        ]
+      ]
+    },
+    "CART-TIBIA-LAT": {
+      "fe_boundary_to_mri": {
+        "n": 5000,
+        "median_mm": 0.013804908220123667,
+        "p95_mm": 0.42831275055358636,
+        "max_mm": 1.7768159881849388,
+        "within_1mm_fraction": 0.9926
+      },
+      "mri_to_fe_boundary": {
+        "n": 852,
+        "median_mm": 0.015635519723196295,
+        "p95_mm": 1.174165817457751,
+        "max_mm": 2.60765520291753,
+        "within_1mm_fraction": 0.9389671361502347
+      },
+      "exported_ids": 14990,
+      "ids_present_in_volume": 14990,
+      "ids_on_reconstructed_free_boundary": 14990,
+      "free_boundary_missing_from_export": 0,
+      "export_ids_not_on_free_boundary": 0,
+      "exact_boundary_set_match": true,
+      "export_node_to_mri": {
+        "n": 5000,
+        "median_mm": 0.01335440250994301,
+        "p95_mm": 0.402889232407961,
+        "max_mm": 1.714745700240391,
+        "within_1mm_fraction": 0.9932
+      },
+      "peak_column_diagnostic": {
+        "frame": 32,
+        "final_label_id": 5077031,
+        "raw_value": 42.97317123413086,
+        "fold_over_last_tabulated_pressure": 32.09256842475897,
+        "source_ref_xyz_mm": [
+          33.03142610541,
+          70.277866457596,
+          -50.42856447393
+        ],
+        "source_tibia_local_xyz_mm": [
+          -34.415000856855855,
+          -13.085084278685194,
+          -8.31960721059518
+        ],
+        "mri_surface_distance_mm": 0.10928498995286096,
+        "raw_pressure_at_same_export_column_last_frame": 42.95745086669922,
+        "edge_neighbors": 4,
+        "edge_neighbors_with_exported_values": 4,
+        "neighbor_raw_pressure_range": [
+          -4.933018684387207,
+          40.8506965637207
+        ],
+        "edge_length_mm_range": [
+          0.3300875817182898,
+          0.511142939009731
+        ],
+        "triangulated_boundary_lumped_area_mm2": 0.1347355943894689
+      },
+      "final_frame_positive_nodes": 838,
+      "final_frame_positive_reference_bounds_mm": [
+        [
+          18.126071453702,
+          36.577652170646
+        ],
+        [
+          59.698798127715,
+          71.822437357317
+        ],
+        [
+          -52.21106877985,
+          -43.81539888293
+        ]
+      ]
+    },
+    "CART-FEMUR": {
+      "fe_boundary_to_mri": {
+        "n": 5000,
+        "median_mm": 0.01205925953597686,
+        "p95_mm": 0.8573428680257454,
+        "max_mm": 1.701457650409828,
+        "within_1mm_fraction": 0.9678
+      },
+      "mri_to_fe_boundary": {
+        "n": 5000,
+        "median_mm": 0.022995787662000996,
+        "p95_mm": 1.8812212035238551,
+        "max_mm": 4.917902172056587,
+        "within_1mm_fraction": 0.8758
+      }
+    }
+  },
+  "limitations": "Static final exported node IDs mapped to source geometry; no per-frame node-label histories to validate earlier frame ordering, so peak coordinates conditional and no time-resolved spatial pressure heatmap certified. Raw pressure values retained without clipping or interpretation as tissue stress. Node positions native reference, not deformed configurations. Approximate triangulated surface metrics, not contact area, solver integration weights or clinical loads. No tissue model or pressure validation; no production APK changes."
+}
