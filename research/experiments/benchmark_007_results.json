@@ -1,0 +1,513 @@
+{
+  "source": "10.5281/zenodo.13305826",
+  "subjects": 9,
+  "repetitions": 191,
+  "frames": 18940,
+  "target_leg_length_m": 0.7832935412434956,
+  "rig_sha256": "b7d2c89fbb6f8e6d9b08da69c34bad7eb7dc2dfa1cfad84beb8405ed60dee4ce",
+  "units": "target-rig mm (uniform subject-specific scaling), except angles in degrees",
+  "all": {
+    "baseline": {
+      "pelvis_trajectory": {
+        "mean": 71.21375412630086,
+        "p95": 157.41484812306592,
+        "max": 268.0758120284148
+      },
+      "left_ankle_trajectory": {
+        "mean": 87.42034720041742,
+        "p95": 190.62580730726992,
+        "max": 264.71302022434935
+      },
+      "right_ankle_trajectory": {
+        "mean": 86.39267196607618,
+        "p95": 186.4913342509996,
+        "max": 262.28766968392597
+      },
+      "pooled_ankle_trajectory": {
+        "mean": 86.9065095832468,
+        "p95": 188.53641221111587,
+        "max": 264.71302022434935
+      }
+    },
+    "measuredRoot": {
+      "pelvis_trajectory": {
+        "mean": 0.5450884405911512,
+        "p95": 1.8876411791637946,
+        "max": 10.36917335115916
+      },
+      "left_ankle_trajectory": {
+        "mean": 18.521170853856113,
+        "p95": 47.606612319027334,
+        "max": 99.8927231997589
+      },
+      "right_ankle_trajectory": {
+        "mean": 17.835704467885833,
+        "p95": 45.66211543977436,
+        "max": 94.05897896599623
+      },
+      "pooled_ankle_trajectory": {
+        "mean": 18.178437660870976,
+        "p95": 46.71980141742827,
+        "max": 99.8927231997589
+      }
+    },
+    "ankleTranslation": {
+      "pelvis_trajectory": {
+        "mean": 16.664234917286354,
+        "p95": 43.339797407918,
+        "max": 96.34478495182908
+      },
+      "left_ankle_trajectory": {
+        "mean": 6.200630139174994,
+        "p95": 20.874876991709616,
+        "max": 36.07996756888653
+      },
+      "right_ankle_trajectory": {
+        "mean": 6.194926078068856,
+        "p95": 20.84911979749145,
+        "max": 36.86814550847052
+      },
+      "pooled_ankle_trajectory": {
+        "mean": 6.197778108621924,
+        "p95": 20.8638584364431,
+        "max": 36.86814550847052
+      }
+    },
+    "jointLeastSquares": {
+      "pelvis_trajectory": {
+        "mean": 11.121521519814976,
+        "p95": 28.772498526776438,
+        "max": 64.22985663455272
+      },
+      "left_ankle_trajectory": {
+        "mean": 8.968509176412768,
+        "p95": 25.581291583895958,
+        "max": 50.02891211307971
+      },
+      "right_ankle_trajectory": {
+        "mean": 8.328423994880506,
+        "p95": 23.86411804816668,
+        "max": 41.88522836823203
+      },
+      "pooled_ankle_trajectory": {
+        "mean": 8.648466585646638,
+        "p95": 24.787671408639106,
+        "max": 50.02891211307971
+      }
+    },
+    "ankle_separation_vector_error_mm": {
+      "mean": 17.529508732260606,
+      "p95": 44.647505639899265,
+      "max": 83.86951639487853
+    },
+    "knee_direction_angle_error_deg": {
+      "mean": 0.12220890819135535,
+      "p95": 0.4372520088392796,
+      "max": 10.693750736142146
+    }
+  },
+  "keyframes": {
+    "baseline": {
+      "pelvis_trajectory": {
+        "mean": 69.63548660162411,
+        "p95": 156.77418159724516,
+        "max": 268.0758120284148
+      },
+      "left_ankle_trajectory": {
+        "mean": 85.37611859963974,
+        "p95": 189.94891843700032,
+        "max": 264.71302022434935
+      },
+      "right_ankle_trajectory": {
+        "mean": 84.3798952589601,
+        "p95": 185.98159946523938,
+        "max": 262.28766968392597
+      },
+      "pooled_ankle_trajectory": {
+        "mean": 84.8780069292999,
+        "p95": 187.6429023740161,
+        "max": 264.71302022434935
+      }
+    },
+    "measuredRoot": {
+      "pelvis_trajectory": {
+        "mean": 1.4196100368182722e-17,
+        "p95": 0.0,
+        "max": 1.3877787807814457e-14
+      },
+      "left_ankle_trajectory": {
+        "mean": 17.99804955006775,
+        "p95": 47.11794366010172,
+        "max": 98.77727650116542
+      },
+      "right_ankle_trajectory": {
+        "mean": 17.27651996178364,
+        "p95": 45.11060737816195,
+        "max": 94.05897896599623
+      },
+      "pooled_ankle_trajectory": {
+        "mean": 17.637284755925698,
+        "p95": 46.298480706855884,
+        "max": 98.77727650116542
+      }
+    },
+    "ankleTranslation": {
+      "pelvis_trajectory": {
+        "mean": 16.189504626440932,
+        "p95": 43.26410806262087,
+        "max": 96.34478495182908
+      },
+      "left_ankle_trajectory": {
+        "mean": 6.001465766921199,
+        "p95": 20.566481788764808,
+        "max": 36.07996756888653
+      },
+      "right_ankle_trajectory": {
+        "mean": 6.001465766921199,
+        "p95": 20.566481788764808,
+        "max": 36.07996756888654
+      },
+      "pooled_ankle_trajectory": {
+        "mean": 6.001465766921199,
+        "p95": 20.571194557425493,
+        "max": 36.07996756888654
+      }
+    },
+    "jointLeastSquares": {
+      "pelvis_trajectory": {
+        "mean": 10.79300308429395,
+        "p95": 28.8427387084139,
+        "max": 64.22985663455272
+      },
+      "left_ankle_trajectory": {
+        "mean": 8.707152037040558,
+        "p95": 25.413432729546205,
+        "max": 49.46881232856
+      },
+      "right_ankle_trajectory": {
+        "mean": 8.063824905191712,
+        "p95": 23.616670681827813,
+        "max": 41.88522836823203
+      },
+      "pooled_ankle_trajectory": {
+        "mean": 8.385488471116135,
+        "p95": 24.597418911019666,
+        "max": 49.46881232856
+      }
+    },
+    "ankle_separation_vector_error_mm": {
+      "mean": 17.25658419618877,
+      "p95": 44.47079321845421,
+      "max": 78.01304379286299
+    },
+    "knee_direction_angle_error_deg": {
+      "mean": 2.3704827012392388e-14,
+      "p95": 7.105427357601002e-14,
+      "max": 2.2924440123972545e-12
+    }
+  },
+  "interpolated_frames": {
+    "baseline": {
+      "pelvis_trajectory": {
+        "mean": 72.03976448446636,
+        "p95": 157.59350464784865,
+        "max": 234.69342643743545
+      },
+      "left_ankle_trajectory": {
+        "mean": 88.49022538792327,
+        "p95": 190.7593030752549,
+        "max": 256.1363553902017
+      },
+      "right_ankle_trajectory": {
+        "mean": 87.44608932578055,
+        "p95": 186.71720288006267,
+        "max": 249.79794739754132
+      },
+      "pooled_ankle_trajectory": {
+        "mean": 87.96815735685192,
+        "p95": 188.84961988924255,
+        "max": 256.1363553902017
+      }
+    },
+    "measuredRoot": {
+      "pelvis_trajectory": {
+        "mean": 0.8303687818544523,
+        "p95": 2.1465616477003375,
+        "max": 10.36917335115916
+      },
+      "left_ankle_trajectory": {
+        "mean": 18.79495435934561,
+        "p95": 48.112853219746704,
+        "max": 99.8927231997589
+      },
+      "right_ankle_trajectory": {
+        "mean": 18.128362199825585,
+        "p95": 45.85598444074639,
+        "max": 93.98761162519565
+      },
+      "pooled_ankle_trajectory": {
+        "mean": 18.4616582795856,
+        "p95": 46.85220595558882,
+        "max": 99.8927231997589
+      }
+    },
+    "ankleTranslation": {
+      "pelvis_trajectory": {
+        "mean": 16.91269224878568,
+        "p95": 43.35727338464792,
+        "max": 95.10017193577062
+      },
+      "left_ankle_trajectory": {
+        "mean": 6.304865848195779,
+        "p95": 20.967811862473617,
+        "max": 36.01835738410003
+      },
+      "right_ankle_trajectory": {
+        "mean": 6.2961764797931234,
+        "p95": 20.906691767054095,
+        "max": 36.86814550847052
+      },
+      "pooled_ankle_trajectory": {
+        "mean": 6.300521163994451,
+        "p95": 20.949699244267784,
+        "max": 36.86814550847052
+      }
+    },
+    "jointLeastSquares": {
+      "pelvis_trajectory": {
+        "mean": 11.293456648901708,
+        "p95": 28.749949166991485,
+        "max": 63.25022860433718
+      },
+      "left_ankle_trajectory": {
+        "mean": 9.105294417778085,
+        "p95": 25.741963067668458,
+        "max": 50.02891211307971
+      },
+      "right_ankle_trajectory": {
+        "mean": 8.466905960343786,
+        "p95": 23.96045070184368,
+        "max": 41.68378483756435
+      },
+      "pooled_ankle_trajectory": {
+        "mean": 8.786100189060935,
+        "p95": 24.84499192453744,
+        "max": 50.02891211307971
+      }
+    },
+    "ankle_separation_vector_error_mm": {
+      "mean": 17.672347946948893,
+      "p95": 44.693610718897126,
+      "max": 83.86951639487853
+    },
+    "knee_direction_angle_error_deg": {
+      "mean": 0.18616880247278345,
+      "p95": 0.5098021330278502,
+      "max": 10.693750736142146
+    }
+  },
+  "keyframe_count": 6507,
+  "by_source_label": {
+    "0": {
+      "baseline": {
+        "pelvis_trajectory": {
+          "mean": 57.88623005449065,
+          "p95": 130.91637593165473,
+          "max": 268.0758120284148
+        },
+        "left_ankle_trajectory": {
+          "mean": 72.92279195540469,
+          "p95": 164.03173650551994,
+          "max": 264.71302022434935
+        },
+        "right_ankle_trajectory": {
+          "mean": 72.29636734384272,
+          "p95": 163.02331820855008,
+          "max": 262.28766968392597
+        },
+        "pooled_ankle_trajectory": {
+          "mean": 72.6095796496237,
+          "p95": 163.54896540809102,
+          "max": 264.71302022434935
+        }
+      },
+      "measuredRoot": {
+        "pelvis_trajectory": {
+          "mean": 0.6346404659478284,
+          "p95": 2.068367852316063,
+          "max": 5.497665926040056
+        },
+        "left_ankle_trajectory": {
+          "mean": 17.509855808067993,
+          "p95": 44.905636517894955,
+          "max": 99.8927231997589
+        },
+        "right_ankle_trajectory": {
+          "mean": 17.62488883991653,
+          "p95": 45.006027853344804,
+          "max": 94.05897896599623
+        },
+        "pooled_ankle_trajectory": {
+          "mean": 17.56737232399226,
+          "p95": 44.91075640360649,
+          "max": 99.8927231997589
+        }
+      },
+      "ankleTranslation": {
+        "pelvis_trajectory": {
+          "mean": 16.18044403344996,
+          "p95": 41.98556890752569,
+          "max": 96.34478495182908
+        },
+        "left_ankle_trajectory": {
+          "mean": 5.332355823680972,
+          "p95": 19.091756687764754,
+          "max": 36.01835738410003
+        },
+        "right_ankle_trajectory": {
+          "mean": 5.329342807125556,
+          "p95": 18.953746552202823,
+          "max": 36.86814550847052
+        },
+        "pooled_ankle_trajectory": {
+          "mean": 5.330849315403263,
+          "p95": 19.00314737157849,
+          "max": 36.86814550847052
+        }
+      },
+      "jointLeastSquares": {
+        "pelvis_trajectory": {
+          "mean": 10.816689291654425,
+          "p95": 27.921219297869673,
+          "max": 64.22985663455272
+        },
+        "left_ankle_trajectory": {
+          "mean": 8.084500997637663,
+          "p95": 22.798151070832446,
+          "max": 45.887064103294314
+        },
+        "right_ankle_trajectory": {
+          "mean": 8.013341782876111,
+          "p95": 24.48434495809137,
+          "max": 38.428186589444834
+        },
+        "pooled_ankle_trajectory": {
+          "mean": 8.048921390256888,
+          "p95": 23.501776553632098,
+          "max": 45.887064103294314
+        }
+      },
+      "ankle_separation_vector_error_mm": {
+        "mean": 15.98327679703613,
+        "p95": 43.49739137072815,
+        "max": 83.86951639487853
+      },
+      "knee_direction_angle_error_deg": {
+        "mean": 0.14891883802416267,
+        "p95": 0.5078102113518512,
+        "max": 10.693750736142146
+      }
+    },
+    "1": {
+      "baseline": {
+        "pelvis_trajectory": {
+          "mean": 77.02951125577121,
+          "p95": 165.2389018061928,
+          "max": 217.10065346201927
+        },
+        "left_ankle_trajectory": {
+          "mean": 93.74667306723094,
+          "p95": 198.51039169950752,
+          "max": 256.59231116544964
+        },
+        "right_ankle_trajectory": {
+          "mean": 92.54390333239888,
+          "p95": 194.6809458552542,
+          "max": 250.12274542214047
+        },
+        "pooled_ankle_trajectory": {
+          "mean": 93.14528819981491,
+          "p95": 196.1393736249653,
+          "max": 256.59231116544964
+        }
+      },
+      "measuredRoot": {
+        "pelvis_trajectory": {
+          "mean": 0.5060104522776125,
+          "p95": 1.7634957223484944,
+          "max": 10.36917335115916
+        },
+        "left_ankle_trajectory": {
+          "mean": 18.962480331594993,
+          "p95": 50.816169620454936,
+          "max": 99.78721825537264
+        },
+        "right_ankle_trajectory": {
+          "mean": 17.92769848603655,
+          "p95": 46.19712475759178,
+          "max": 86.7724574640271
+        },
+        "pooled_ankle_trajectory": {
+          "mean": 18.445089408815775,
+          "p95": 48.07412597131138,
+          "max": 99.78721825537264
+        }
+      },
+      "ankleTranslation": {
+        "pelvis_trajectory": {
+          "mean": 16.875347669113637,
+          "p95": 45.78058495550472,
+          "max": 89.70843600533632
+        },
+        "left_ankle_trajectory": {
+          "mean": 6.5795206602847,
+          "p95": 21.274179711226637,
+          "max": 36.07996756888653
+        },
+        "right_ankle_trajectory": {
+          "mean": 6.572642302929142,
+          "p95": 21.26633020142053,
+          "max": 36.07996756888654
+        },
+        "pooled_ankle_trajectory": {
+          "mean": 6.576081481606923,
+          "p95": 21.270999449936507,
+          "max": 36.07996756888654
+        }
+      },
+      "jointLeastSquares": {
+        "pelvis_trajectory": {
+          "mean": 11.254541741325351,
+          "p95": 30.426595786669967,
+          "max": 59.805624003557526
+        },
+        "left_ankle_trajectory": {
+          "mean": 9.354265513487846,
+          "p95": 26.102107918173388,
+          "max": 50.02891211307971
+        },
+        "right_ankle_trajectory": {
+          "mean": 8.465917021414196,
+          "p95": 23.751718060597145,
+          "max": 41.88522836823203
+        },
+        "pooled_ankle_trajectory": {
+          "mean": 8.91009126745102,
+          "p95": 24.950792086887184,
+          "max": 50.02891211307971
+        }
+      },
+      "ankle_separation_vector_error_mm": {
+        "mean": 18.204240914520703,
+        "p95": 44.72441739690842,
+        "max": 67.53804521645799
+      },
+      "knee_direction_angle_error_deg": {
+        "mean": 0.11055344510490203,
+        "p95": 0.40371259172099516,
+        "max": 3.3313782941428336
+      }
+    }
+  },
+  "limitations": "Research-only source-coordinate trajectory audit; 10 Hz keyframes plus held-out 30 Hz intermediate frames, not held-out person pose prediction or clinical motion validation. Relative initial frame translation removed; fixed target body proportions, pelvis orientation proxy, no true ground contacts, ground reaction forces, mesh collision or tissue deformation. Translation candidates use measured 10 Hz position cues with linear interpolation at intermediate times; not deployable without position inputs."
+}
