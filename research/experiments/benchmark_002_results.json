@@ -1,0 +1,512 @@
+{
+  "source_sha256": "55e367b6fc3f204b03a6f749ffcfe3495a1c0a765e71005fc0ddfa42f1e680c3",
+  "scope": "Same-specimen time-holdout force forecast; not external physiological validation.",
+  "fit_seconds": [
+    630,
+    730
+  ],
+  "test_seconds": [
+    731,
+    900
+  ],
+  "groups": {
+    "SR flexor": {
+      "candidate_series": 13,
+      "analyzed_series": 13,
+      "excluded": {},
+      "model_summary": {
+        "constant": {
+          "mean_rmse_percent_initial_force": 5.667605299897454,
+          "median": 5.286937357979417,
+          "worst": 8.30449109838417
+        },
+        "single_exponential": {
+          "mean_rmse_percent_initial_force": 2.762824281534002,
+          "median": 2.601428882449568,
+          "worst": 4.587119699731896
+        },
+        "double_exponential": {
+          "mean_rmse_percent_initial_force": 1.0845313121366054,
+          "median": 0.8774369739237808,
+          "worst": 2.261492284332262
+        }
+      },
+      "individual_results": [
+        {
+          "initial_force_N": 1.9211652620825408,
+          "observed_force_retention_270s": 0.7636018057503573,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.08806806773879795,
+              "rmse_N": 0.09724644663059716,
+              "rmse_percent_initial_force": 5.061847023258276
+            },
+            "single_exponential": {
+              "mae_N": 0.02819489384602115,
+              "rmse_N": 0.03454686033014561,
+              "rmse_percent_initial_force": 1.7982242866861362
+            },
+            "double_exponential": {
+              "mae_N": 0.02497720577767195,
+              "rmse_N": 0.027195237149900936,
+              "rmse_percent_initial_force": 1.4155594881213567
+            }
+          }
+        },
+        {
+          "initial_force_N": 9.34154629372965,
+          "observed_force_retention_270s": 0.755606859920447,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.4482173595900293,
+              "rmse_N": 0.49862104397625634,
+              "rmse_percent_initial_force": 5.337671390773357
+            },
+            "single_exponential": {
+              "mae_N": 0.19952366129872032,
+              "rmse_N": 0.23924272017584924,
+              "rmse_percent_initial_force": 2.5610612274804736
+            },
+            "double_exponential": {
+              "mae_N": 0.0284282167760352,
+              "rmse_N": 0.03204297509334599,
+              "rmse_percent_initial_force": 0.34301575013179864
+            }
+          }
+        },
+        {
+          "initial_force_N": 3.710626210622608,
+          "observed_force_retention_270s": 0.7866062804453301,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.17138831313801992,
+              "rmse_N": 0.18786867775497626,
+              "rmse_percent_initial_force": 5.062991179686991
+            },
+            "single_exponential": {
+              "mae_N": 0.08176925410433462,
+              "rmse_N": 0.09453541084535298,
+              "rmse_percent_initial_force": 2.5476942564228486
+            },
+            "double_exponential": {
+              "mae_N": 0.058838005059151835,
+              "rmse_N": 0.06890224049216025,
+              "rmse_percent_initial_force": 1.856889823472656
+            }
+          }
+        },
+        {
+          "initial_force_N": 2.1986885483094,
+          "observed_force_retention_270s": 0.7793427227534145,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.10534079495052069,
+              "rmse_N": 0.1162596441567318,
+              "rmse_percent_initial_force": 5.2876813428680185
+            },
+            "single_exponential": {
+              "mae_N": 0.04543093893053047,
+              "rmse_N": 0.05367149079836889,
+              "rmse_percent_initial_force": 2.441068374128641
+            },
+            "double_exponential": {
+              "mae_N": 0.015426348976327114,
+              "rmse_N": 0.019292106264294704,
+              "rmse_percent_initial_force": 0.8774369739237808
+            }
+          }
+        },
+        {
+          "initial_force_N": 7.6268391604779,
+          "observed_force_retention_270s": 0.7741686003108059,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.36390242949917123,
+              "rmse_N": 0.3997751865961048,
+              "rmse_percent_initial_force": 5.241688964253113
+            },
+            "single_exponential": {
+              "mae_N": 0.18250120536046813,
+              "rmse_N": 0.20920323536398802,
+              "rmse_percent_initial_force": 2.7429873760557877
+            },
+            "double_exponential": {
+              "mae_N": 0.012199207863788494,
+              "rmse_N": 0.014521622179206028,
+              "rmse_percent_initial_force": 0.19040157886712403
+            }
+          }
+        },
+        {
+          "initial_force_N": 14.349625562914715,
+          "observed_force_retention_270s": 0.7584883945614413,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.6927434221654727,
+              "rmse_N": 0.7586557146159022,
+              "rmse_percent_initial_force": 5.286937357979417
+            },
+            "single_exponential": {
+              "mae_N": 0.3514103537756703,
+              "rmse_N": 0.40110509838858216,
+              "rmse_percent_initial_force": 2.7952304165009108
+            },
+            "double_exponential": {
+              "mae_N": 0.07516135806485492,
+              "rmse_N": 0.09776302101704262,
+              "rmse_percent_initial_force": 0.6812931848877098
+            }
+          }
+        },
+        {
+          "initial_force_N": 7.5193378870516,
+          "observed_force_retention_270s": 0.7603694773390184,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.3679615905101053,
+              "rmse_N": 0.4031801332540857,
+              "rmse_percent_initial_force": 5.361910041951529
+            },
+            "single_exponential": {
+              "mae_N": 0.18432082685265222,
+              "rmse_N": 0.21158074039986172,
+              "rmse_percent_initial_force": 2.813821423881038
+            },
+            "double_exponential": {
+              "mae_N": 0.08849581064608089,
+              "rmse_N": 0.10756889908791248,
+              "rmse_percent_initial_force": 1.4305634445972637
+            }
+          }
+        },
+        {
+          "initial_force_N": 8.561466122198093,
+          "observed_force_retention_270s": 0.7772365568677462,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.3903599364560443,
+              "rmse_N": 0.42926744631425473,
+              "rmse_percent_initial_force": 5.013947847101257
+            },
+            "single_exponential": {
+              "mae_N": 0.21426174647362364,
+              "rmse_N": 0.2442742353109379,
+              "rmse_percent_initial_force": 2.8531822917290515
+            },
+            "double_exponential": {
+              "mae_N": 0.15592679120532993,
+              "rmse_N": 0.19059408290363322,
+              "rmse_percent_initial_force": 2.2261850970765695
+            }
+          }
+        },
+        {
+          "initial_force_N": 8.77617373942225,
+          "observed_force_retention_270s": 0.7813690892924012,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.40138228490806516,
+              "rmse_N": 0.4399970128744268,
+              "rmse_percent_initial_force": 5.013540364384268
+            },
+            "single_exponential": {
+              "mae_N": 0.19915424050932373,
+              "rmse_N": 0.22830591843128467,
+              "rmse_percent_initial_force": 2.601428882449568
+            },
+            "double_exponential": {
+              "mae_N": 0.03221140582818308,
+              "rmse_N": 0.038489757130022936,
+              "rmse_percent_initial_force": 0.4385710478488861
+            }
+          }
+        },
+        {
+          "initial_force_N": 2.02898695898717,
+          "observed_force_retention_270s": 0.7677045179538533,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.09170102359656965,
+              "rmse_N": 0.10215831834342551,
+              "rmse_percent_initial_force": 5.0349420872779245
+            },
+            "single_exponential": {
+              "mae_N": 0.03395048517524046,
+              "rmse_N": 0.04169514962134296,
+              "rmse_percent_initial_force": 2.054973761002207
+            },
+            "double_exponential": {
+              "mae_N": 0.022716317846377815,
+              "rmse_N": 0.02875537393901724,
+              "rmse_percent_initial_force": 1.4172281301093899
+            }
+          }
+        },
+        {
+          "initial_force_N": 3.469585035822032,
+          "observed_force_retention_270s": 0.6728468899149631,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.2607836686220124,
+              "rmse_N": 0.28813138045070985,
+              "rmse_percent_initial_force": 8.30449109838417
+            },
+            "single_exponential": {
+              "mae_N": 0.11001341361856334,
+              "rmse_N": 0.12832891863894028,
+              "rmse_percent_initial_force": 3.698682041627377
+            },
+            "double_exponential": {
+              "mae_N": 0.06370508901840526,
+              "rmse_N": 0.078464397883462,
+              "rmse_percent_initial_force": 2.261492284332262
+            }
+          }
+        },
+        {
+          "initial_force_N": 10.14163178059729,
+          "observed_force_retention_270s": 0.5917410715606665,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.7690011749226416,
+              "rmse_N": 0.8410277100147295,
+              "rmse_percent_initial_force": 8.292824352228624
+            },
+            "single_exponential": {
+              "mae_N": 0.4089614437094787,
+              "rmse_N": 0.46520878928204895,
+              "rmse_percent_initial_force": 4.587119699731896
+            },
+            "double_exponential": {
+              "mae_N": 0.05271813905131424,
+              "rmse_N": 0.0726826442646404,
+              "rmse_percent_initial_force": 0.7166760323885448
+            }
+          }
+        },
+        {
+          "initial_force_N": 43.929055314500125,
+          "observed_force_retention_270s": 0.7680389238974407,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 2.1536760011703056,
+              "rmse_N": 2.3626784873291093,
+              "rmse_percent_initial_force": 5.378395848519954
+            },
+            "single_exponential": {
+              "mae_N": 0.9193868814397119,
+              "rmse_N": 1.0636285715341898,
+              "rmse_percent_initial_force": 2.4212416222461006
+            },
+            "double_exponential": {
+              "mae_N": 0.07287657708718444,
+              "rmse_N": 0.10700864053344616,
+              "rmse_percent_initial_force": 0.24359422201852973
+            }
+          }
+        }
+      ]
+    },
+    "SR extensor": {
+      "candidate_series": 5,
+      "analyzed_series": 5,
+      "excluded": {},
+      "model_summary": {
+        "constant": {
+          "mean_rmse_percent_initial_force": 4.9536980484547986,
+          "median": 5.097995152587397,
+          "worst": 5.685341498686164
+        },
+        "single_exponential": {
+          "mean_rmse_percent_initial_force": 2.493652466454399,
+          "median": 2.446707897545576,
+          "worst": 2.7897792864646673
+        },
+        "double_exponential": {
+          "mean_rmse_percent_initial_force": 1.0774018307200242,
+          "median": 0.9020062662721264,
+          "worst": 2.1206115057387476
+        }
+      },
+      "individual_results": [
+        {
+          "initial_force_N": 2.6213941643564502,
+          "observed_force_retention_270s": 0.7477849974029741,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.1266765489298389,
+              "rmse_N": 0.1399215354738594,
+              "rmse_percent_initial_force": 5.337676316534031
+            },
+            "single_exponential": {
+              "mae_N": 0.0505483651616083,
+              "rmse_N": 0.06108187018109289,
+              "rmse_percent_initial_force": 2.330129173690612
+            },
+            "double_exponential": {
+              "mae_N": 0.01760049390033033,
+              "rmse_N": 0.01926102031904702,
+              "rmse_percent_initial_force": 0.7347624626979966
+            }
+          }
+        },
+        {
+          "initial_force_N": 3.7949195515244063,
+          "observed_force_retention_270s": 0.8092378573009653,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.150562436936045,
+              "rmse_N": 0.16558070665107133,
+              "rmse_percent_initial_force": 4.363220468917665
+            },
+            "single_exponential": {
+              "mae_N": 0.08838672689632118,
+              "rmse_N": 0.10072648725242102,
+              "rmse_percent_initial_force": 2.6542456535596264
+            },
+            "double_exponential": {
+              "mae_N": 0.028299983159524984,
+              "rmse_N": 0.03423041215473622,
+              "rmse_percent_initial_force": 0.9020062662721264
+            }
+          }
+        },
+        {
+          "initial_force_N": 2.45571834411365,
+          "observed_force_retention_270s": 0.7793190418054842,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.11462693068566276,
+              "rmse_N": 0.12519240214411337,
+              "rmse_percent_initial_force": 5.097995152587397
+            },
+            "single_exponential": {
+              "mae_N": 0.060436404626791534,
+              "rmse_N": 0.06850912169799572,
+              "rmse_percent_initial_force": 2.7897792864646673
+            },
+            "double_exponential": {
+              "mae_N": 0.031485486619195265,
+              "rmse_N": 0.037145991110011906,
+              "rmse_percent_initial_force": 1.5126323912125648
+            }
+          }
+        },
+        {
+          "initial_force_N": 15.157531775298501,
+          "observed_force_retention_270s": 0.757150640289927,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.7857750463042638,
+              "rmse_N": 0.8617574441975873,
+              "rmse_percent_initial_force": 5.685341498686164
+            },
+            "single_exponential": {
+              "mae_N": 0.28912901783086536,
+              "rmse_N": 0.3406504177754808,
+              "rmse_percent_initial_force": 2.247400321011514
+            },
+            "double_exponential": {
+              "mae_N": 0.015601888655124336,
+              "rmse_N": 0.017733785858892664,
+              "rmse_percent_initial_force": 0.11699652767868551
+            }
+          }
+        },
+        {
+          "initial_force_N": 3.4948972976857005,
+          "observed_force_retention_270s": 0.81063291134552,
+          "fit_converged": {
+            "single": true,
+            "double": true
+          },
+          "test_metrics": {
+            "constant": {
+              "mae_N": 0.1367622032496499,
+              "rmse_N": 0.14973037532303843,
+              "rmse_percent_initial_force": 4.2842568055487344
+            },
+            "single_exponential": {
+              "mae_N": 0.07583614283724331,
+              "rmse_N": 0.08550992819358295,
+              "rmse_percent_initial_force": 2.446707897545576
+            },
+            "double_exponential": {
+              "mae_N": 0.05994266709124857,
+              "rmse_N": 0.07411319420847554,
+              "rmse_percent_initial_force": 2.1206115057387476
+            }
+          }
+        }
+      ]
+    }
+  }
+}
