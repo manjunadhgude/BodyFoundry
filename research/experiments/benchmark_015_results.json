@@ -1,0 +1,1290 @@
+{
+  "source_doi": "10.5061/dryad.zkh1893gw",
+  "mirror": "https://zenodo.org/records/10521352",
+  "specimen": "S192803",
+  "source_manifest": {
+    "source": "https://zenodo.org/records/10521352",
+    "specimen": "S192803",
+    "geometry": [
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_ACL_smooth.stl",
+        "bytes": 2141916,
+        "crc32": "04def44b",
+        "sha256": "c4dbd757674b26181d2a1277c0a2e0b6bcff423307a2cbefb2b2126c19a48833"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Femur_Cartilage_smooth.stl",
+        "bytes": 16532750,
+        "crc32": "4b368608",
+        "sha256": "ae5f4222409c98aebe353c9b6210858db864754c4cd04088e1c61d7ee7e0c5cb"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Femur_smooth.stl",
+        "bytes": 15211964,
+        "crc32": "f7e5da81",
+        "sha256": "0a4d7e20034ec58c896790b90674ebc7c9332985d85f218105197e2bd7fdf7f5"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Lateral_Meniscus_smooth.stl",
+        "bytes": 1585934,
+        "crc32": "e4c09b3b",
+        "sha256": "364336330e8b0c787ddfaf8c2a92e092092a9d8783e65948da9d7d6924e569ac"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_LCL_smooth.stl",
+        "bytes": 3083982,
+        "crc32": "4229e02f",
+        "sha256": "921ec3ec6c786397f26de1e4c3faeecafa24c0d2a2484aaabce0b2c6335713cd"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_MCL_smooth.stl",
+        "bytes": 10212860,
+        "crc32": "5577b416",
+        "sha256": "a1b479e81f9023684000d5112ddd45df2f699b03d0d6fdc7146686fdb0ec692d"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Medial_Meniscus_smooth.stl",
+        "bytes": 5275824,
+        "crc32": "64cb1e38",
+        "sha256": "df9f6864b541b1345e341d37aa4e6c63ec8601dc087b1606a7f0235d0d5a0a6b"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Patella_smooth.stl",
+        "bytes": 8476534,
+        "crc32": "0a2b860b",
+        "sha256": "104d573d6da3cda06113d9a288e0654852c08c160bd431bdba15d25171345342"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_PCL_smooth.stl",
+        "bytes": 4651462,
+        "crc32": "33fbef9d",
+        "sha256": "ce90663b5c67b9b919e6a44d2b09a49c61ad2f05f5614501f75b6f3637cc9dd1"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Tibia_cartilage_med_smooth.stl",
+        "bytes": 1570680,
+        "crc32": "edcbb8ab",
+        "sha256": "ad79fcbf0c3d8077b40814423b93211247e9c12c12fbf6e6befe22e1226f9aee"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Tibia_smooth.stl",
+        "bytes": 96770894,
+        "crc32": "56bce00d",
+        "sha256": "d2779e5db5259ac993054a9be0cfe53735dc95487170ddc0872f2aa8886a95d8"
+      },
+      {
+        "archive_entry": "STLs/Raw MRI Scan STLs/S192803_L_knee_Tibial_cartilage_lat_smooth.stl",
+        "bytes": 447144,
+        "crc32": "66ffaf89",
+        "sha256": "b416a3164bf7a431ea3b8fbe8122973958aceb13f37abf110dc501caa6c14acb"
+      }
+    ],
+    "filtered_motion": [
+      {
+        "archive_entry": "Dynamics Data/RKS Data/Filtered/PFLEX/S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+        "bytes": 2414260,
+        "crc32": "d36c1855",
+        "sha256": "37415043bdc5ecb715df2ac0173cc105743afbacb3b4c3ff7368105e63e89c31"
+      },
+      {
+        "archive_entry": "Dynamics Data/RKS Data/Filtered/PFLEX/S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+        "bytes": 3276639,
+        "crc32": "48e1d430",
+        "sha256": "5fff3ee3e6a2776928decad1c9ddf4b6ff6c380e78d1f0ccb4dbe08a747cc507"
+      }
+    ],
+    "download_method": "ZIP range; central-directory CRC32 verified for each extracted entry; no whole-archive MD5 assertion"
+  },
+  "mesh_audit": {
+    "ACL": {
+      "vertices": 4074,
+      "triangles": 8144,
+      "bounds_mm": [
+        [
+          -4.276203155517578,
+          6.972232818603516
+        ],
+        [
+          32.07918930053711,
+          57.248069763183594
+        ],
+        [
+          -49.028648376464844,
+          -30.390600204467773
+        ]
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_triangles": 0,
+      "surface_area_mm2": 615.3194571318568,
+      "oriented_volume_mm3": 790.5504300116796
+    },
+    "Femur": {
+      "vertices": 28922,
+      "triangles": 57840,
+      "bounds_mm": [
+        [
+          -46.464500427246094,
+          42.32210159301758
+        ],
+        [
+          3.5027310848236084,
+          77.32205200195312
+        ],
+        [
+          -50.58332061767578,
+          125.24259948730469
+        ]
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_triangles": 0,
+      "surface_area_mm2": 28518.360065842033,
+      "oriented_volume_mm3": 260886.4337966775
+    },
+    "Femur_Cartilage": {
+      "vertices": 31433,
+      "triangles": 62862,
+      "bounds_mm": [
+        [
+          -38.65618133544922,
+          41.039058685302734
+        ],
+        [
+          6.212753772735596,
+          80.78003692626953
+        ],
+        [
+          -53.229679107666016,
+          -4.0565009117126465
+        ]
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_triangles": 0,
+      "surface_area_mm2": 11108.212992039545,
+      "oriented_volume_mm3": 16724.549783264596
+    },
+    "LCL": {
+      "vertices": 5865,
+      "triangles": 11726,
+      "bounds_mm": [
+        [
+          40.83679962158203,
+          56.941829681396484
+        ],
+        [
+          50.151771545410156,
+          66.95378875732422
+        ],
+        [
+          -82.31781005859375,
+          -8.846314430236816
+        ]
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_triangles": 0,
+      "surface_area_mm2": 1590.9353894351727,
+      "oriented_volume_mm3": 1868.4420884583524
+    },
+    "Lateral_Meniscus": {
+      "vertices": 3017,
+      "triangles": 6030,
+      "bounds_mm": [
+        [
+          20.063020706176758,
+          42.498409271240234
+        ],
+        [
+          33.75259017944336,
+          65.9800796508789
+        ],
+        [
+          -48.77750015258789,
+          -41.75429153442383
+        ]
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_triangles": 0,
+      "surface_area_mm2": 715.825127015549,
+      "oriented_volume_mm3": 671.5641604139173
+    },
+    "MCL": {
+      "vertices": 19418,
+      "triangles": 38832,
+      "bounds_mm": [
+        [
+          -47.899539947509766,
+          -25.478740692138672
+        ],
+        [
+          39.54759979248047,
+          60.50558090209961
+        ],
+        [
+          -84.65067291259766,
+          -22.062389373779297
+        ]
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_triangles": 0,
+      "surface_area_mm2": 2025.921595029278,
+      "oriented_volume_mm3": 2610.923147119103
+    },
+    "Medial_Meniscus": {
+      "vertices": 10032,
+      "triangles": 20060,
+      "bounds_mm": [
+        [
+          -36.98371124267578,
+          -14.984230041503906
+        ],
+        [
+          27.098480224609375,
+          67.51835632324219
+        ],
+        [
+          -57.105228424072266,
+          -48.0689697265625
+        ]
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_triangles": 0,
+      "surface_area_mm2": 951.3178542891369,
+      "oriented_volume_mm3": 965.5363116300961
+    },
+    "PCL": {
+      "vertices": 8845,
+      "triangles": 17686,
+      "bounds_mm": [
+        [
+          -10.829930305480957,
+          6.048898220062256
+        ],
+        [
+          50.528350830078125,
+          68.96109771728516
+        ],
+        [
+          -57.92591857910156,
+          -29.47956085205078
+        ]
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_triangles": 0,
+      "surface_area_mm2": 896.8661473416093,
+      "oriented_volume_mm3": 1629.209785672949
+    },
+    "Patella": {
+      "vertices": 16117,
+      "triangles": 32230,
+      "bounds_mm": [
+        [
+          -26.73246955871582,
+          20.38779067993164
+        ],
+        [
+          -18.305709838867188,
+          7.707627773284912
+        ],
+        [
+          -48.58761978149414,
+          -2.071692943572998
+        ]
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_triangles": 0,
+      "surface_area_mm2": 4652.7866872528975,
+      "oriented_volume_mm3": 24882.56627223399
+    },
+    "Tibia": {
+      "vertices": 183973,
+      "triangles": 367950,
+      "bounds_mm": [
+        [
+          -33.45307159423828,
+          57.53561019897461
+        ],
+        [
+          15.388970375061035,
+          81.15586853027344
+        ],
+        [
+          -479.6239013671875,
+          -43.10036087036133
+        ]
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_triangles": 0,
+      "surface_area_mm2": 70235.13208352926,
+      "oriented_volume_mm3": 465453.70026695635
+    },
+    "Tibia_cartilage_med": {
+      "vertices": 2988,
+      "triangles": 5972,
+      "bounds_mm": [
+        [
+          -33.5897102355957,
+          -6.542776107788086
+        ],
+        [
+          30.331640243530273,
+          69.3814468383789
+        ],
+        [
+          -58.56032180786133,
+          -45.68376922607422
+        ]
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_triangles": 0,
+      "surface_area_mm2": 1797.5024607111375,
+      "oriented_volume_mm3": 1570.3285289272083
+    },
+    "Tibial_cartilage_lat": {
+      "vertices": 852,
+      "triangles": 1700,
+      "bounds_mm": [
+        [
+          8.070210456848145,
+          41.949710845947266
+        ],
+        [
+          38.17258071899414,
+          75.36409759521484
+        ],
+        [
+          -55.54856872558594,
+          -41.66712951660156
+        ]
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_triangles": 0,
+      "surface_area_mm2": 2140.007426836806,
+      "oriented_volume_mm3": 2814.3806355534
+    }
+  },
+  "reference_pairs": [
+    {
+      "a": "Femur",
+      "b": "Tibia",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 4.144139077327068,
+        "p05_mm": 7.406254037776116,
+        "median_mm": 51.66479496546989,
+        "within_1mm": 0,
+        "within_2mm": 0
+      },
+      "b_to_a": {
+        "samples": 3000,
+        "min_mm": 4.078353158533725,
+        "p05_mm": 19.070809341881258,
+        "median_mm": 213.7577745485057,
+        "within_1mm": 0,
+        "within_2mm": 0
+      },
+      "triangle_crossing_pairs": 0
+    },
+    {
+      "a": "Femur",
+      "b": "Femur_Cartilage",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 7.066476574108513e-06,
+        "p05_mm": 0.04924763530308483,
+        "median_mm": 27.001017695353255,
+        "within_1mm": 484,
+        "within_2mm": 538
+      },
+      "b_to_a": {
+        "samples": 3000,
+        "min_mm": 0.0003680526930512921,
+        "p05_mm": 0.019123762870115538,
+        "median_mm": 2.2510602694372475,
+        "within_1mm": 1250,
+        "within_2mm": 1409
+      },
+      "triangle_crossing_pairs": 3494
+    },
+    {
+      "a": "Tibia",
+      "b": "Tibia_cartilage_med",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 0.0012276912019657746,
+        "p05_mm": 23.04881759729712,
+        "median_mm": 207.97639545560872,
+        "within_1mm": 16,
+        "within_2mm": 22
+      },
+      "b_to_a": {
+        "samples": 2988,
+        "min_mm": 4.958466780756887e-05,
+        "p05_mm": 0.004783381682487275,
+        "median_mm": 1.0858465572564757,
+        "within_1mm": 1438,
+        "within_2mm": 2365
+      },
+      "triangle_crossing_pairs": 1227
+    },
+    {
+      "a": "Tibia",
+      "b": "Tibial_cartilage_lat",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 0.01947916465552576,
+        "p05_mm": 16.8281518404747,
+        "median_mm": 206.31169773579194,
+        "within_1mm": 35,
+        "within_2mm": 40
+      },
+      "b_to_a": {
+        "samples": 852,
+        "min_mm": 0.0007444822835817661,
+        "p05_mm": 0.03186433687498212,
+        "median_mm": 1.1544417165584544,
+        "within_1mm": 402,
+        "within_2mm": 541
+      },
+      "triangle_crossing_pairs": 359
+    },
+    {
+      "a": "Femur_Cartilage",
+      "b": "Tibia_cartilage_med",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 0.0026512607248705892,
+        "p05_mm": 1.2932509151553262,
+        "median_mm": 26.232009174674346,
+        "within_1mm": 133,
+        "within_2mm": 174
+      },
+      "b_to_a": {
+        "samples": 2988,
+        "min_mm": 0.0014084375970757437,
+        "p05_mm": 0.04883401306454796,
+        "median_mm": 2.248491161117233,
+        "within_1mm": 795,
+        "within_2mm": 1180
+      },
+      "triangle_crossing_pairs": 174
+    },
+    {
+      "a": "Femur_Cartilage",
+      "b": "Tibial_cartilage_lat",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 0.06218072552526517,
+        "p05_mm": 2.2660342159312963,
+        "median_mm": 27.965858908166048,
+        "within_1mm": 98,
+        "within_2mm": 138
+      },
+      "b_to_a": {
+        "samples": 852,
+        "min_mm": 0.0627806588449803,
+        "p05_mm": 0.15814576447532522,
+        "median_mm": 4.434045857054439,
+        "within_1mm": 135,
+        "within_2mm": 221
+      },
+      "triangle_crossing_pairs": 0
+    },
+    {
+      "a": "Femur_Cartilage",
+      "b": "Medial_Meniscus",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 0.40103836564778184,
+        "p05_mm": 3.385846100806015,
+        "median_mm": 30.50765632956216,
+        "within_1mm": 52,
+        "within_2mm": 90
+      },
+      "b_to_a": {
+        "samples": 3000,
+        "min_mm": 0.38433568570818877,
+        "p05_mm": 0.6220243737487805,
+        "median_mm": 2.6518139503226403,
+        "within_1mm": 674,
+        "within_2mm": 1156
+      },
+      "triangle_crossing_pairs": 0
+    },
+    {
+      "a": "Femur_Cartilage",
+      "b": "Lateral_Meniscus",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 0.5889218878874429,
+        "p05_mm": 4.255909264034059,
+        "median_mm": 32.91417623941717,
+        "within_1mm": 8,
+        "within_2mm": 53
+      },
+      "b_to_a": {
+        "samples": 3000,
+        "min_mm": 0.5773933641976299,
+        "p05_mm": 0.9682207265780196,
+        "median_mm": 3.3483128626216856,
+        "within_1mm": 175,
+        "within_2mm": 795
+      },
+      "triangle_crossing_pairs": 0
+    },
+    {
+      "a": "Tibia_cartilage_med",
+      "b": "Medial_Meniscus",
+      "a_to_b": {
+        "samples": 2988,
+        "min_mm": 3.5408756055754663e-06,
+        "p05_mm": 0.39092479008994,
+        "median_mm": 3.9704040623933317,
+        "within_1mm": 361,
+        "within_2mm": 833
+      },
+      "b_to_a": {
+        "samples": 3000,
+        "min_mm": 5.9481140563905176e-05,
+        "p05_mm": 0.05678512708352888,
+        "median_mm": 2.637306244806866,
+        "within_1mm": 721,
+        "within_2mm": 1187
+      },
+      "triangle_crossing_pairs": 292
+    },
+    {
+      "a": "Tibial_cartilage_lat",
+      "b": "Lateral_Meniscus",
+      "a_to_b": {
+        "samples": 852,
+        "min_mm": 0.24490728821374066,
+        "p05_mm": 0.7042408227675427,
+        "median_mm": 7.402263036281676,
+        "within_1mm": 75,
+        "within_2mm": 134
+      },
+      "b_to_a": {
+        "samples": 3000,
+        "min_mm": 0.2399251621068138,
+        "p05_mm": 0.5044121400531447,
+        "median_mm": 2.673271543248676,
+        "within_1mm": 526,
+        "within_2mm": 1113
+      },
+      "triangle_crossing_pairs": 0
+    },
+    {
+      "a": "ACL",
+      "b": "Femur",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 0.694309598850465,
+        "p05_mm": 1.3749350845401331,
+        "median_mm": 5.6413014618618185,
+        "within_1mm": 72,
+        "within_2mm": 329
+      },
+      "b_to_a": {
+        "samples": 3000,
+        "min_mm": 0.812830270908721,
+        "p05_mm": 11.495895922382449,
+        "median_mm": 48.19411268600544,
+        "within_1mm": 2,
+        "within_2mm": 10
+      },
+      "triangle_crossing_pairs": 0
+    },
+    {
+      "a": "ACL",
+      "b": "Tibia",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 0.19075381479710865,
+        "p05_mm": 0.3431281748152576,
+        "median_mm": 3.8499133993336105,
+        "within_1mm": 481,
+        "within_2mm": 813
+      },
+      "b_to_a": {
+        "samples": 3000,
+        "min_mm": 0.21344111335069352,
+        "p05_mm": 30.758525398399154,
+        "median_mm": 212.94019773269713,
+        "within_1mm": 7,
+        "within_2mm": 10
+      },
+      "triangle_crossing_pairs": 0
+    },
+    {
+      "a": "PCL",
+      "b": "Femur",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 0.0004937543554369432,
+        "p05_mm": 0.19973384893794355,
+        "median_mm": 9.606189480834734,
+        "within_1mm": 423,
+        "within_2mm": 597
+      },
+      "b_to_a": {
+        "samples": 3000,
+        "min_mm": 0.010995504414684533,
+        "p05_mm": 13.025832993484865,
+        "median_mm": 48.66463348377775,
+        "within_1mm": 10,
+        "within_2mm": 18
+      },
+      "triangle_crossing_pairs": 225
+    },
+    {
+      "a": "PCL",
+      "b": "Tibia",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 0.0010796425580261865,
+        "p05_mm": 0.08056177785383917,
+        "median_mm": 5.752950680289656,
+        "within_1mm": 510,
+        "within_2mm": 678
+      },
+      "b_to_a": {
+        "samples": 3000,
+        "min_mm": 0.173815046501734,
+        "p05_mm": 24.404960184825285,
+        "median_mm": 204.7303506624949,
+        "within_1mm": 7,
+        "within_2mm": 13
+      },
+      "triangle_crossing_pairs": 290
+    },
+    {
+      "a": "MCL",
+      "b": "Femur",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 0.003276290833162285,
+        "p05_mm": 0.43545801588600225,
+        "median_mm": 6.345159717732167,
+        "within_1mm": 372,
+        "within_2mm": 678
+      },
+      "b_to_a": {
+        "samples": 3000,
+        "min_mm": 0.053534339253213506,
+        "p05_mm": 10.754117058588342,
+        "median_mm": 72.87828866119051,
+        "within_1mm": 23,
+        "within_2mm": 45
+      },
+      "triangle_crossing_pairs": 458
+    },
+    {
+      "a": "MCL",
+      "b": "Tibia",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 0.00046729544491038713,
+        "p05_mm": 0.25851886520076284,
+        "median_mm": 7.955496015683188,
+        "within_1mm": 515,
+        "within_2mm": 671
+      },
+      "b_to_a": {
+        "samples": 3000,
+        "min_mm": 0.3061089411688161,
+        "p05_mm": 32.045796255957306,
+        "median_mm": 182.07627835304567,
+        "within_1mm": 6,
+        "within_2mm": 9
+      },
+      "triangle_crossing_pairs": 494
+    },
+    {
+      "a": "LCL",
+      "b": "Femur",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 0.016911801866837713,
+        "p05_mm": 0.7945163438150851,
+        "median_mm": 11.335723147489325,
+        "within_1mm": 173,
+        "within_2mm": 277
+      },
+      "b_to_a": {
+        "samples": 3000,
+        "min_mm": 0.16375055304124486,
+        "p05_mm": 13.845488661097926,
+        "median_mm": 68.58699760224209,
+        "within_1mm": 13,
+        "within_2mm": 18
+      },
+      "triangle_crossing_pairs": 21
+    },
+    {
+      "a": "LCL",
+      "b": "Tibia",
+      "a_to_b": {
+        "samples": 3000,
+        "min_mm": 0.01119993607059773,
+        "p05_mm": 1.7208565114931604,
+        "median_mm": 9.888409879705303,
+        "within_1mm": 96,
+        "within_2mm": 184
+      },
+      "b_to_a": {
+        "samples": 3000,
+        "min_mm": 0.24402979649678325,
+        "p05_mm": 22.610931519283657,
+        "median_mm": 182.53468569734855,
+        "within_1mm": 1,
+        "within_2mm": 2
+      },
+      "triangle_crossing_pairs": 43
+    }
+  ],
+  "translation_proxy_axis_scanner_frame": [
+    -0.04717865421636543,
+    -0.026276447178297066,
+    0.9985407968180463
+  ],
+  "rigid_translation_sweep": [
+    {
+      "femur_translation_proxy_mm": -3.0,
+      "pairs": [
+        {
+          "a": "Femur",
+          "b": "Tibia",
+          "triangle_crossing_pairs": 0,
+          "sampled_a_to_b": {
+            "samples": 3000,
+            "min_mm": 1.3562660903213801,
+            "p05_mm": 4.622146706423263,
+            "median_mm": 48.73830081016843,
+            "within_1mm": 0,
+            "within_2mm": 29
+          }
+        },
+        {
+          "a": "Femur_Cartilage",
+          "b": "Tibia_cartilage_med",
+          "triangle_crossing_pairs": 1001,
+          "sampled_a_to_b": {
+            "samples": 3000,
+            "min_mm": 0.005077573996663129,
+            "p05_mm": 0.41676653779033157,
+            "median_mm": 24.91303075514397,
+            "within_1mm": 340,
+            "within_2mm": 419
+          }
+        },
+        {
+          "a": "Femur_Cartilage",
+          "b": "Tibial_cartilage_lat",
+          "triangle_crossing_pairs": 560,
+          "sampled_a_to_b": {
+            "samples": 3000,
+            "min_mm": 0.0038003086322507245,
+            "p05_mm": 0.7933606483060843,
+            "median_mm": 26.819498613962793,
+            "within_1mm": 198,
+            "within_2mm": 318
+          }
+        }
+      ]
+    },
+    {
+      "femur_translation_proxy_mm": -1.0,
+      "pairs": [
+        {
+          "a": "Femur",
+          "b": "Tibia",
+          "triangle_crossing_pairs": 0,
+          "sampled_a_to_b": {
+            "samples": 3000,
+            "min_mm": 3.2724996978075978,
+            "p05_mm": 6.445335095733825,
+            "median_mm": 50.691305807743234,
+            "within_1mm": 0,
+            "within_2mm": 0
+          }
+        },
+        {
+          "a": "Femur_Cartilage",
+          "b": "Tibia_cartilage_med",
+          "triangle_crossing_pairs": 513,
+          "sampled_a_to_b": {
+            "samples": 3000,
+            "min_mm": 5.458564626381436e-05,
+            "p05_mm": 0.9075871990640227,
+            "median_mm": 25.792935629964013,
+            "within_1mm": 171,
+            "within_2mm": 291
+          }
+        },
+        {
+          "a": "Femur_Cartilage",
+          "b": "Tibial_cartilage_lat",
+          "triangle_crossing_pairs": 320,
+          "sampled_a_to_b": {
+            "samples": 3000,
+            "min_mm": 0.004562668464155429,
+            "p05_mm": 1.3262373684695263,
+            "median_mm": 27.532782056895044,
+            "within_1mm": 134,
+            "within_2mm": 184
+          }
+        }
+      ]
+    },
+    {
+      "femur_translation_proxy_mm": 0.0,
+      "pairs": [
+        {
+          "a": "Femur",
+          "b": "Tibia",
+          "triangle_crossing_pairs": 0,
+          "sampled_a_to_b": {
+            "samples": 3000,
+            "min_mm": 4.144139077327068,
+            "p05_mm": 7.406254037776116,
+            "median_mm": 51.66479496546989,
+            "within_1mm": 0,
+            "within_2mm": 0
+          }
+        },
+        {
+          "a": "Femur_Cartilage",
+          "b": "Tibia_cartilage_med",
+          "triangle_crossing_pairs": 174,
+          "sampled_a_to_b": {
+            "samples": 3000,
+            "min_mm": 0.0026512607248705892,
+            "p05_mm": 1.2932509151553262,
+            "median_mm": 26.232009174674346,
+            "within_1mm": 133,
+            "within_2mm": 174
+          }
+        },
+        {
+          "a": "Femur_Cartilage",
+          "b": "Tibial_cartilage_lat",
+          "triangle_crossing_pairs": 0,
+          "sampled_a_to_b": {
+            "samples": 3000,
+            "min_mm": 0.06218072552526517,
+            "p05_mm": 2.2660342159312963,
+            "median_mm": 27.965858908166048,
+            "within_1mm": 98,
+            "within_2mm": 138
+          }
+        }
+      ]
+    },
+    {
+      "femur_translation_proxy_mm": 1.0,
+      "pairs": [
+        {
+          "a": "Femur",
+          "b": "Tibia",
+          "triangle_crossing_pairs": 0,
+          "sampled_a_to_b": {
+            "samples": 3000,
+            "min_mm": 4.974515753328207,
+            "p05_mm": 8.37266362526975,
+            "median_mm": 52.61895449424475,
+            "within_1mm": 0,
+            "within_2mm": 0
+          }
+        },
+        {
+          "a": "Femur_Cartilage",
+          "b": "Tibia_cartilage_med",
+          "triangle_crossing_pairs": 0,
+          "sampled_a_to_b": {
+            "samples": 3000,
+            "min_mm": 0.7350104744635594,
+            "p05_mm": 2.2460258993044264,
+            "median_mm": 26.660452577200722,
+            "within_1mm": 43,
+            "within_2mm": 137
+          }
+        },
+        {
+          "a": "Femur_Cartilage",
+          "b": "Tibial_cartilage_lat",
+          "triangle_crossing_pairs": 0,
+          "sampled_a_to_b": {
+            "samples": 3000,
+            "min_mm": 0.9911057684920604,
+            "p05_mm": 3.192037128785114,
+            "median_mm": 28.23899111236549,
+            "within_1mm": 3,
+            "within_2mm": 102
+          }
+        }
+      ]
+    },
+    {
+      "femur_translation_proxy_mm": 3.0,
+      "pairs": [
+        {
+          "a": "Femur",
+          "b": "Tibia",
+          "triangle_crossing_pairs": 0,
+          "sampled_a_to_b": {
+            "samples": 3000,
+            "min_mm": 6.4412677497488,
+            "p05_mm": 10.31920725048249,
+            "median_mm": 54.511167840313064,
+            "within_1mm": 0,
+            "within_2mm": 0
+          }
+        },
+        {
+          "a": "Femur_Cartilage",
+          "b": "Tibia_cartilage_med",
+          "triangle_crossing_pairs": 0,
+          "sampled_a_to_b": {
+            "samples": 3000,
+            "min_mm": 2.340847058365287,
+            "p05_mm": 4.106537931834901,
+            "median_mm": 27.588644125291125,
+            "within_1mm": 0,
+            "within_2mm": 0
+          }
+        },
+        {
+          "a": "Femur_Cartilage",
+          "b": "Tibial_cartilage_lat",
+          "triangle_crossing_pairs": 0,
+          "sampled_a_to_b": {
+            "samples": 3000,
+            "min_mm": 2.781520690102816,
+            "p05_mm": 5.095525253816395,
+            "median_mm": 29.029154288542486,
+            "within_1mm": 0,
+            "within_2mm": 0
+          }
+        }
+      ]
+    }
+  ],
+  "measured_passive_motion": [
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "rows": 9000,
+      "time_range_s": [
+        0.0,
+        89.99
+      ],
+      "columns": [
+        "Time(s)",
+        "TF F(+)E",
+        "TF VrVl(+)",
+        "TF IE(+)",
+        "TF ML(+)",
+        "TF A(+)P",
+        "TF S(+)I",
+        "PF F(+)E",
+        "PF VrVl(+)",
+        "PF IE(+)",
+        "PF ML(+)",
+        "PF A(+)P",
+        "PF S(+)I",
+        "PT F(+)E",
+        "PT VrVl(+)",
+        "PT IE(+)",
+        "PT ML(+)",
+        "PT A(+)P",
+        "PT S(+)I",
+        "ML(+) Force",
+        "A(+)P Force",
+        "S(+)I Force",
+        "F(+)E Moment",
+        "VrVl(+) Moment",
+        "IE(+) Moment"
+      ],
+      "ranges": {
+        "Time(s)": [
+          0.0,
+          89.99
+        ],
+        "TF F(+)E": [
+          5.26880728870702,
+          76.89392753875111
+        ],
+        "TF VrVl(+)": [
+          -6.4943942876353296,
+          -4.777299170279176
+        ],
+        "TF IE(+)": [
+          -11.413506704889729,
+          -2.956073414119157
+        ],
+        "TF ML(+)": [
+          -2.64866330092597,
+          1.2904047307565187
+        ],
+        "TF A(+)P": [
+          1.8490500224149866,
+          10.134507058660706
+        ],
+        "TF S(+)I": [
+          -21.201359251356138,
+          -16.384918404556796
+        ],
+        "PF F(+)E": [
+          18.569408750324083,
+          53.17881746010165
+        ],
+        "PF VrVl(+)": [
+          0.8077284212968803,
+          5.5581922580135386
+        ],
+        "PF IE(+)": [
+          -8.645472407346967,
+          -5.282320251803678
+        ],
+        "PF ML(+)": [
+          -0.607976225098009,
+          1.3905809874236796
+        ],
+        "PF A(+)P": [
+          35.74997541289148,
+          47.36549935912182
+        ],
+        "PF S(+)I": [
+          6.95359594453571,
+          16.321476967603687
+        ],
+        "PT F(+)E": [
+          158.19837408245857,
+          193.95468466982462
+        ],
+        "PT VrVl(+)": [
+          6.183991516408208,
+          14.26071870431923
+        ],
+        "PT IE(+)": [
+          -4.3508528119564875,
+          1.6995093284014018
+        ],
+        "PT ML(+)": [
+          -2.060669992556632,
+          4.46900533202886
+        ],
+        "PT A(+)P": [
+          -45.22586082200583,
+          -31.66571400175549
+        ],
+        "PT S(+)I": [
+          26.945343612136387,
+          36.44449899395024
+        ]
+      },
+      "missing_counts": {
+        "Time(s)": 0,
+        "TF F(+)E": 0,
+        "TF VrVl(+)": 0,
+        "TF IE(+)": 0,
+        "TF ML(+)": 0,
+        "TF A(+)P": 0,
+        "TF S(+)I": 0,
+        "PF F(+)E": 0,
+        "PF VrVl(+)": 0,
+        "PF IE(+)": 0,
+        "PF ML(+)": 0,
+        "PF A(+)P": 0,
+        "PF S(+)I": 0,
+        "PT F(+)E": 0,
+        "PT VrVl(+)": 0,
+        "PT IE(+)": 0,
+        "PT ML(+)": 0,
+        "PT A(+)P": 0,
+        "PT S(+)I": 0,
+        "ML(+) Force": 9000,
+        "A(+)P Force": 9000,
+        "S(+)I Force": 9000,
+        "F(+)E Moment": 9000,
+        "VrVl(+) Moment": 9000,
+        "IE(+) Moment": 9000
+      }
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "rows": 10000,
+      "time_range_s": [
+        0.0,
+        99.99000000000001
+      ],
+      "columns": [
+        "Time(s)",
+        "TF F(+)E",
+        "TF VrVl(+)",
+        "TF IE(+)",
+        "TF ML(+)",
+        "TF A(+)P",
+        "TF S(+)I",
+        "PF F(+)E",
+        "PF VrVl(+)",
+        "PF IE(+)",
+        "PF ML(+)",
+        "PF A(+)P",
+        "PF S(+)I",
+        "PT F(+)E",
+        "PT VrVl(+)",
+        "PT IE(+)",
+        "PT ML(+)",
+        "PT A(+)P",
+        "PT S(+)I",
+        "ML(+) Force",
+        "A(+)P Force",
+        "S(+)I Force",
+        "F(+)E Moment",
+        "VrVl(+) Moment",
+        "IE(+) Moment"
+      ],
+      "ranges": {
+        "Time(s)": [
+          0.0,
+          99.99000000000001
+        ],
+        "TF F(+)E": [
+          46.092696625291964,
+          117.4625049997741
+        ],
+        "TF VrVl(+)": [
+          -6.28468227146315,
+          -4.207357832648741
+        ],
+        "TF IE(+)": [
+          -16.18338908938381,
+          -6.945659239262695
+        ],
+        "TF ML(+)": [
+          -2.6548072545908883,
+          0.0027988033611814752
+        ],
+        "TF A(+)P": [
+          4.588036999820144,
+          13.488941416717287
+        ],
+        "TF S(+)I": [
+          -19.096158061440306,
+          -12.106052661056175
+        ],
+        "PF F(+)E": [
+          32.15093784190855,
+          80.53744436900529
+        ],
+        "PF VrVl(+)": [
+          1.6337605194956897,
+          6.088675440838705
+        ],
+        "PF IE(+)": [
+          -7.425261756401848,
+          -5.050003921731181
+        ],
+        "PF ML(+)": [
+          1.7815153780155797,
+          4.807235310201398
+        ],
+        "PF A(+)P": [
+          25.558174060424196,
+          42.20536756020603
+        ],
+        "PF S(+)I": [
+          4.577748257215244,
+          8.594028463465008
+        ],
+        "PT F(+)E": [
+          145.8344144683794,
+          170.60182491652407
+        ],
+        "PT VrVl(+)": [
+          9.414703278729592,
+          18.404972548410417
+        ],
+        "PT IE(+)": [
+          -1.461367693044968,
+          5.183940188990507
+        ],
+        "PT ML(+)": [
+          2.473695894674731,
+          5.787346392651583
+        ],
+        "PT A(+)P": [
+          -41.73849924380022,
+          -20.33257859161619
+        ],
+        "PT S(+)I": [
+          22.11673818701788,
+          27.980198276157893
+        ],
+        "ML(+) Force": [
+          -8.092503812138299,
+          1.704429632873764
+        ],
+        "A(+)P Force": [
+          -6.630564306129108,
+          -0.4304850264352492
+        ],
+        "S(+)I Force": [
+          44.123947866783595,
+          54.50077089829696
+        ],
+        "F(+)E Moment": [
+          -0.22809023634785233,
+          1.3410293837248086
+        ],
+        "VrVl(+) Moment": [
+          -0.5266714098133797,
+          0.4687823094823156
+        ],
+        "IE(+) Moment": [
+          -0.2177960272648162,
+          0.32903544689729247
+        ]
+      },
+      "missing_counts": {
+        "Time(s)": 0,
+        "TF F(+)E": 0,
+        "TF VrVl(+)": 0,
+        "TF IE(+)": 0,
+        "TF ML(+)": 0,
+        "TF A(+)P": 0,
+        "TF S(+)I": 0,
+        "PF F(+)E": 0,
+        "PF VrVl(+)": 0,
+        "PF IE(+)": 0,
+        "PF ML(+)": 0,
+        "PF A(+)P": 0,
+        "PF S(+)I": 0,
+        "PT F(+)E": 0,
+        "PT VrVl(+)": 0,
+        "PT IE(+)": 0,
+        "PT ML(+)": 0,
+        "PT A(+)P": 0,
+        "PT S(+)I": 0,
+        "ML(+) Force": 0,
+        "A(+)P Force": 0,
+        "S(+)I Force": 0,
+        "F(+)E Moment": 0,
+        "VrVl(+) Moment": 0,
+        "IE(+) Moment": 0
+      }
+    }
+  ],
+  "limits": "All MRI surfaces in same native scan frame. Measured passive kinematics in dataset joint frames; registration to MRI not established. Surface crossing counts are not physical pressure, containment, clinical injury or attachment validation. Native MRI geometry is not a validated exercise pose. No materials, forces or tissue deformation solved."
+}
