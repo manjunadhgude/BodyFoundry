@@ -1,0 +1,305 @@
+{
+  "specimen": "S192803",
+  "source_geometry": "https://zenodo.org/records/10521352",
+  "source_model": "https://zenodo.org/records/10416664",
+  "source_frame_sha256": "1b3ee3b6f591624674c9ca12cb0a6e120c837e566d06366e3ae06ce23d5b5676",
+  "processing_archive_sha256": "6ee4b85cbb732ebed2d9b819086b24756b98172d5b4056ef373df2db6378bb2e",
+  "source_input_hashes": {
+    "BONE1-FEMUR-S192803L.inp": "187686999dfceb145cb42133ce51e583a842692dffda1de36e9bbcea17b43425",
+    "BONE2-TIBFIB-S192803L.inp": "112ef4696dff0463635e592dd6d26a788a7074ffd3f7c54a78b88375a280a1f5",
+    "BONE3-PATELLA-S192803L.inp": "cd35be265c5bcfb4688a5150dec65a8209f256b301fab7d1752c9d50eee547e3",
+    "GS_KIN_AXES.inp": "1b3ee3b6f591624674c9ca12cb0a6e120c837e566d06366e3ae06ce23d5b5676",
+    "GS_NODES.inp": "10079f784ae6eba9cf7f19b7f58662520029f3407e26634d49828f7d1e2f1796"
+  },
+  "aligned_ct_manifest": [
+    {
+      "bone": "Femur",
+      "entry": "STLs/Aligned CT Scan STLs/S192803_Femur_Left_aligned.stl",
+      "crc32": "be9a2007",
+      "sha256": "a2b867cf15a8ef385691dc645ae12b1c719a09b9b7fbd5f2b30ad499220958ed"
+    },
+    {
+      "bone": "Patella",
+      "entry": "STLs/Aligned CT Scan STLs/S192803_Patella_Left_aligned.stl",
+      "crc32": "3a54afe6",
+      "sha256": "7dbd01f11e75e70e7d1077816b04ae8d02717b38e67806874b7e20aa9eb58d32"
+    },
+    {
+      "bone": "TibFib",
+      "entry": "STLs/Aligned CT Scan STLs/S192803_TibFib_Left_aligned.stl",
+      "crc32": "81d4d58f",
+      "sha256": "f6dfec1a9ce574dabe74b6fce42dc534bcd3c973b9ae4cf67f1a05a45c7b47e8"
+    }
+  ],
+  "model_frame": {
+    "femur_local_to_model": [
+      [
+        -0.9987491289322782,
+        0.031997321892157406,
+        -0.03842328524144193,
+        -2.56767
+      ],
+      [
+        -0.027375885670315236,
+        -0.9929533997508713,
+        -0.11530007288355036,
+        55.06965
+      ],
+      [
+        -0.04184182525633143,
+        -0.11410397589442649,
+        0.992587298097403,
+        -21.9827
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "tibia_local_to_model": [
+      [
+        -0.9963004351590813,
+        0.06549073537684896,
+        -0.05564536352316246,
+        -0.86225
+      ],
+      [
+        -0.06508519174476377,
+        -0.9978384793696495,
+        -0.009071212973648145,
+        54.90569
+      ],
+      [
+        -0.05611916533032801,
+        -0.005415964278454239,
+        0.9984093882839654,
+        -44.1244
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "source_z_axis_discrepancy_deg": [
+      1.7600994619320316e-05,
+      2.2329078268013787e-05
+    ],
+    "tibia_to_femur_reference": [
+      [
+        0.9991840848472999,
+        -0.03786548895116388,
+        0.014048819678277725,
+        -0.7723490469710679
+      ],
+      [
+        0.03915103657938599,
+        0.9935206216906142,
+        -0.1066956916199313,
+        2.743829515186107
+      ],
+      [
+        -0.009917707528610502,
+        0.10715866284153225,
+        0.9941924663038801,
+        -22.02419341744974
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "reference_kinematics_deg_mm": [
+      -6.125478252388229,
+      0.8049645554062934,
+      2.1702657701752086,
+      0.7723490469710679,
+      0.3780453928991032,
+      -22.19989255234759
+    ]
+  },
+  "geometry": {
+    "Femur": {
+      "mri_bounds_mm": [
+        -46.464500427246094,
+        42.32210159301758,
+        3.5027310848236084,
+        77.32205200195312,
+        -50.58332061767578,
+        125.24259948730469
+      ],
+      "model_bounds_mm": [
+        -46.46253391315,
+        42.324236572802,
+        5.7672229936056,
+        77.319029593693,
+        -50.61507381031,
+        46.905217122811
+      ],
+      "aligned_ct_bounds_mm": [
+        -66.39813995361328,
+        43.8262825012207,
+        -28.589885711669922,
+        51.65963363647461,
+        -27.752422332763672,
+        476.5628967285156
+      ],
+      "model_local_bounds_mm": [
+        -44.94605106457279,
+        43.882908802012295,
+        -22.37355105271017,
+        48.85202581082228,
+        -27.36233877702991,
+        73.46489127512011
+      ],
+      "raw_mri_to_source_model": {
+        "samples": 6000,
+        "median_mm": 0.019979238875557158,
+        "p95_mm": 66.27065646200013,
+        "max_mm": 78.34972873046874,
+        "fraction_within_2mm": 0.709
+      },
+      "raw_mri_overlap_to_source_model": {
+        "samples": 6000,
+        "median_mm": 0.011596964846477542,
+        "p95_mm": 0.04699966283328288,
+        "max_mm": 0.1299979418401468,
+        "fraction_within_2mm": 1.0
+      },
+      "source_model_to_raw_mri": {
+        "samples": 6000,
+        "median_mm": 0.008746970441069759,
+        "p95_mm": 0.05784675361409254,
+        "max_mm": 14.964871108125022,
+        "fraction_within_2mm": 0.9728333333333333
+      },
+      "model_local_to_aligned_ct": {
+        "samples": 6000,
+        "median_mm": 0.9915601707942092,
+        "p95_mm": 3.2370481742795065,
+        "max_mm": 14.51155927699649,
+        "fraction_within_2mm": 0.8345
+      },
+      "mri_local_to_aligned_ct": {
+        "samples": 6000,
+        "median_mm": 1.0462858582874852,
+        "p95_mm": 3.5741664313362946,
+        "max_mm": 14.325051844837072,
+        "fraction_within_2mm": 0.825
+      },
+      "model_triangles": 29044
+    },
+    "Tibia": {
+      "mri_bounds_mm": [
+        -33.45307159423828,
+        57.53561019897461,
+        15.388970375061035,
+        81.15586853027344,
+        -479.6239013671875,
+        -43.10036087036133
+      ],
+      "model_bounds_mm": [
+        -33.41602548721,
+        57.550901109761,
+        15.387993628031,
+        78.223567534699,
+        -135.1567729454,
+        -43.0492405067
+      ],
+      "aligned_ct_bounds_mm": [
+        -56.223506927490234,
+        37.60248947143555,
+        -20.93317985534668,
+        41.6212043762207,
+        -437.99658203125,
+        2.6695163249969482
+      ],
+      "model_local_bounds_mm": [
+        -56.00294088730203,
+        33.984843779849086,
+        -20.37045877284377,
+        40.83337367070844,
+        -93.52084055797346,
+        0.6639482532280709
+      ],
+      "raw_mri_to_source_model": {
+        "samples": 6000,
+        "median_mm": 125.84930900878904,
+        "p95_mm": 322.43376137622863,
+        "max_mm": 343.7911548082676,
+        "fraction_within_2mm": 0.2555
+      },
+      "raw_mri_overlap_to_source_model": {
+        "samples": 6000,
+        "median_mm": 0.011933833175322739,
+        "p95_mm": 0.05070644400626709,
+        "max_mm": 0.6390971288299441,
+        "fraction_within_2mm": 1.0
+      },
+      "source_model_to_raw_mri": {
+        "samples": 6000,
+        "median_mm": 0.008977063793727123,
+        "p95_mm": 0.05530848712838095,
+        "max_mm": 12.983065859678346,
+        "fraction_within_2mm": 0.9821666666666666
+      },
+      "model_local_to_aligned_ct": {
+        "samples": 6000,
+        "median_mm": 0.34453477588465853,
+        "p95_mm": 2.1966659062050766,
+        "max_mm": 13.159660711865262,
+        "fraction_within_2mm": 0.9418333333333333
+      },
+      "mri_local_to_aligned_ct": {
+        "samples": 6000,
+        "median_mm": 0.13590399735113,
+        "p95_mm": 1.4555217821621698,
+        "max_mm": 3.223307624227693,
+        "fraction_within_2mm": 0.9853333333333333
+      },
+      "model_triangles": 45862
+    }
+  },
+  "motion": [
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "rows": 9000,
+      "max_roundtrip_abs_error": [
+        2.1316282072803006e-14,
+        1.3322676295501878e-14,
+        4.440892098500626e-15,
+        0.0,
+        8.881784197001252e-15,
+        1.0658141036401503e-14
+      ],
+      "max_rotation_determinant_error": 1.5543122344752192e-15,
+      "flexion_range_deg": [
+        5.26880728870702,
+        76.89392753875111
+      ]
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "rows": 10000,
+      "max_roundtrip_abs_error": [
+        4.263256414560601e-14,
+        1.2434497875801753e-14,
+        8.881784197001252e-15,
+        0.0,
+        1.0658141036401503e-14,
+        3.552713678800501e-15
+      ],
+      "max_rotation_determinant_error": 1.5543122344752192e-15,
+      "flexion_range_deg": [
+        46.092696625291964,
+        117.4625049997741
+      ]
+    }
+  ],
+  "limits": "Source-model reference frames recovered; raw-scan/model and aligned CT consistency assessed geometrically without fitting, not independently validated. Round trip only checks convention algebra; does not validate observed poses, forces, tissue deformation, patellar motion, or clinical safety."
+}
