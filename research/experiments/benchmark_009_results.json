@@ -1,0 +1,381 @@
+{
+  "source": "GroundLink https://csr.bu.edu/groundlink/ (Han et al. 2023)",
+  "participants": 1,
+  "trials": 9,
+  "marker_rate_hz": 250,
+  "force_rate_hz": 2000,
+  "thresholds": {
+    "height_mm": 20.0,
+    "speed_mm_s": 100.0,
+    "force_N": 20.0
+  },
+  "results": {
+    "all": {
+      "evaluated_foot_frames": 40024,
+      "positive": 37278,
+      "negative": 2746,
+      "methods": {
+        "height_only": {
+          "tp": 37271,
+          "tn": 2196,
+          "fp": 550,
+          "fn": 7,
+          "accuracy": 0.986083349990006,
+          "sensitivity": 0.9998122216857127,
+          "specificity": 0.7997086671522214,
+          "precision": 0.9854578144417123
+        },
+        "speed_only": {
+          "tp": 35336,
+          "tn": 2740,
+          "fp": 6,
+          "fn": 1942,
+          "accuracy": 0.9513292024785129,
+          "sensitivity": 0.9479049305220237,
+          "specificity": 0.9978150036416606,
+          "precision": 0.9998302303208647
+        },
+        "height_and_speed": {
+          "tp": 35334,
+          "tn": 2746,
+          "fp": 0,
+          "fn": 1944,
+          "accuracy": 0.9514291425144913,
+          "sensitivity": 0.9478512795750845,
+          "specificity": 1.0,
+          "precision": 1.0
+        }
+      },
+      "agreement_with_abstention": {
+        "decided": 37537,
+        "abstained": 2487,
+        "coverage": 0.9378622826304217,
+        "incorrect_contact": 2,
+        "incorrect_noncontact": 7,
+        "accepted_contact": 35338,
+        "accepted_noncontact": 2199
+      }
+    },
+    "squat": {
+      "evaluated_foot_frames": 22072,
+      "positive": 22072,
+      "negative": 0,
+      "methods": {
+        "height_only": {
+          "tp": 22072,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": null,
+          "precision": 1.0
+        },
+        "speed_only": {
+          "tp": 22072,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": null,
+          "precision": 1.0
+        },
+        "height_and_speed": {
+          "tp": 22072,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "accuracy": 1.0,
+          "sensitivity": 1.0,
+          "specificity": null,
+          "precision": 1.0
+        }
+      },
+      "agreement_with_abstention": {
+        "decided": 22072,
+        "abstained": 0,
+        "coverage": 1.0,
+        "incorrect_contact": 0,
+        "incorrect_noncontact": 0,
+        "accepted_contact": 22072,
+        "accepted_noncontact": 0
+      }
+    },
+    "walk": {
+      "evaluated_foot_frames": 1892,
+      "positive": 1777,
+      "negative": 115,
+      "methods": {
+        "height_only": {
+          "tp": 1770,
+          "tn": 2,
+          "fp": 113,
+          "fn": 7,
+          "accuracy": 0.9365750528541226,
+          "sensitivity": 0.996060776589758,
+          "specificity": 0.017391304347826087,
+          "precision": 0.9399893786510887
+        },
+        "speed_only": {
+          "tp": 1131,
+          "tn": 115,
+          "fp": 0,
+          "fn": 646,
+          "accuracy": 0.6585623678646935,
+          "sensitivity": 0.6364659538548115,
+          "specificity": 1.0,
+          "precision": 1.0
+        },
+        "height_and_speed": {
+          "tp": 1131,
+          "tn": 115,
+          "fp": 0,
+          "fn": 646,
+          "accuracy": 0.6585623678646935,
+          "sensitivity": 0.6364659538548115,
+          "specificity": 1.0,
+          "precision": 1.0
+        }
+      },
+      "agreement_with_abstention": {
+        "decided": 1140,
+        "abstained": 752,
+        "coverage": 0.6025369978858351,
+        "incorrect_contact": 0,
+        "incorrect_noncontact": 7,
+        "accepted_contact": 1131,
+        "accepted_noncontact": 9
+      }
+    },
+    "jump": {
+      "evaluated_foot_frames": 16060,
+      "positive": 13429,
+      "negative": 2631,
+      "methods": {
+        "height_only": {
+          "tp": 13429,
+          "tn": 2194,
+          "fp": 437,
+          "fn": 0,
+          "accuracy": 0.9727895392278954,
+          "sensitivity": 1.0,
+          "specificity": 0.8339034587609274,
+          "precision": 0.9684840617337372
+        },
+        "speed_only": {
+          "tp": 12133,
+          "tn": 2625,
+          "fp": 6,
+          "fn": 1296,
+          "accuracy": 0.9189290161892901,
+          "sensitivity": 0.9034924417305831,
+          "specificity": 0.9977194982896237,
+          "precision": 0.9995057253480517
+        },
+        "height_and_speed": {
+          "tp": 12131,
+          "tn": 2631,
+          "fp": 0,
+          "fn": 1298,
+          "accuracy": 0.9191780821917809,
+          "sensitivity": 0.9033435103135007,
+          "specificity": 1.0,
+          "precision": 1.0
+        }
+      },
+      "agreement_with_abstention": {
+        "decided": 14325,
+        "abstained": 1735,
+        "coverage": 0.8919676214196762,
+        "incorrect_contact": 2,
+        "incorrect_noncontact": 0,
+        "accepted_contact": 12135,
+        "accepted_noncontact": 2190
+      }
+    }
+  },
+  "trial_audit": [
+    {
+      "trial": "jump",
+      "sha256": "c971a7142bdfd5269c0b6cdae887dcfa5c999baf1d0807b3ca858f9e8a8f99e7",
+      "feet": {
+        "l": {
+          "eligible": 2114,
+          "positive": 1737,
+          "negative": 377,
+          "total_frames": 2504,
+          "plate_force_N_p95": 791.5016426216425
+        },
+        "r": {
+          "eligible": 2492,
+          "positive": 2032,
+          "negative": 460,
+          "total_frames": 2504,
+          "plate_force_N_p95": 796.5962086757827
+        }
+      }
+    },
+    {
+      "trial": "jump",
+      "sha256": "973edb7df5eef79236a198ed602a67092ab0a1513f33d85890c319af07a8656c",
+      "feet": {
+        "l": {
+          "eligible": 2833,
+          "positive": 2405,
+          "negative": 428,
+          "total_frames": 2845,
+          "plate_force_N_p95": 778.0059728033845
+        },
+        "r": {
+          "eligible": 2833,
+          "positive": 2353,
+          "negative": 480,
+          "total_frames": 2845,
+          "plate_force_N_p95": 834.2510776466951
+        }
+      }
+    },
+    {
+      "trial": "jump",
+      "sha256": "b51d62b1afd595ac1a0d6e9fd6742ade39de6f3701791eaa31fa4c3f9fc6a0c4",
+      "feet": {
+        "l": {
+          "eligible": 2894,
+          "positive": 2451,
+          "negative": 443,
+          "total_frames": 2906,
+          "plate_force_N_p95": 778.5165250144019
+        },
+        "r": {
+          "eligible": 2894,
+          "positive": 2451,
+          "negative": 443,
+          "total_frames": 2906,
+          "plate_force_N_p95": 796.2543797276339
+        }
+      }
+    },
+    {
+      "trial": "squat",
+      "sha256": "cd45cd9f21d613d7ef148775296fc14bd29aa331d06724a3f4df7c8273bb7b30",
+      "feet": {
+        "l": {
+          "eligible": 3760,
+          "positive": 3760,
+          "negative": 0,
+          "total_frames": 3772,
+          "plate_force_N_p95": 402.49482160033944
+        },
+        "r": {
+          "eligible": 3760,
+          "positive": 3760,
+          "negative": 0,
+          "total_frames": 3772,
+          "plate_force_N_p95": 416.0452716987493
+        }
+      }
+    },
+    {
+      "trial": "squat",
+      "sha256": "3cdb4dcd562f5dbea7de8dbf58f998e256d7a16cdd34aaeadb443299ad260186",
+      "feet": {
+        "l": {
+          "eligible": 3685,
+          "positive": 3685,
+          "negative": 0,
+          "total_frames": 3697,
+          "plate_force_N_p95": 412.49770075610286
+        },
+        "r": {
+          "eligible": 3685,
+          "positive": 3685,
+          "negative": 0,
+          "total_frames": 3697,
+          "plate_force_N_p95": 418.22990927121276
+        }
+      }
+    },
+    {
+      "trial": "squat",
+      "sha256": "ded7f8ecd502ded8be0b266a723461402848f9f1d04ada74ca55ae38add1fb5d",
+      "feet": {
+        "l": {
+          "eligible": 3591,
+          "positive": 3591,
+          "negative": 0,
+          "total_frames": 3603,
+          "plate_force_N_p95": 405.18782017261395
+        },
+        "r": {
+          "eligible": 3591,
+          "positive": 3591,
+          "negative": 0,
+          "total_frames": 3603,
+          "plate_force_N_p95": 423.5633173468159
+        }
+      }
+    },
+    {
+      "trial": "walk",
+      "sha256": "cdec2ac82ff82283c592893cb4362a664f4845808125434a9090b0b61f4b2eed",
+      "feet": {
+        "l": {
+          "eligible": 298,
+          "positive": 297,
+          "negative": 1,
+          "total_frames": 1078,
+          "plate_force_N_p95": 765.1826556011082
+        },
+        "r": {
+          "eligible": 230,
+          "positive": 192,
+          "negative": 38,
+          "total_frames": 1078,
+          "plate_force_N_p95": 689.9685845710337
+        }
+      }
+    },
+    {
+      "trial": "walk",
+      "sha256": "e5c5ac11c4ea1589cf1ec8660bacb8ab44bfe2dadef1b56b23c42dc5da4020ef",
+      "feet": {
+        "l": {
+          "eligible": 450,
+          "positive": 450,
+          "negative": 0,
+          "total_frames": 967,
+          "plate_force_N_p95": 776.4107710453573
+        },
+        "r": {
+          "eligible": 225,
+          "positive": 189,
+          "negative": 36,
+          "total_frames": 967,
+          "plate_force_N_p95": 706.9307505173128
+        }
+      }
+    },
+    {
+      "trial": "walk",
+      "sha256": "ba3738afa3e013a6c658ea047c6a53f27c5599a0d7c8cb29941e6f5c5b3b8448",
+      "feet": {
+        "l": {
+          "eligible": 460,
+          "positive": 458,
+          "negative": 2,
+          "total_frames": 1028,
+          "plate_force_N_p95": 764.1436448749994
+        },
+        "r": {
+          "eligible": 229,
+          "positive": 191,
+          "negative": 38,
+          "total_frames": 1028,
+          "plate_force_N_p95": 693.9171471643931
+        }
+      }
+    }
+  ],
+  "limit": "Single-person exploratory offline comparison, force-based reference only when heel and toe markers are within an assigned force-plate footprint. No true anatomical contact surface, sole pressure distribution, collision geometry, or clinical validation."
+}
