@@ -1,0 +1,9 @@
+{
+  "synthetic_cases": 1000,
+  "explicit_degeneracy_cases": 3,
+  "capsule_overlap_cases": 47,
+  "max_axis_distance_discrepancy_model_units": 6.661338147750939e-16,
+  "max_floor_penetration_after_projection_model_units": 2.220446049250313e-16,
+  "max_segment_length_change_model_units": 8.881784197001252e-16,
+  "limit": "Numerical verification of ideal capsule distance and rigid floor projection only. No fitted body geometry, multi-body joint closure, actual mesh contact, friction, load, or physiological validation."
+}
