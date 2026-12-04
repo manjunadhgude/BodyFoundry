@@ -1,0 +1,61 @@
+{
+  "source": "10.1371/journal.pone.0138226 Table 2",
+  "human_specimens": 1,
+  "site_endpoints": [
+    {
+      "site": "medial femoral condyle",
+      "relaxed_MPa": 0.61,
+      "instantaneous_MPa": 4.04,
+      "ratio": 6.622950819672131,
+      "minimum_max_absolute_error_MPa": 1.715
+    },
+    {
+      "site": "lateral femoral condyle",
+      "relaxed_MPa": 0.48,
+      "instantaneous_MPa": 6.48,
+      "ratio": 13.500000000000002,
+      "minimum_max_absolute_error_MPa": 3.0
+    },
+    {
+      "site": "medial tibial plateau",
+      "relaxed_MPa": 0.42,
+      "instantaneous_MPa": 6.73,
+      "ratio": 16.023809523809526,
+      "minimum_max_absolute_error_MPa": 3.1550000000000002
+    },
+    {
+      "site": "lateral tibial plateau",
+      "relaxed_MPa": 0.54,
+      "instantaneous_MPa": 16.9,
+      "ratio": 31.29629629629629,
+      "minimum_max_absolute_error_MPa": 8.18
+    }
+  ],
+  "v20_numerical_verification": {
+    "time_samples": 81,
+    "dimensionless": true,
+    "grid_convergence": [
+      {
+        "cells": 50,
+        "max_absolute_error": 0.0009311743676693185,
+        "mean_absolute_error": 0.0002231867687516346
+      },
+      {
+        "cells": 100,
+        "max_absolute_error": 0.00022517550943790265,
+        "mean_absolute_error": 5.5172835407144096e-05
+      },
+      {
+        "cells": 200,
+        "max_absolute_error": 5.588558692959378e-05,
+        "mean_absolute_error": 1.3757595700928107e-05
+      },
+      {
+        "cells": 400,
+        "max_absolute_error": 1.3946652835938878e-05,
+        "mean_absolute_error": 3.43721918963854e-06
+      }
+    ]
+  },
+  "limitation": "The published endpoints reject a single time-independent modulus as a representation of both states. They do not identify permeability, validate V20 physical-time performance, or validate whole-joint contact or personalized tissue mechanics. FVM is independent numerical verification of the same idealized equation, not biological validation."
+}
