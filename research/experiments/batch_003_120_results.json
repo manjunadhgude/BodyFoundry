@@ -1,0 +1,147 @@
+{
+  "counts": {
+    "pass": 84,
+    "fail": 3,
+    "evaluated": 33
+  },
+  "families": {
+    "active_muscle": {
+      "count": 20,
+      "statuses": {
+        "pass": 20
+      },
+      "max_max_coordinate_error": 1.222134804468311e-07,
+      "max_max_F_error": 1.5066815547891382e-07,
+      "max_normalized_free_residual": 6.813127195074647e-11,
+      "max_energy_error": 4.962006961675876e-09,
+      "max_normalized_net_force": 5.8137479856329563e-11,
+      "max_normalized_net_moment": 2.3948813943333044e-11,
+      "max_iterations": 20
+    },
+    "cartilage_solid": {
+      "count": 20,
+      "statuses": {
+        "pass": 20
+      },
+      "max_max_coordinate_error": 2.078347828791896e-09,
+      "max_max_F_error": 3.869543287087714e-09,
+      "max_normalized_free_residual": 7.434780497987547e-11,
+      "max_energy_error": 1.7195667632863287e-11,
+      "max_normalized_net_force": 1.5624985483965155e-11,
+      "max_normalized_net_moment": 6.635108576284847e-12,
+      "max_iterations": 21
+    },
+    "coupled_biot": {
+      "count": 27,
+      "statuses": {
+        "pass": 27
+      },
+      "max_pressure_relative_nodal_l2": 0.1096407972374714,
+      "max_displacement_relative_nodal_l2": 0.21307528974250392,
+      "max_max_step_mass_balance": 1.1518563880486e-15,
+      "max_max_momentum_residual": 4.6254666763445584e-14,
+      "max_max_fluid_residual": 3.434752482434078e-16,
+      "max_max_BE_energy_identity_residual": 2.0635836789351103e-14,
+      "max_max_energy_increase": 0.0,
+      "max_net_outflow_error": 0.015892567552141662,
+      "fine_pressure_max": 0.004083838061039024,
+      "fine_displacement_max": 0.011283923244654792
+    },
+    "muscle_baseline_holdout": {
+      "count": 33,
+      "statuses": {
+        "evaluated": 33
+      },
+      "channels": [
+        "thickness_change_percentage_points",
+        "fascicle_length_change_percentage_points",
+        "pennation_change_degrees"
+      ],
+      "records": 255,
+      "models": {
+        "zero_change": {
+          "mean_subject_mae": [
+            7.459451480556818,
+            15.395776254888526,
+            4.490418472708874
+          ],
+          "pooled_rmse": [
+            10.080826770069574,
+            20.485547761336306,
+            7.07794196747256
+          ],
+          "max_abs": [
+            34.40161181,
+            53.38370989,
+            26.19905234
+          ]
+        },
+        "condition_muscle_mean": {
+          "mean_subject_mae": [
+            5.573074197404323,
+            5.415525193454956,
+            2.2359522613949188
+          ],
+          "pooled_rmse": [
+            7.305319824443796,
+            7.310111666815879,
+            3.4156247163477884
+          ],
+          "max_abs": [
+            23.768227841033333,
+            30.88479397531249,
+            15.002170608437503
+          ]
+        },
+        "effort_polynomial": {
+          "mean_subject_mae": [
+            5.653289494003559,
+            5.390625278822335,
+            2.2298323506957436
+          ],
+          "pooled_rmse": [
+            7.521529956514049,
+            7.295920347896284,
+            3.413232342526324
+          ],
+          "max_abs": [
+            26.24786559257786,
+            30.895655203033435,
+            14.994180821650655
+          ]
+        },
+        "effort_baseline_ridge": {
+          "mean_subject_mae": [
+            5.686039285487601,
+            4.5343140993731765,
+            1.7130229994476904
+          ],
+          "pooled_rmse": [
+            7.48169918908115,
+            6.0538774252840035,
+            2.4748838638584587
+          ],
+          "max_abs": [
+            28.212485206631545,
+            20.790949201505605,
+            10.40322367674925
+          ]
+        }
+      }
+    },
+    "tendon_ligament": {
+      "count": 20,
+      "statuses": {
+        "pass": 17,
+        "fail": 3
+      },
+      "max_max_coordinate_error": 0.4008448533303023,
+      "max_max_F_error": 0.8894754571740573,
+      "max_normalized_free_residual": 0.005917667755901255,
+      "max_energy_error": 0.07362162788492763,
+      "max_normalized_net_force": 0.0011631853116985075,
+      "max_normalized_net_moment": 0.0013685486455428913,
+      "max_iterations": 34
+    }
+  }
+}
