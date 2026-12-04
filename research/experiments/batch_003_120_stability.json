@@ -1,0 +1,542 @@
+[
+  {
+    "family": "active_muscle",
+    "state": 0,
+    "mesh_n": 2,
+    "min_eigenvalue": 0.011850118255488824,
+    "max_eigenvalue": 13.097225994591016,
+    "negative_eigenvalues": 0,
+    "free_dofs": 54
+  },
+  {
+    "family": "active_muscle",
+    "state": 0,
+    "mesh_n": 3,
+    "min_eigenvalue": 0.004169659329053602,
+    "max_eigenvalue": 11.308936740334945,
+    "negative_eigenvalues": 0,
+    "free_dofs": 144
+  },
+  {
+    "family": "active_muscle",
+    "state": 0,
+    "mesh_n": 4,
+    "min_eigenvalue": 0.0019770153770855914,
+    "max_eigenvalue": 9.53855011214188,
+    "negative_eigenvalues": 0,
+    "free_dofs": 300
+  },
+  {
+    "family": "active_muscle",
+    "state": 0,
+    "mesh_n": 5,
+    "min_eigenvalue": 0.0011062652902191633,
+    "max_eigenvalue": 8.118587272974018,
+    "negative_eigenvalues": 0,
+    "free_dofs": 540
+  },
+  {
+    "family": "active_muscle",
+    "state": 1,
+    "mesh_n": 2,
+    "min_eigenvalue": 0.012038078543427269,
+    "max_eigenvalue": 11.512787964902216,
+    "negative_eigenvalues": 0,
+    "free_dofs": 54
+  },
+  {
+    "family": "active_muscle",
+    "state": 1,
+    "mesh_n": 3,
+    "min_eigenvalue": 0.005258500184977209,
+    "max_eigenvalue": 10.286479991975291,
+    "negative_eigenvalues": 0,
+    "free_dofs": 144
+  },
+  {
+    "family": "active_muscle",
+    "state": 1,
+    "mesh_n": 4,
+    "min_eigenvalue": 0.0027033830655096513,
+    "max_eigenvalue": 8.731807667024718,
+    "negative_eigenvalues": 0,
+    "free_dofs": 300
+  },
+  {
+    "family": "active_muscle",
+    "state": 1,
+    "mesh_n": 5,
+    "min_eigenvalue": 0.0015544822592035445,
+    "max_eigenvalue": 7.467523872088012,
+    "negative_eigenvalues": 0,
+    "free_dofs": 540
+  },
+  {
+    "family": "active_muscle",
+    "state": 2,
+    "mesh_n": 2,
+    "min_eigenvalue": 0.012101897945017693,
+    "max_eigenvalue": 12.535705321242315,
+    "negative_eigenvalues": 0,
+    "free_dofs": 54
+  },
+  {
+    "family": "active_muscle",
+    "state": 2,
+    "mesh_n": 3,
+    "min_eigenvalue": 0.0050824457016010625,
+    "max_eigenvalue": 11.17844294712905,
+    "negative_eigenvalues": 0,
+    "free_dofs": 144
+  },
+  {
+    "family": "active_muscle",
+    "state": 2,
+    "mesh_n": 4,
+    "min_eigenvalue": 0.00255546278230462,
+    "max_eigenvalue": 9.552256705875646,
+    "negative_eigenvalues": 0,
+    "free_dofs": 300
+  },
+  {
+    "family": "active_muscle",
+    "state": 2,
+    "mesh_n": 5,
+    "min_eigenvalue": 0.0014724872233301174,
+    "max_eigenvalue": 8.176514674311921,
+    "negative_eigenvalues": 0,
+    "free_dofs": 540
+  },
+  {
+    "family": "active_muscle",
+    "state": 3,
+    "mesh_n": 2,
+    "min_eigenvalue": 0.007816097072153076,
+    "max_eigenvalue": 12.317201485909207,
+    "negative_eigenvalues": 0,
+    "free_dofs": 54
+  },
+  {
+    "family": "active_muscle",
+    "state": 3,
+    "mesh_n": 3,
+    "min_eigenvalue": 0.0018591247167319062,
+    "max_eigenvalue": 10.439717118855343,
+    "negative_eigenvalues": 0,
+    "free_dofs": 144
+  },
+  {
+    "family": "active_muscle",
+    "state": 3,
+    "mesh_n": 4,
+    "min_eigenvalue": 0.000538969855624204,
+    "max_eigenvalue": 8.73303301457964,
+    "negative_eigenvalues": 0,
+    "free_dofs": 300
+  },
+  {
+    "family": "active_muscle",
+    "state": 3,
+    "mesh_n": 5,
+    "min_eigenvalue": 0.00015249969351618928,
+    "max_eigenvalue": 7.4455175768636295,
+    "negative_eigenvalues": 0,
+    "free_dofs": 540
+  },
+  {
+    "family": "active_muscle",
+    "state": 4,
+    "mesh_n": 2,
+    "min_eigenvalue": -0.009107940604118488,
+    "max_eigenvalue": 12.666802661706642,
+    "negative_eigenvalues": 1,
+    "free_dofs": 54
+  },
+  {
+    "family": "active_muscle",
+    "state": 4,
+    "mesh_n": 3,
+    "min_eigenvalue": -0.0074089612379315845,
+    "max_eigenvalue": 10.864062112995676,
+    "negative_eigenvalues": 1,
+    "free_dofs": 144
+  },
+  {
+    "family": "active_muscle",
+    "state": 4,
+    "mesh_n": 4,
+    "min_eigenvalue": -0.004917671233145909,
+    "max_eigenvalue": 9.136761833521874,
+    "negative_eigenvalues": 1,
+    "free_dofs": 300
+  },
+  {
+    "family": "active_muscle",
+    "state": 4,
+    "mesh_n": 5,
+    "min_eigenvalue": -0.0033066419407483186,
+    "max_eigenvalue": 7.773299625066171,
+    "negative_eigenvalues": 1,
+    "free_dofs": 540
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 0,
+    "mesh_n": 2,
+    "min_eigenvalue": 0.03126203669077575,
+    "max_eigenvalue": 26.104495678932267,
+    "negative_eigenvalues": 0,
+    "free_dofs": 54
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 0,
+    "mesh_n": 3,
+    "min_eigenvalue": 0.012042457216416374,
+    "max_eigenvalue": 22.460649608916444,
+    "negative_eigenvalues": 0,
+    "free_dofs": 144
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 0,
+    "mesh_n": 4,
+    "min_eigenvalue": 0.006064009754001176,
+    "max_eigenvalue": 18.91176035811328,
+    "negative_eigenvalues": 0,
+    "free_dofs": 300
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 0,
+    "mesh_n": 5,
+    "min_eigenvalue": 0.003532430809804358,
+    "max_eigenvalue": 16.091481269733613,
+    "negative_eigenvalues": 0,
+    "free_dofs": 540
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 1,
+    "mesh_n": 2,
+    "min_eigenvalue": 0.011367856978111343,
+    "max_eigenvalue": 22.731607809865814,
+    "negative_eigenvalues": 0,
+    "free_dofs": 54
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 1,
+    "mesh_n": 3,
+    "min_eigenvalue": 0.004925615765254357,
+    "max_eigenvalue": 20.31095738454453,
+    "negative_eigenvalues": 0,
+    "free_dofs": 144
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 1,
+    "mesh_n": 4,
+    "min_eigenvalue": 0.002500703232056787,
+    "max_eigenvalue": 17.250073525171146,
+    "negative_eigenvalues": 0,
+    "free_dofs": 300
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 1,
+    "mesh_n": 5,
+    "min_eigenvalue": 0.0014172056579710294,
+    "max_eigenvalue": 14.756389623051732,
+    "negative_eigenvalues": 0,
+    "free_dofs": 540
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 2,
+    "mesh_n": 2,
+    "min_eigenvalue": 0.012642039552103928,
+    "max_eigenvalue": 25.195854018591227,
+    "negative_eigenvalues": 0,
+    "free_dofs": 54
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 2,
+    "mesh_n": 3,
+    "min_eigenvalue": 0.00528220534454661,
+    "max_eigenvalue": 22.62975498694899,
+    "negative_eigenvalues": 0,
+    "free_dofs": 144
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 2,
+    "mesh_n": 4,
+    "min_eigenvalue": 0.002623672267390443,
+    "max_eigenvalue": 19.344880076190258,
+    "negative_eigenvalues": 0,
+    "free_dofs": 300
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 2,
+    "mesh_n": 5,
+    "min_eigenvalue": 0.0014897888724152897,
+    "max_eigenvalue": 16.558412238063873,
+    "negative_eigenvalues": 0,
+    "free_dofs": 540
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 3,
+    "mesh_n": 2,
+    "min_eigenvalue": -0.011086736199104961,
+    "max_eigenvalue": 24.77747169389486,
+    "negative_eigenvalues": 1,
+    "free_dofs": 54
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 3,
+    "mesh_n": 3,
+    "min_eigenvalue": -0.011020620340284502,
+    "max_eigenvalue": 21.491195835574615,
+    "negative_eigenvalues": 1,
+    "free_dofs": 144
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 3,
+    "mesh_n": 4,
+    "min_eigenvalue": -0.008187016278701192,
+    "max_eigenvalue": 18.269540251472257,
+    "negative_eigenvalues": 2,
+    "free_dofs": 300
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 3,
+    "mesh_n": 5,
+    "min_eigenvalue": -0.008491048562212264,
+    "max_eigenvalue": 15.611176430642065,
+    "negative_eigenvalues": 3,
+    "free_dofs": 540
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 4,
+    "mesh_n": 2,
+    "min_eigenvalue": -0.025941107681767245,
+    "max_eigenvalue": 25.13761065091994,
+    "negative_eigenvalues": 1,
+    "free_dofs": 54
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 4,
+    "mesh_n": 3,
+    "min_eigenvalue": -0.017844622356584197,
+    "max_eigenvalue": 21.743516578971505,
+    "negative_eigenvalues": 1,
+    "free_dofs": 144
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 4,
+    "mesh_n": 4,
+    "min_eigenvalue": -0.01139060317963635,
+    "max_eigenvalue": 18.39848794698023,
+    "negative_eigenvalues": 1,
+    "free_dofs": 300
+  },
+  {
+    "family": "tendon_ligament",
+    "state": 4,
+    "mesh_n": 5,
+    "min_eigenvalue": -0.0075496812122812845,
+    "max_eigenvalue": 15.718965158254601,
+    "negative_eigenvalues": 1,
+    "free_dofs": 540
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 0,
+    "mesh_n": 2,
+    "min_eigenvalue": 0.02448275913507583,
+    "max_eigenvalue": 39.38327857311086,
+    "negative_eigenvalues": 0,
+    "free_dofs": 54
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 0,
+    "mesh_n": 3,
+    "min_eigenvalue": 0.007275620571845148,
+    "max_eigenvalue": 34.083021055942226,
+    "negative_eigenvalues": 0,
+    "free_dofs": 144
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 0,
+    "mesh_n": 4,
+    "min_eigenvalue": 0.00301688825699228,
+    "max_eigenvalue": 28.767824017307657,
+    "negative_eigenvalues": 0,
+    "free_dofs": 300
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 0,
+    "mesh_n": 5,
+    "min_eigenvalue": 0.0015238301313762266,
+    "max_eigenvalue": 24.491350877371705,
+    "negative_eigenvalues": 0,
+    "free_dofs": 540
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 1,
+    "mesh_n": 2,
+    "min_eigenvalue": 0.027398395670396484,
+    "max_eigenvalue": 34.70903195431788,
+    "negative_eigenvalues": 0,
+    "free_dofs": 54
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 1,
+    "mesh_n": 3,
+    "min_eigenvalue": 0.01168829962431759,
+    "max_eigenvalue": 30.981064063620593,
+    "negative_eigenvalues": 0,
+    "free_dofs": 144
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 1,
+    "mesh_n": 4,
+    "min_eigenvalue": 0.005866165851399821,
+    "max_eigenvalue": 26.290365241177014,
+    "negative_eigenvalues": 0,
+    "free_dofs": 300
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 1,
+    "mesh_n": 5,
+    "min_eigenvalue": 0.003301418960705348,
+    "max_eigenvalue": 22.480414358538937,
+    "negative_eigenvalues": 0,
+    "free_dofs": 540
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 2,
+    "mesh_n": 2,
+    "min_eigenvalue": 0.02732772888664786,
+    "max_eigenvalue": 37.63686960360636,
+    "negative_eigenvalues": 0,
+    "free_dofs": 54
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 2,
+    "mesh_n": 3,
+    "min_eigenvalue": 0.011566243355887717,
+    "max_eigenvalue": 33.47698649058816,
+    "negative_eigenvalues": 0,
+    "free_dofs": 144
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 2,
+    "mesh_n": 4,
+    "min_eigenvalue": 0.005753489639082708,
+    "max_eigenvalue": 28.59850761785245,
+    "negative_eigenvalues": 0,
+    "free_dofs": 300
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 2,
+    "mesh_n": 5,
+    "min_eigenvalue": 0.003217691219567058,
+    "max_eigenvalue": 24.47805518073059,
+    "negative_eigenvalues": 0,
+    "free_dofs": 540
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 3,
+    "mesh_n": 2,
+    "min_eigenvalue": 0.019851494948681277,
+    "max_eigenvalue": 37.00817337723979,
+    "negative_eigenvalues": 0,
+    "free_dofs": 54
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 3,
+    "mesh_n": 3,
+    "min_eigenvalue": 0.007975883933998859,
+    "max_eigenvalue": 31.391899505004503,
+    "negative_eigenvalues": 0,
+    "free_dofs": 144
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 3,
+    "mesh_n": 4,
+    "min_eigenvalue": 0.003853910590405583,
+    "max_eigenvalue": 26.32548586459775,
+    "negative_eigenvalues": 0,
+    "free_dofs": 300
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 3,
+    "mesh_n": 5,
+    "min_eigenvalue": 0.0021147143740969567,
+    "max_eigenvalue": 22.389205149689293,
+    "negative_eigenvalues": 0,
+    "free_dofs": 540
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 4,
+    "mesh_n": 2,
+    "min_eigenvalue": -0.03405659094119317,
+    "max_eigenvalue": 38.0975731313555,
+    "negative_eigenvalues": 1,
+    "free_dofs": 54
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 4,
+    "mesh_n": 3,
+    "min_eigenvalue": -0.025310079752753192,
+    "max_eigenvalue": 32.721169497384246,
+    "negative_eigenvalues": 1,
+    "free_dofs": 144
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 4,
+    "mesh_n": 4,
+    "min_eigenvalue": -0.016365961840989048,
+    "max_eigenvalue": 27.54560387783107,
+    "negative_eigenvalues": 2,
+    "free_dofs": 300
+  },
+  {
+    "family": "cartilage_solid",
+    "state": 4,
+    "mesh_n": 5,
+    "min_eigenvalue": -0.010852114182584036,
+    "max_eigenvalue": 23.438991721532854,
+    "negative_eigenvalues": 2,
+    "free_dofs": 540
+  }
+]
