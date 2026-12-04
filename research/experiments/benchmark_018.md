@@ -3,6 +3,8 @@
 ## Scope and sources
 S192803 MRI-KLA passive-flexion model, published results archive https://zenodo.org/records/10521352 (DOI 10.5061/dryad.zkh1893gw) and companion processing scripts/model https://zenodo.org/records/10416664 (related publication DOI 10.1115/1.4063627). Verified both whole archive MD5 values previously published in metadata, ZIP read CRC, record individual SHA256. No raw files redistributed. Outputs are finite-element predictions, **not direct measurements**. This MRI-KLA model is not the RKS experimental loading scenario used in 017; no time/angle matching or assumption of identical protocols.
 
+**Follow-up correction (019):** The supplied MRI-KLA input deck explicitly assigns all three cartilage element sets to rigid bodies. Its pressure–overclosure contact compliance is not deformable cartilage mechanics. See [Benchmark 019](benchmark_019.md). The numerical checks below remain unchanged.
+
 ## Integrity
 Read 5 MAT and 5 CSV outputs for 51 time frames, 0–1 s simulated time, flexion -6.1251–90.6991 deg. All timestamps match to <1e-6 s. All 5 CSV numerical matrices agree with matching MAT values within 5.01e-7 (CSV rounding, mixed units). Recomputed relative transforms from global frames and Grood–Suntay coordinates agree to 1.43e-14 numerical units. Tibial-coordinate contact vectors and centers of pressure reconstruct with zero numeric residual at stored precision. This independently checks internal consistency, not experimental validity.
 
