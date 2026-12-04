@@ -1,0 +1,1509 @@
+{
+  "mesh_sha256": "2c9ea2228c745a332711867eb2bc1a9b02a8c76a82b570da772861f63396a7fb",
+  "poses": 11,
+  "legs": 2,
+  "tests": 22,
+  "ray_search_max_mm": 60,
+  "ray_step_mm": 2,
+  "direction_count": 27,
+  "anchored_azimuth_count": 16,
+  "rows": [
+    {
+      "phase": 0,
+      "side": "L",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 39,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 11,
+        "femur_vertices_inside_tibia": 5,
+        "minimum_sampled_vertex_surface_gap_mm": 0.029413076015365674,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 2.816406250000001,
+        "translation_mm": [
+          -0.07742190225096257,
+          -2.8153419000346847,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.00016484251886744673,
+        "knee_anchor_separation_mm": 2.816406250000001,
+        "distal_anchor_shift_mm": 2.816406250000001,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 2.777832031250002,
+        "translation_mm": [
+          -0.023195940079517863,
+          -2.7762446053229417,
+          0.09098699696992452
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.00030296310790542023,
+        "knee_anchor_separation_mm": 2.777832031250002,
+        "distal_anchor_shift_mm": 2.7778320312500027,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 5.622991652616097,
+        "translation_mm": [
+          2.1497626418417735,
+          -0.10229774482728438,
+          5.194813844646894
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 1.9305749144510785e-05,
+        "knee_anchor_separation_mm": 5.622991652616097,
+        "distal_anchor_shift_mm": 4.3885418357208765e-14,
+        "femur_tibia_relative_rotation_change_deg": 0.879631182524962
+      }
+    },
+    {
+      "phase": 0,
+      "side": "R",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 39,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 11,
+        "femur_vertices_inside_tibia": 5,
+        "minimum_sampled_vertex_surface_gap_mm": 0.029413076015365674,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 2.816406250000001,
+        "translation_mm": [
+          0.07742190225096257,
+          -2.8153419000346847,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.00016484251886744673,
+        "knee_anchor_separation_mm": 2.816406250000001,
+        "distal_anchor_shift_mm": 2.816406250000001,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 2.777832031250002,
+        "translation_mm": [
+          0.023195940079517863,
+          -2.7762446053229417,
+          0.09098699696992452
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.00030296310790542023,
+        "knee_anchor_separation_mm": 2.777832031250002,
+        "distal_anchor_shift_mm": 2.7778320312500027,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 5.622991652616097,
+        "translation_mm": [
+          -2.1497626418417735,
+          -0.10229774482728438,
+          5.194813844646894
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 1.9305749146870456e-05,
+        "knee_anchor_separation_mm": 5.622991652616097,
+        "distal_anchor_shift_mm": 4.443059973708341e-14,
+        "femur_tibia_relative_rotation_change_deg": 0.8796311825249621
+      }
+    },
+    {
+      "phase": 0.05,
+      "side": "L",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 42,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 12,
+        "femur_vertices_inside_tibia": 5,
+        "minimum_sampled_vertex_surface_gap_mm": 0.004945190449513147,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 2.748046875000014,
+        "translation_mm": [
+          -0.07554272986620703,
+          -2.7468640365631014,
+          -0.02815826340474975
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.006805534248101213,
+        "knee_anchor_separation_mm": 2.748046875000014,
+        "distal_anchor_shift_mm": 2.748046875000001,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 2.7031250000000107,
+        "translation_mm": [
+          -0.02259325413753177,
+          -2.702345456909727,
+          0.06085509027099756
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.012039647144754213,
+        "knee_anchor_separation_mm": 2.7031250000000107,
+        "distal_anchor_shift_mm": 2.703124999999997,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 5.466746129338084,
+        "translation_mm": [
+          2.090062826415023,
+          -0.15005452429978083,
+          5.049201349125239
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 8.501328629568333e-05,
+        "knee_anchor_separation_mm": 5.466746129338084,
+        "distal_anchor_shift_mm": 3.98609107286759e-14,
+        "femur_tibia_relative_rotation_change_deg": 0.8551884959664361
+      }
+    },
+    {
+      "phase": 0.05,
+      "side": "R",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 42,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 12,
+        "femur_vertices_inside_tibia": 5,
+        "minimum_sampled_vertex_surface_gap_mm": 0.004945190449513147,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 2.748046875000014,
+        "translation_mm": [
+          0.07554272986620703,
+          -2.7468640365631014,
+          -0.02815826340474975
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.006805534248101213,
+        "knee_anchor_separation_mm": 2.748046875000014,
+        "distal_anchor_shift_mm": 2.748046875000001,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 2.7031250000000107,
+        "translation_mm": [
+          0.02259325413753177,
+          -2.702345456909727,
+          0.06085509027099756
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.012039647144754213,
+        "knee_anchor_separation_mm": 2.7031250000000107,
+        "distal_anchor_shift_mm": 2.703124999999997,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 5.466746129338084,
+        "translation_mm": [
+          -2.090062826415023,
+          -0.15005452429978083,
+          5.049201349125239
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 8.501328629710567e-05,
+        "knee_anchor_separation_mm": 5.466746129338084,
+        "distal_anchor_shift_mm": 3.98609107286759e-14,
+        "femur_tibia_relative_rotation_change_deg": 0.8551884959664361
+      }
+    },
+    {
+      "phase": 0.1,
+      "side": "L",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 45,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 13,
+        "femur_vertices_inside_tibia": 5,
+        "minimum_sampled_vertex_surface_gap_mm": 0.07741246316807032,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 2.6801757812500204,
+        "translation_mm": [
+          -0.07367698014137947,
+          -2.6770199353204904,
+          -0.10713630053852535
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.010251662909848634,
+        "knee_anchor_separation_mm": 2.6801757812500204,
+        "distal_anchor_shift_mm": 2.680175781249993,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 2.629394531250023,
+        "translation_mm": [
+          -0.02203669971073685,
+          -2.6292336579382125,
+          -0.01898306609151787
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.0003102867858577155,
+        "knee_anchor_separation_mm": 2.629394531250023,
+        "distal_anchor_shift_mm": 2.6293945312499956,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 4.954552067099393,
+        "translation_mm": [
+          3.5010720884557642,
+          -0.26979232591312075,
+          3.495324379498024
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.14179670368151207,
+        "knee_anchor_separation_mm": 4.954552067099393,
+        "distal_anchor_shift_mm": 5.551115123125783e-14,
+        "femur_tibia_relative_rotation_change_deg": 0.7750623140917672
+      }
+    },
+    {
+      "phase": 0.1,
+      "side": "R",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 45,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 13,
+        "femur_vertices_inside_tibia": 5,
+        "minimum_sampled_vertex_surface_gap_mm": 0.07741246316807032,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 2.6801757812500204,
+        "translation_mm": [
+          0.07367698014137947,
+          -2.6770199353204904,
+          -0.10713630053852535
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.010251662909848634,
+        "knee_anchor_separation_mm": 2.6801757812500204,
+        "distal_anchor_shift_mm": 2.680175781249993,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 2.629394531250023,
+        "translation_mm": [
+          0.02203669971073685,
+          -2.6292336579382125,
+          -0.01898306609151787
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.0003102867858577155,
+        "knee_anchor_separation_mm": 2.629394531250023,
+        "distal_anchor_shift_mm": 2.6293945312499956,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 4.9545520670993906,
+        "translation_mm": [
+          -3.5010720884557642,
+          -0.26979232591312075,
+          3.4953243794980207
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.14179670368151207,
+        "knee_anchor_separation_mm": 4.9545520670993906,
+        "distal_anchor_shift_mm": 5.551115123125783e-14,
+        "femur_tibia_relative_rotation_change_deg": 0.7750623140917671
+      }
+    },
+    {
+      "phase": 0.15,
+      "side": "L",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 58,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 20,
+        "femur_vertices_inside_tibia": 5,
+        "minimum_sampled_vertex_surface_gap_mm": 0.012241735137471402,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 2.8706054687500187,
+        "translation_mm": [
+          -0.07891181749886123,
+          -2.858833192022625,
+          -0.24742971217351847
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 5.7693971626838846e-05,
+        "knee_anchor_separation_mm": 2.8706054687500187,
+        "distal_anchor_shift_mm": 2.8706054687500044,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 2.7983398437500187,
+        "translation_mm": [
+          -0.023551648056979735,
+          -2.7942319792880754,
+          -0.1497292453614997
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.0002493307900923531,
+        "knee_anchor_separation_mm": 2.7983398437500187,
+        "distal_anchor_shift_mm": 2.798339843750005,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 4.826625230918277,
+        "translation_mm": [
+          1.845457159668662,
+          -0.46675339397073135,
+          4.435396291289133
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.022532649294534843,
+        "knee_anchor_separation_mm": 4.826625230918277,
+        "distal_anchor_shift_mm": 4.602741507868935e-14,
+        "femur_tibia_relative_rotation_change_deg": 0.7550498644719739
+      }
+    },
+    {
+      "phase": 0.15,
+      "side": "R",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 58,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 20,
+        "femur_vertices_inside_tibia": 5,
+        "minimum_sampled_vertex_surface_gap_mm": 0.012241735137471402,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 2.8706054687500187,
+        "translation_mm": [
+          0.07891181749886123,
+          -2.858833192022625,
+          -0.24742971217351847
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 5.7693971626838846e-05,
+        "knee_anchor_separation_mm": 2.8706054687500187,
+        "distal_anchor_shift_mm": 2.8706054687500044,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 2.7983398437500187,
+        "translation_mm": [
+          0.023551648056979735,
+          -2.7942319792880754,
+          -0.1497292453614997
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.0002493307900923531,
+        "knee_anchor_separation_mm": 2.7983398437500187,
+        "distal_anchor_shift_mm": 2.798339843750005,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 4.826625230918277,
+        "translation_mm": [
+          -1.845457159668662,
+          -0.46675339397073135,
+          4.435396291289133
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.022532649294534843,
+        "knee_anchor_separation_mm": 4.826625230918277,
+        "distal_anchor_shift_mm": 4.602741507868935e-14,
+        "femur_tibia_relative_rotation_change_deg": 0.7550498644719738
+      }
+    },
+    {
+      "phase": 0.2,
+      "side": "L",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 79,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 26,
+        "femur_vertices_inside_tibia": 13,
+        "minimum_sampled_vertex_surface_gap_mm": 0.020901411513343033,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 3.611816406249998,
+        "translation_mm": [
+          -0.09928741521331164,
+          -3.5727094225775913,
+          -0.5206795016727707
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.02198680064874333,
+        "knee_anchor_separation_mm": 3.611816406249998,
+        "distal_anchor_shift_mm": 3.6118164062499973,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 2.973144531249994,
+        "translation_mm": [
+          1.697949345566524,
+          -1.9122652999295497,
+          1.5165084392370873
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.009422559747453428,
+        "knee_anchor_separation_mm": 2.973144531249994,
+        "distal_anchor_shift_mm": 2.9731445312500036,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 7.461296759022355,
+        "translation_mm": [
+          2.8519983664060113,
+          -1.146910554538083,
+          6.798650662014051
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 8.492949613630752e-05,
+        "knee_anchor_separation_mm": 7.461296759022355,
+        "distal_anchor_shift_mm": 2.4037033579794548e-14,
+        "femur_tibia_relative_rotation_change_deg": 1.1672146665651222
+      }
+    },
+    {
+      "phase": 0.2,
+      "side": "R",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 79,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 26,
+        "femur_vertices_inside_tibia": 13,
+        "minimum_sampled_vertex_surface_gap_mm": 0.020901411513343033,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 3.611816406249998,
+        "translation_mm": [
+          0.09928741521331164,
+          -3.5727094225775913,
+          -0.5206795016727707
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.02198680064874333,
+        "knee_anchor_separation_mm": 3.611816406249998,
+        "distal_anchor_shift_mm": 3.6118164062499973,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 2.973144531249994,
+        "translation_mm": [
+          -1.697949345566524,
+          -1.9122652999295497,
+          1.5165084392370873
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.009422559747453428,
+        "knee_anchor_separation_mm": 2.973144531249994,
+        "distal_anchor_shift_mm": 2.9731445312500036,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 7.461296759022353,
+        "translation_mm": [
+          -2.851998366406039,
+          -1.146910554538083,
+          6.798650662014037
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 8.492949613579266e-05,
+        "knee_anchor_separation_mm": 7.461296759022353,
+        "distal_anchor_shift_mm": 1.962615573354719e-14,
+        "femur_tibia_relative_rotation_change_deg": 1.1672146665651222
+      }
+    },
+    {
+      "phase": 0.25,
+      "side": "L",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 102,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 36,
+        "femur_vertices_inside_tibia": 27,
+        "minimum_sampled_vertex_surface_gap_mm": 0.016135358997859853,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 5.995117187499987,
+        "translation_mm": [
+          -0.1648034181409852,
+          -5.861893383539485,
+          -1.2459839024814081
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.0009671414474462239,
+        "knee_anchor_separation_mm": 5.995117187499987,
+        "distal_anchor_shift_mm": 5.995117187499999,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 5.8222656249999885,
+        "translation_mm": [
+          -0.049551825077542855,
+          -5.731518393780776,
+          -1.0227504712492785
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 4.1343227911480345e-05,
+        "knee_anchor_separation_mm": 5.8222656249999885,
+        "distal_anchor_shift_mm": 5.822265625000003,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 23.529643326411957,
+        "translation_mm": [
+          8.975580476472484,
+          -5.4983659182893385,
+          21.044026287930812
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.3090709181358603,
+        "knee_anchor_separation_mm": 23.529643326411957,
+        "distal_anchor_shift_mm": 8.554842949272357e-14,
+        "femur_tibia_relative_rotation_change_deg": 3.6814505126915256
+      }
+    },
+    {
+      "phase": 0.25,
+      "side": "R",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 102,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 36,
+        "femur_vertices_inside_tibia": 27,
+        "minimum_sampled_vertex_surface_gap_mm": 0.016135358997859853,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 5.995117187499987,
+        "translation_mm": [
+          0.1648034181409852,
+          -5.861893383539485,
+          -1.2459839024814081
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.0009671414474462239,
+        "knee_anchor_separation_mm": 5.995117187499987,
+        "distal_anchor_shift_mm": 5.995117187499999,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 5.8222656249999885,
+        "translation_mm": [
+          0.049551825077542855,
+          -5.731518393780776,
+          -1.0227504712492785
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 4.1343227911480345e-05,
+        "knee_anchor_separation_mm": 5.8222656249999885,
+        "distal_anchor_shift_mm": 5.822265625000003,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 23.52964332641197,
+        "translation_mm": [
+          -8.975580476472512,
+          -5.4983659182893385,
+          21.044026287930812
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.3090709181358603,
+        "knee_anchor_separation_mm": 23.52964332641197,
+        "distal_anchor_shift_mm": 8.554842949272357e-14,
+        "femur_tibia_relative_rotation_change_deg": 3.6814505126915247
+      }
+    },
+    {
+      "phase": 0.3,
+      "side": "L",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 182,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 61,
+        "femur_vertices_inside_tibia": 52,
+        "minimum_sampled_vertex_surface_gap_mm": 0.003481110574491739,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 9.80126953125002,
+        "translation_mm": [
+          -0.2694330519908694,
+          -9.431655753753876,
+          -2.6525761058612956
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.051613881228587906,
+        "knee_anchor_separation_mm": 9.80126953125002,
+        "distal_anchor_shift_mm": 9.801269531250007,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 9.445312500000021,
+        "translation_mm": [
+          -0.08085975655272581,
+          -9.17138224687375,
+          -2.2567980867051194
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.021322703346156505,
+        "knee_anchor_separation_mm": 9.445312500000021,
+        "distal_anchor_shift_mm": 9.445312499999993,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 29.617900794667445,
+        "translation_mm": [
+          20.885065180663965,
+          -7.371567298082915,
+          19.664539034821406
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.03155846989084128,
+        "knee_anchor_separation_mm": 29.617900794667445,
+        "distal_anchor_shift_mm": 3.925231146709438e-14,
+        "femur_tibia_relative_rotation_change_deg": 4.634486138287564
+      }
+    },
+    {
+      "phase": 0.3,
+      "side": "R",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 182,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 61,
+        "femur_vertices_inside_tibia": 52,
+        "minimum_sampled_vertex_surface_gap_mm": 0.003481110574491739,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 9.80126953125002,
+        "translation_mm": [
+          0.2694330519908694,
+          -9.431655753753876,
+          -2.6525761058612956
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.051613881228587906,
+        "knee_anchor_separation_mm": 9.80126953125002,
+        "distal_anchor_shift_mm": 9.801269531250007,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 9.445312500000021,
+        "translation_mm": [
+          0.08085975655272581,
+          -9.17138224687375,
+          -2.2567980867051194
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.021322703346156505,
+        "knee_anchor_separation_mm": 9.445312500000021,
+        "distal_anchor_shift_mm": 9.445312499999993,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 29.617900794667428,
+        "translation_mm": [
+          -20.885065180663965,
+          -7.371567298082915,
+          19.664539034821377
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.03155846989085121,
+        "knee_anchor_separation_mm": 29.617900794667428,
+        "distal_anchor_shift_mm": 3.98609107286759e-14,
+        "femur_tibia_relative_rotation_change_deg": 4.634486138287564
+      }
+    },
+    {
+      "phase": 0.35,
+      "side": "L",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 217,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 92,
+        "femur_vertices_inside_tibia": 64,
+        "minimum_sampled_vertex_surface_gap_mm": 0.01699886396990578,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 14.662109374999995,
+        "translation_mm": [
+          -0.4030556312052125,
+          -13.853602479385552,
+          -4.7846312110526314
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 7.910124188514772e-06,
+        "knee_anchor_separation_mm": 14.662109374999995,
+        "distal_anchor_shift_mm": 14.662109374999996,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 13.877441406250005,
+        "translation_mm": [
+          -0.11943472600800531,
+          -13.258631459272808,
+          -4.096072162121531
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.00010458342723568301,
+        "knee_anchor_separation_mm": 13.877441406250005,
+        "distal_anchor_shift_mm": 13.877441406249998,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 33.3088234640783,
+        "translation_mm": [
+          23.47800595547295,
+          -9.72330706769381,
+          21.53411843060324
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.04443100657637629,
+        "knee_anchor_separation_mm": 33.3088234640783,
+        "distal_anchor_shift_mm": 2.0816681711721685e-14,
+        "femur_tibia_relative_rotation_change_deg": 5.212402908605717
+      }
+    },
+    {
+      "phase": 0.35,
+      "side": "R",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 217,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 92,
+        "femur_vertices_inside_tibia": 64,
+        "minimum_sampled_vertex_surface_gap_mm": 0.01699886396990578,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 14.662109374999995,
+        "translation_mm": [
+          0.4030556312052125,
+          -13.853602479385552,
+          -4.7846312110526314
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 7.910124188514772e-06,
+        "knee_anchor_separation_mm": 14.662109374999995,
+        "distal_anchor_shift_mm": 14.662109374999996,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 13.877441406250005,
+        "translation_mm": [
+          0.11943472600800531,
+          -13.258631459272808,
+          -4.096072162121531
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.00010458342723568301,
+        "knee_anchor_separation_mm": 13.877441406250005,
+        "distal_anchor_shift_mm": 13.877441406249998,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 33.30882346407832,
+        "translation_mm": [
+          -23.478005955472973,
+          -9.72330706769381,
+          21.53411843060324
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.04443100657638561,
+        "knee_anchor_separation_mm": 33.30882346407832,
+        "distal_anchor_shift_mm": 5.594315114139762e-14,
+        "femur_tibia_relative_rotation_change_deg": 5.212402908605717
+      }
+    },
+    {
+      "phase": 0.4,
+      "side": "L",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 228,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 117,
+        "femur_vertices_inside_tibia": 74,
+        "minimum_sampled_vertex_surface_gap_mm": 0.0007047164549704093,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 18.211425781250007,
+        "translation_mm": [
+          -0.5006249459524603,
+          -16.913470339662563,
+          -6.733492757761181
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.0002712706815210394,
+        "knee_anchor_separation_mm": 18.211425781250007,
+        "distal_anchor_shift_mm": 18.21142578125,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 17.57275390624999,
+        "translation_mm": [
+          -0.15187883040093664,
+          -16.53102459197453,
+          -5.9585097641972204
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.014841321152865584,
+        "knee_anchor_separation_mm": 17.57275390624999,
+        "distal_anchor_shift_mm": 17.572753906250004,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 39.26145158409958,
+        "translation_mm": [
+          14.939594647276566,
+          -15.73481958963291,
+          32.72133164691446
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.09871378482933141,
+        "knee_anchor_separation_mm": 39.26145158409958,
+        "distal_anchor_shift_mm": 5.594315114139762e-14,
+        "femur_tibia_relative_rotation_change_deg": 6.1447386340225005
+      }
+    },
+    {
+      "phase": 0.4,
+      "side": "R",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 228,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 117,
+        "femur_vertices_inside_tibia": 74,
+        "minimum_sampled_vertex_surface_gap_mm": 0.0007047164549704093,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 18.211425781250007,
+        "translation_mm": [
+          0.5006249459524603,
+          -16.913470339662563,
+          -6.733492757761181
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.0002712706815210394,
+        "knee_anchor_separation_mm": 18.211425781250007,
+        "distal_anchor_shift_mm": 18.21142578125,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 17.57275390624999,
+        "translation_mm": [
+          0.15187883040093664,
+          -16.53102459197453,
+          -5.9585097641972204
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.014841321152865584,
+        "knee_anchor_separation_mm": 17.57275390624999,
+        "distal_anchor_shift_mm": 17.572753906250004,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 39.26145158409958,
+        "translation_mm": [
+          -14.939594647276566,
+          -15.73481958963291,
+          32.72133164691446
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.09871378482939473,
+        "knee_anchor_separation_mm": 39.26145158409958,
+        "distal_anchor_shift_mm": 5.721958498152797e-14,
+        "femur_tibia_relative_rotation_change_deg": 6.1447386340225
+      }
+    },
+    {
+      "phase": 0.45,
+      "side": "L",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 237,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 142,
+        "femur_vertices_inside_tibia": 79,
+        "minimum_sampled_vertex_surface_gap_mm": 0.013097293982216096,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 20.43505859375002,
+        "translation_mm": [
+          -0.5617517390958116,
+          -18.745486473287777,
+          -8.116821520361556
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.1425218099330881,
+        "knee_anchor_separation_mm": 20.43505859375002,
+        "distal_anchor_shift_mm": 20.43505859375,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 19.76074218749998,
+        "translation_mm": [
+          -0.17125523272609744,
+          -18.381876957954844,
+          -7.250117443787659
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.16554623043884703,
+        "knee_anchor_separation_mm": 19.76074218749998,
+        "distal_anchor_shift_mm": 19.7607421875,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 41.109250298430304,
+        "translation_mm": [
+          15.63768081830233,
+          -17.580129504162876,
+          33.71012378115443
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.08918733215328123,
+        "knee_anchor_separation_mm": 41.109250298430304,
+        "distal_anchor_shift_mm": 4.443059973708341e-14,
+        "femur_tibia_relative_rotation_change_deg": 6.434231702950047
+      }
+    },
+    {
+      "phase": 0.45,
+      "side": "R",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 237,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 142,
+        "femur_vertices_inside_tibia": 79,
+        "minimum_sampled_vertex_surface_gap_mm": 0.013097293982216096,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 20.43505859375002,
+        "translation_mm": [
+          0.5617517390958116,
+          -18.745486473287777,
+          -8.116821520361556
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.1425218099330881,
+        "knee_anchor_separation_mm": 20.43505859375002,
+        "distal_anchor_shift_mm": 20.43505859375,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 19.76074218749998,
+        "translation_mm": [
+          0.17125523272609744,
+          -18.381876957954844,
+          -7.250117443787659
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.16554623043884703,
+        "knee_anchor_separation_mm": 19.76074218749998,
+        "distal_anchor_shift_mm": 19.7607421875,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 41.109250298430304,
+        "translation_mm": [
+          -15.63768081830233,
+          -17.580129504162876,
+          33.71012378115443
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.08918733215322004,
+        "knee_anchor_separation_mm": 41.109250298430304,
+        "distal_anchor_shift_mm": 3.3993498887762956e-14,
+        "femur_tibia_relative_rotation_change_deg": 6.434231702950047
+      }
+    },
+    {
+      "phase": 0.5,
+      "side": "L",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 230,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 149,
+        "femur_vertices_inside_tibia": 82,
+        "minimum_sampled_vertex_surface_gap_mm": 0.0037349345556015627,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 21.41113281249998,
+        "translation_mm": [
+          -0.5885836362178043,
+          -19.55265117489252,
+          -8.705401176893806
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.0003358262343596076,
+        "knee_anchor_separation_mm": 21.41113281249998,
+        "distal_anchor_shift_mm": 21.411132812499993,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 20.678222656249986,
+        "translation_mm": [
+          -0.17937519625663145,
+          -19.156593807059362,
+          -7.783420229677499
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.18733748078667226,
+        "knee_anchor_separation_mm": 20.678222656249986,
+        "distal_anchor_shift_mm": 20.67822265625,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 41.74153758364953,
+        "translation_mm": [
+          15.876427506604035,
+          -18.232562364970505,
+          34.02746947808835
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.08730138015399368,
+        "knee_anchor_separation_mm": 41.74153758364953,
+        "distal_anchor_shift_mm": 4.3885418357208765e-14,
+        "femur_tibia_relative_rotation_change_deg": 6.533300966907575
+      }
+    },
+    {
+      "phase": 0.5,
+      "side": "R",
+      "baseline": {
+        "shift_mm": 0.0,
+        "translation_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "femur_tibia_triangle_crossings": 230,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 149,
+        "femur_vertices_inside_tibia": 82,
+        "minimum_sampled_vertex_surface_gap_mm": 0.0037349345556015627,
+        "knee_anchor_separation_mm": 0.0,
+        "distal_anchor_shift_mm": 0.0,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "distal_only": {
+        "shift_mm": 21.41113281249998,
+        "translation_mm": [
+          0.5885836362178043,
+          -19.55265117489252,
+          -8.705401176893806
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.0003358262343596076,
+        "knee_anchor_separation_mm": 21.41113281249998,
+        "distal_anchor_shift_mm": 21.411132812499993,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "direction_search": {
+        "shift_mm": 20.678222656249986,
+        "translation_mm": [
+          0.17937519625663145,
+          -19.156593807059362,
+          -7.783420229677499
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.18733748078667226,
+        "knee_anchor_separation_mm": 20.678222656249986,
+        "distal_anchor_shift_mm": 20.67822265625,
+        "femur_tibia_relative_rotation_change_deg": 0.0
+      },
+      "fixed_ankle_arc_search": {
+        "shift_mm": 41.74153758364953,
+        "translation_mm": [
+          -15.876427506604035,
+          -18.232562364970505,
+          34.02746947808835
+        ],
+        "femur_tibia_triangle_crossings": 0,
+        "femur_patella_triangle_crossings": 0,
+        "tibia_vertices_inside_femur": 0,
+        "femur_vertices_inside_tibia": 0,
+        "minimum_sampled_vertex_surface_gap_mm": 0.08730138015394268,
+        "knee_anchor_separation_mm": 41.74153758364953,
+        "distal_anchor_shift_mm": 4.85722573273506e-14,
+        "femur_tibia_relative_rotation_change_deg": 6.533300966907575
+      }
+    }
+  ],
+  "limit": "Geometric translation and anchored rigid rotation candidates on generic atlas bones, no anatomical coordinate validation. Removal of surface crossings does not prove physical contact or valid joint trajectory. Translation moves distal anchor; anchored rotation preserves it by construction but still separates original knee anchor and changes relative orientation; cartilage and ligaments not solved. No patient-specific metrics or release."
+}
