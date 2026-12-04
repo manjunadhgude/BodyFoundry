@@ -1,0 +1,2271 @@
+{
+  "mesh_sha256": "2c9ea2228c745a332711867eb2bc1a9b02a8c76a82b570da772861f63396a7fb",
+  "source": "Kono et al. 2024 doi:10.1016/j.asmart.2024.01.003; published aggregate, no individual data",
+  "published_femoral_external_rotation_change_0_to_50_deg": {
+    "mean": 13.7,
+    "sd": 5.5
+  },
+  "published_direction_dependence": {
+    "rotation": "10\u201340 degrees",
+    "medial_AP": "10\u201360 degrees"
+  },
+  "limitations": "Axes are unregistered rig proxies; not directly interchangeable with clinical joint coordinates; no subject-specific geometry or loads; perturbations in both directions are diagnostic, not physiological transfer; no independent expert review",
+  "results": {
+    "L": {
+      "flexion_proxy_range_deg": [
+        7.852535415280931,
+        89.17860906206333
+      ],
+      "axial_proxy_range_deg": [
+        -0.06461464099840256,
+        7.299932989306476
+      ],
+      "max_paired_matrix_difference": 0.0,
+      "paired_angles": [
+        {
+          "angle_deg": 10,
+          "descent_proxy_deg": 0.49023584603379694,
+          "ascent_proxy_deg": 0.49023584603379655
+        },
+        {
+          "angle_deg": 20,
+          "descent_proxy_deg": 1.57848837125231,
+          "ascent_proxy_deg": 1.578488371252309
+        },
+        {
+          "angle_deg": 30,
+          "descent_proxy_deg": 2.507753210390459,
+          "ascent_proxy_deg": 2.5077532103904585
+        },
+        {
+          "angle_deg": 40,
+          "descent_proxy_deg": 3.3936889073723866,
+          "ascent_proxy_deg": 3.3936889073723866
+        },
+        {
+          "angle_deg": 50,
+          "descent_proxy_deg": 4.247915527206592,
+          "ascent_proxy_deg": 4.247915527206589
+        },
+        {
+          "angle_deg": 60,
+          "descent_proxy_deg": 5.071854257265264,
+          "ascent_proxy_deg": 5.071854257265264
+        },
+        {
+          "angle_deg": 70,
+          "descent_proxy_deg": 5.864866595610875,
+          "ascent_proxy_deg": 5.864866595610879
+        },
+        {
+          "angle_deg": 80,
+          "descent_proxy_deg": 6.626930002838443,
+          "ascent_proxy_deg": 6.626930002838443
+        }
+      ],
+      "max_ascent_descent_axial_proxy_difference_deg": 3.552713678800501e-15,
+      "perturbation_phase": 0.27,
+      "perturbation_flexion_proxy_deg": 50.60533075400501,
+      "perturbation": [
+        {
+          "axial_perturbation_deg": -19.2,
+          "anchor_error_mm": 5.551115123125783e-14,
+          "femur_tibia_crossings": 127,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": -13.7,
+          "anchor_error_mm": 0.0,
+          "femur_tibia_crossings": 133,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": -8.2,
+          "anchor_error_mm": 5.551115123125783e-14,
+          "femur_tibia_crossings": 137,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": -5.0,
+          "anchor_error_mm": 1.3877787807814457e-14,
+          "femur_tibia_crossings": 135,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": 0.0,
+          "anchor_error_mm": 0.0,
+          "femur_tibia_crossings": 147,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": 5.0,
+          "anchor_error_mm": 5.721958498152797e-14,
+          "femur_tibia_crossings": 151,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": 8.2,
+          "anchor_error_mm": 5.551115123125783e-14,
+          "femur_tibia_crossings": 143,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": 13.7,
+          "anchor_error_mm": 5.551115123125783e-14,
+          "femur_tibia_crossings": 149,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": 19.2,
+          "anchor_error_mm": 0.0,
+          "femur_tibia_crossings": 144,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        }
+      ],
+      "curve": [
+        {
+          "phase": 0.0,
+          "flexion_proxy_deg": 7.852535415280931,
+          "axial_proxy_deg": -0.06461464099840256
+        },
+        {
+          "phase": 0.005,
+          "flexion_proxy_deg": 7.852566016019072,
+          "axial_proxy_deg": -0.06264951894337037
+        },
+        {
+          "phase": 0.01,
+          "flexion_proxy_deg": 7.853024771240898,
+          "axial_proxy_deg": -0.05675608036995823
+        },
+        {
+          "phase": 0.015,
+          "flexion_proxy_deg": 7.8550104299762165,
+          "axial_proxy_deg": -0.04694011014291296
+        },
+        {
+          "phase": 0.02,
+          "flexion_proxy_deg": 7.860346027127656,
+          "axial_proxy_deg": -0.03321125661642381
+        },
+        {
+          "phase": 0.025,
+          "flexion_proxy_deg": 7.871562490461555,
+          "axial_proxy_deg": -0.015583041818379072
+        },
+        {
+          "phase": 0.03,
+          "flexion_proxy_deg": 7.891867804487651,
+          "axial_proxy_deg": 0.005927124660452722
+        },
+        {
+          "phase": 0.035,
+          "flexion_proxy_deg": 7.92509462746393,
+          "axial_proxy_deg": 0.03129792843796197
+        },
+        {
+          "phase": 0.04,
+          "flexion_proxy_deg": 7.975618748740077,
+          "axial_proxy_deg": 0.06050413023848234
+        },
+        {
+          "phase": 0.045,
+          "flexion_proxy_deg": 8.048241947604952,
+          "axial_proxy_deg": 0.09351654347857047
+        },
+        {
+          "phase": 0.05,
+          "flexion_proxy_deg": 8.148036273917722,
+          "axial_proxy_deg": 0.13030201019476317
+        },
+        {
+          "phase": 0.055,
+          "flexion_proxy_deg": 8.280152705845467,
+          "axial_proxy_deg": 0.1708233760535717
+        },
+        {
+          "phase": 0.06,
+          "flexion_proxy_deg": 8.449604892057192,
+          "axial_proxy_deg": 0.2150394652647342
+        },
+        {
+          "phase": 0.065,
+          "flexion_proxy_deg": 8.661046497578203,
+          "axial_proxy_deg": 0.26290505629213895
+        },
+        {
+          "phase": 0.07,
+          "flexion_proxy_deg": 8.918565972861257,
+          "axial_proxy_deg": 0.3143708593211654
+        },
+        {
+          "phase": 0.075,
+          "flexion_proxy_deg": 9.22552292791758,
+          "axial_proxy_deg": 0.369383496498332
+        },
+        {
+          "phase": 0.08,
+          "flexion_proxy_deg": 9.584444718628589,
+          "axial_proxy_deg": 0.4278854860031053
+        },
+        {
+          "phase": 0.085,
+          "flexion_proxy_deg": 9.996991578869437,
+          "axial_proxy_deg": 0.4898152310479992
+        },
+        {
+          "phase": 0.09,
+          "flexion_proxy_deg": 10.46398678564053,
+          "axial_proxy_deg": 0.5551070149236488
+        },
+        {
+          "phase": 0.095,
+          "flexion_proxy_deg": 10.985498513829116,
+          "axial_proxy_deg": 0.6236910032154802
+        },
+        {
+          "phase": 0.1,
+          "flexion_proxy_deg": 11.560954661546658,
+          "axial_proxy_deg": 0.6954932543136113
+        },
+        {
+          "phase": 0.105,
+          "flexion_proxy_deg": 12.189271478526592,
+          "axial_proxy_deg": 0.7704357393178601
+        },
+        {
+          "phase": 0.11,
+          "flexion_proxy_deg": 12.868980105104775,
+          "axial_proxy_deg": 0.8484363724053273
+        },
+        {
+          "phase": 0.115,
+          "flexion_proxy_deg": 13.598340198371478,
+          "axial_proxy_deg": 0.9294090526767701
+        },
+        {
+          "phase": 0.12,
+          "flexion_proxy_deg": 14.375434949611805,
+          "axial_proxy_deg": 1.013263718432485
+        },
+        {
+          "phase": 0.125,
+          "flexion_proxy_deg": 15.198245918264506,
+          "axial_proxy_deg": 1.0999064147455497
+        },
+        {
+          "phase": 0.13,
+          "flexion_proxy_deg": 16.06470885281506,
+          "axial_proxy_deg": 1.1892393751027968
+        },
+        {
+          "phase": 0.135,
+          "flexion_proxy_deg": 16.972753143310936,
+          "axial_proxy_deg": 1.2811611177696156
+        },
+        {
+          "phase": 0.14,
+          "flexion_proxy_deg": 17.92032807492383,
+          "axial_proxy_deg": 1.3755665574090958
+        },
+        {
+          "phase": 0.145,
+          "flexion_proxy_deg": 18.905418978445613,
+          "axial_proxy_deg": 1.4723471323427342
+        },
+        {
+          "phase": 0.15,
+          "flexion_proxy_deg": 19.92605598901042,
+          "axial_proxy_deg": 1.5713909476883623
+        },
+        {
+          "phase": 0.155,
+          "flexion_proxy_deg": 20.980317625444272,
+          "axial_proxy_deg": 1.6725829344477214
+        },
+        {
+          "phase": 0.16,
+          "flexion_proxy_deg": 22.066330905561315,
+          "axial_proxy_deg": 1.7758050244423564
+        },
+        {
+          "phase": 0.165,
+          "flexion_proxy_deg": 23.182269274917033,
+          "axial_proxy_deg": 1.8809363408195996
+        },
+        {
+          "phase": 0.17,
+          "flexion_proxy_deg": 24.326349268309574,
+          "axial_proxy_deg": 1.9878534036670004
+        },
+        {
+          "phase": 0.175,
+          "flexion_proxy_deg": 25.496826544578624,
+          "axial_proxy_deg": 2.096430350089214
+        },
+        {
+          "phase": 0.18,
+          "flexion_proxy_deg": 26.691991726261072,
+          "axial_proxy_deg": 2.20653916791864
+        },
+        {
+          "phase": 0.185,
+          "flexion_proxy_deg": 27.910166323532657,
+          "axial_proxy_deg": 2.3180499420510112
+        },
+        {
+          "phase": 0.19,
+          "flexion_proxy_deg": 29.149698913932102,
+          "axial_proxy_deg": 2.4308311122256048
+        },
+        {
+          "phase": 0.195,
+          "flexion_proxy_deg": 30.4089616745811,
+          "axial_proxy_deg": 2.5447497409056257
+        },
+        {
+          "phase": 0.2,
+          "flexion_proxy_deg": 31.68634731309357,
+          "axial_proxy_deg": 2.6596717897647366
+        },
+        {
+          "phase": 0.205,
+          "flexion_proxy_deg": 32.98026641018169,
+          "axial_proxy_deg": 2.775462403149323
+        },
+        {
+          "phase": 0.21,
+          "flexion_proxy_deg": 34.28914516596934,
+          "axial_proxy_deg": 2.8919861967684235
+        },
+        {
+          "phase": 0.215,
+          "flexion_proxy_deg": 35.61142352942473,
+          "axial_proxy_deg": 3.0091075497651993
+        },
+        {
+          "phase": 0.22,
+          "flexion_proxy_deg": 36.945553683399815,
+          "axial_proxy_deg": 3.126690898246777
+        },
+        {
+          "phase": 0.225,
+          "flexion_proxy_deg": 38.28999885461597,
+          "axial_proxy_deg": 3.244601028297765
+        },
+        {
+          "phase": 0.23,
+          "flexion_proxy_deg": 39.64323241718806,
+          "axial_proxy_deg": 3.362703366472585
+        },
+        {
+          "phase": 0.235,
+          "flexion_proxy_deg": 41.00373725906016,
+          "axial_proxy_deg": 3.4808642657615407
+        },
+        {
+          "phase": 0.24,
+          "flexion_proxy_deg": 42.3700053823644,
+          "axial_proxy_deg": 3.5989512850476144
+        },
+        {
+          "phase": 0.245,
+          "flexion_proxy_deg": 43.740537710825365,
+          "axial_proxy_deg": 3.7168334601214243
+        },
+        {
+          "phase": 0.25,
+          "flexion_proxy_deg": 45.113844079640366,
+          "axial_proxy_deg": 3.834381564397596
+        },
+        {
+          "phase": 0.255,
+          "flexion_proxy_deg": 46.48844338557799,
+          "axial_proxy_deg": 3.951468357574919
+        },
+        {
+          "phase": 0.26,
+          "flexion_proxy_deg": 47.862863877290515,
+          "axial_proxy_deg": 4.067968820607981
+        },
+        {
+          "phase": 0.265,
+          "flexion_proxy_deg": 49.23564356791934,
+          "axial_proxy_deg": 4.183760375501813
+        },
+        {
+          "phase": 0.27,
+          "flexion_proxy_deg": 50.60533075400501,
+          "axial_proxy_deg": 4.298723088607032
+        },
+        {
+          "phase": 0.275,
+          "flexion_proxy_deg": 51.970484626450045,
+          "axial_proxy_deg": 4.412739856274239
+        },
+        {
+          "phase": 0.28,
+          "flexion_proxy_deg": 53.32967596084533,
+          "axial_proxy_deg": 4.5256965719232065
+        },
+        {
+          "phase": 0.285,
+          "flexion_proxy_deg": 54.681487875856426,
+          "axial_proxy_deg": 4.637482273789451
+        },
+        {
+          "phase": 0.29,
+          "flexion_proxy_deg": 56.02451664959261,
+          "axial_proxy_deg": 4.747989272826334
+        },
+        {
+          "phase": 0.295,
+          "flexion_proxy_deg": 57.35737258496401,
+          "axial_proxy_deg": 4.857113260461158
+        },
+        {
+          "phase": 0.3,
+          "flexion_proxy_deg": 58.678680915981886,
+          "axial_proxy_deg": 4.964753396125078
+        },
+        {
+          "phase": 0.305,
+          "flexion_proxy_deg": 59.98708274779013,
+          "axial_proxy_deg": 5.070812374696215
+        },
+        {
+          "phase": 0.31,
+          "flexion_proxy_deg": 61.28123602394588,
+          "axial_proxy_deg": 5.1751964742089305
+        },
+        {
+          "phase": 0.315,
+          "flexion_proxy_deg": 62.559816515109986,
+          "axial_proxy_deg": 5.277815584388213
+        },
+        {
+          "phase": 0.32,
+          "flexion_proxy_deg": 63.8215188238657,
+          "axial_proxy_deg": 5.378583216761225
+        },
+        {
+          "phase": 0.325,
+          "flexion_proxy_deg": 65.06505740087883,
+          "axial_proxy_deg": 5.477416497277804
+        },
+        {
+          "phase": 0.33,
+          "flexion_proxy_deg": 66.2891675680438,
+          "axial_proxy_deg": 5.574236142533819
+        },
+        {
+          "phase": 0.335,
+          "flexion_proxy_deg": 67.49260654464112,
+          "axial_proxy_deg": 5.668966420834553
+        },
+        {
+          "phase": 0.34,
+          "flexion_proxy_deg": 68.67415447286831,
+          "axial_proxy_deg": 5.761535099457513
+        },
+        {
+          "phase": 0.345,
+          "flexion_proxy_deg": 69.83261543940344,
+          "axial_proxy_deg": 5.851873379573761
+        },
+        {
+          "phase": 0.35,
+          "flexion_proxy_deg": 70.96681848992596,
+          "axial_proxy_deg": 5.939915820363224
+        },
+        {
+          "phase": 0.355,
+          "flexion_proxy_deg": 72.07561863375405,
+          "axial_proxy_deg": 6.02560025391101
+        },
+        {
+          "phase": 0.36,
+          "flexion_proxy_deg": 73.15789783597324,
+          "axial_proxy_deg": 6.1088676925000085
+        },
+        {
+          "phase": 0.365,
+          "flexion_proxy_deg": 74.2125659946184,
+          "axial_proxy_deg": 6.189662229917471
+        },
+        {
+          "phase": 0.37,
+          "flexion_proxy_deg": 75.2385619006498,
+          "axial_proxy_deg": 6.267930938373393
+        },
+        {
+          "phase": 0.375,
+          "flexion_proxy_deg": 76.23485417862082,
+          "axial_proxy_deg": 6.343623762585019
+        },
+        {
+          "phase": 0.38,
+          "flexion_proxy_deg": 77.2004422060833,
+          "axial_proxy_deg": 6.416693412516958
+        },
+        {
+          "phase": 0.385,
+          "flexion_proxy_deg": 78.13435700991238,
+          "axial_proxy_deg": 6.487095256182121
+        },
+        {
+          "phase": 0.39,
+          "flexion_proxy_deg": 79.0356621378641,
+          "axial_proxy_deg": 6.554787213806514
+        },
+        {
+          "phase": 0.395,
+          "flexion_proxy_deg": 79.90345450379579,
+          "axial_proxy_deg": 6.619729654543003
+        },
+        {
+          "phase": 0.4,
+          "flexion_proxy_deg": 80.73686520509894,
+          "axial_proxy_deg": 6.68188529678898
+        },
+        {
+          "phase": 0.405,
+          "flexion_proxy_deg": 81.53506031100149,
+          "axial_proxy_deg": 6.741219113021764
+        },
+        {
+          "phase": 0.41,
+          "flexion_proxy_deg": 82.29724162050378,
+          "axial_proxy_deg": 6.79769823991775
+        },
+        {
+          "phase": 0.415,
+          "flexion_proxy_deg": 83.02264738881438,
+          "axial_proxy_deg": 6.851291894369142
+        },
+        {
+          "phase": 0.42,
+          "flexion_proxy_deg": 83.71055302124981,
+          "axial_proxy_deg": 6.901971295858336
+        },
+        {
+          "phase": 0.425,
+          "flexion_proxy_deg": 84.36027173365906,
+          "axial_proxy_deg": 6.949709595498681
+        },
+        {
+          "phase": 0.43,
+          "flexion_proxy_deg": 84.9711551785239,
+          "axial_proxy_deg": 6.994481811903456
+        },
+        {
+          "phase": 0.435,
+          "flexion_proxy_deg": 85.5425940359753,
+          "axial_proxy_deg": 7.03626477390558
+        },
+        {
+          "phase": 0.44,
+          "flexion_proxy_deg": 86.07401856905173,
+          "axial_proxy_deg": 7.075037070022295
+        },
+        {
+          "phase": 0.445,
+          "flexion_proxy_deg": 86.56489914260345,
+          "axial_proxy_deg": 7.110779004442535
+        },
+        {
+          "phase": 0.45,
+          "flexion_proxy_deg": 87.0147467053263,
+          "axial_proxy_deg": 7.143472559214311
+        },
+        {
+          "phase": 0.455,
+          "flexion_proxy_deg": 87.42311323447633,
+          "axial_proxy_deg": 7.17310136222484
+        },
+        {
+          "phase": 0.46,
+          "flexion_proxy_deg": 87.78959214288612,
+          "axial_proxy_deg": 7.199650660500274
+        },
+        {
+          "phase": 0.465,
+          "flexion_proxy_deg": 88.1138186479609,
+          "axial_proxy_deg": 7.2231072983049245
+        },
+        {
+          "phase": 0.47,
+          "flexion_proxy_deg": 88.39547010239049,
+          "axial_proxy_deg": 7.2434596994927904
+        },
+        {
+          "phase": 0.475,
+          "flexion_proxy_deg": 88.63426628635968,
+          "axial_proxy_deg": 7.260697853556453
+        },
+        {
+          "phase": 0.48,
+          "flexion_proxy_deg": 88.82996966108308,
+          "axial_proxy_deg": 7.274813304830603
+        },
+        {
+          "phase": 0.485,
+          "flexion_proxy_deg": 88.98238558352807,
+          "axial_proxy_deg": 7.28579914433713
+        },
+        {
+          "phase": 0.49,
+          "flexion_proxy_deg": 89.09136248222119,
+          "axial_proxy_deg": 7.293650003806353
+        },
+        {
+          "phase": 0.495,
+          "flexion_proxy_deg": 89.15679199405825,
+          "axial_proxy_deg": 7.29836205147122
+        },
+        {
+          "phase": 0.5,
+          "flexion_proxy_deg": 89.17860906206333,
+          "axial_proxy_deg": 7.299932989306476
+        },
+        {
+          "phase": 0.505,
+          "flexion_proxy_deg": 89.15679199405825,
+          "axial_proxy_deg": 7.29836205147122
+        },
+        {
+          "phase": 0.51,
+          "flexion_proxy_deg": 89.09136248222119,
+          "axial_proxy_deg": 7.293650003806353
+        },
+        {
+          "phase": 0.515,
+          "flexion_proxy_deg": 88.98238558352807,
+          "axial_proxy_deg": 7.28579914433713
+        },
+        {
+          "phase": 0.52,
+          "flexion_proxy_deg": 88.82996966108308,
+          "axial_proxy_deg": 7.274813304830603
+        },
+        {
+          "phase": 0.525,
+          "flexion_proxy_deg": 88.63426628635968,
+          "axial_proxy_deg": 7.260697853556453
+        },
+        {
+          "phase": 0.53,
+          "flexion_proxy_deg": 88.39547010239049,
+          "axial_proxy_deg": 7.2434596994927904
+        },
+        {
+          "phase": 0.535,
+          "flexion_proxy_deg": 88.1138186479609,
+          "axial_proxy_deg": 7.2231072983049245
+        },
+        {
+          "phase": 0.54,
+          "flexion_proxy_deg": 87.78959214288612,
+          "axial_proxy_deg": 7.199650660500274
+        },
+        {
+          "phase": 0.545,
+          "flexion_proxy_deg": 87.42311323447633,
+          "axial_proxy_deg": 7.17310136222484
+        },
+        {
+          "phase": 0.55,
+          "flexion_proxy_deg": 87.0147467053263,
+          "axial_proxy_deg": 7.143472559214311
+        },
+        {
+          "phase": 0.555,
+          "flexion_proxy_deg": 86.56489914260345,
+          "axial_proxy_deg": 7.110779004442535
+        },
+        {
+          "phase": 0.56,
+          "flexion_proxy_deg": 86.07401856905173,
+          "axial_proxy_deg": 7.075037070022295
+        },
+        {
+          "phase": 0.565,
+          "flexion_proxy_deg": 85.54259403597533,
+          "axial_proxy_deg": 7.036264773905586
+        },
+        {
+          "phase": 0.57,
+          "flexion_proxy_deg": 84.9711551785239,
+          "axial_proxy_deg": 6.994481811903456
+        },
+        {
+          "phase": 0.575,
+          "flexion_proxy_deg": 84.3602717336591,
+          "axial_proxy_deg": 6.949709595498685
+        },
+        {
+          "phase": 0.58,
+          "flexion_proxy_deg": 83.7105530212498,
+          "axial_proxy_deg": 6.901971295858336
+        },
+        {
+          "phase": 0.585,
+          "flexion_proxy_deg": 83.02264738881439,
+          "axial_proxy_deg": 6.851291894369143
+        },
+        {
+          "phase": 0.59,
+          "flexion_proxy_deg": 82.29724162050384,
+          "axial_proxy_deg": 6.797698239917756
+        },
+        {
+          "phase": 0.595,
+          "flexion_proxy_deg": 81.53506031100152,
+          "axial_proxy_deg": 6.741219113021762
+        },
+        {
+          "phase": 0.6,
+          "flexion_proxy_deg": 80.73686520509894,
+          "axial_proxy_deg": 6.68188529678898
+        },
+        {
+          "phase": 0.605,
+          "flexion_proxy_deg": 79.90345450379579,
+          "axial_proxy_deg": 6.619729654543003
+        },
+        {
+          "phase": 0.61,
+          "flexion_proxy_deg": 79.0356621378641,
+          "axial_proxy_deg": 6.554787213806516
+        },
+        {
+          "phase": 0.615,
+          "flexion_proxy_deg": 78.13435700991238,
+          "axial_proxy_deg": 6.487095256182121
+        },
+        {
+          "phase": 0.62,
+          "flexion_proxy_deg": 77.2004422060833,
+          "axial_proxy_deg": 6.416693412516958
+        },
+        {
+          "phase": 0.625,
+          "flexion_proxy_deg": 76.23485417862082,
+          "axial_proxy_deg": 6.343623762585015
+        },
+        {
+          "phase": 0.63,
+          "flexion_proxy_deg": 75.2385619006498,
+          "axial_proxy_deg": 6.267930938373395
+        },
+        {
+          "phase": 0.635,
+          "flexion_proxy_deg": 74.2125659946184,
+          "axial_proxy_deg": 6.189662229917471
+        },
+        {
+          "phase": 0.64,
+          "flexion_proxy_deg": 73.15789783597324,
+          "axial_proxy_deg": 6.1088676925000085
+        },
+        {
+          "phase": 0.645,
+          "flexion_proxy_deg": 72.0756186337541,
+          "axial_proxy_deg": 6.025600253911012
+        },
+        {
+          "phase": 0.65,
+          "flexion_proxy_deg": 70.96681848992596,
+          "axial_proxy_deg": 5.939915820363222
+        },
+        {
+          "phase": 0.655,
+          "flexion_proxy_deg": 69.83261543940345,
+          "axial_proxy_deg": 5.851873379573767
+        },
+        {
+          "phase": 0.66,
+          "flexion_proxy_deg": 68.6741544728683,
+          "axial_proxy_deg": 5.7615350994575145
+        },
+        {
+          "phase": 0.665,
+          "flexion_proxy_deg": 67.49260654464112,
+          "axial_proxy_deg": 5.668966420834552
+        },
+        {
+          "phase": 0.67,
+          "flexion_proxy_deg": 66.28916756804381,
+          "axial_proxy_deg": 5.57423614253382
+        },
+        {
+          "phase": 0.675,
+          "flexion_proxy_deg": 65.06505740087883,
+          "axial_proxy_deg": 5.477416497277801
+        },
+        {
+          "phase": 0.68,
+          "flexion_proxy_deg": 63.82151882386565,
+          "axial_proxy_deg": 5.378583216761222
+        },
+        {
+          "phase": 0.685,
+          "flexion_proxy_deg": 62.559816515109986,
+          "axial_proxy_deg": 5.277815584388215
+        },
+        {
+          "phase": 0.69,
+          "flexion_proxy_deg": 61.28123602394596,
+          "axial_proxy_deg": 5.175196474208938
+        },
+        {
+          "phase": 0.695,
+          "flexion_proxy_deg": 59.987082747790154,
+          "axial_proxy_deg": 5.070812374696216
+        },
+        {
+          "phase": 0.7,
+          "flexion_proxy_deg": 58.678680915981886,
+          "axial_proxy_deg": 4.964753396125078
+        },
+        {
+          "phase": 0.705,
+          "flexion_proxy_deg": 57.357372584964004,
+          "axial_proxy_deg": 4.857113260461157
+        },
+        {
+          "phase": 0.71,
+          "flexion_proxy_deg": 56.02451664959266,
+          "axial_proxy_deg": 4.747989272826341
+        },
+        {
+          "phase": 0.715,
+          "flexion_proxy_deg": 54.68148787585647,
+          "axial_proxy_deg": 4.637482273789456
+        },
+        {
+          "phase": 0.72,
+          "flexion_proxy_deg": 53.32967596084532,
+          "axial_proxy_deg": 4.525696571923204
+        },
+        {
+          "phase": 0.725,
+          "flexion_proxy_deg": 51.970484626450045,
+          "axial_proxy_deg": 4.412739856274239
+        },
+        {
+          "phase": 0.73,
+          "flexion_proxy_deg": 50.605330754005024,
+          "axial_proxy_deg": 4.298723088607029
+        },
+        {
+          "phase": 0.735,
+          "flexion_proxy_deg": 49.23564356791934,
+          "axial_proxy_deg": 4.183760375501813
+        },
+        {
+          "phase": 0.74,
+          "flexion_proxy_deg": 47.86286387729045,
+          "axial_proxy_deg": 4.067968820607972
+        },
+        {
+          "phase": 0.745,
+          "flexion_proxy_deg": 46.48844338557799,
+          "axial_proxy_deg": 3.951468357574919
+        },
+        {
+          "phase": 0.75,
+          "flexion_proxy_deg": 45.113844079640444,
+          "axial_proxy_deg": 3.834381564397605
+        },
+        {
+          "phase": 0.755,
+          "flexion_proxy_deg": 43.74053771082546,
+          "axial_proxy_deg": 3.7168334601214332
+        },
+        {
+          "phase": 0.76,
+          "flexion_proxy_deg": 42.37000538236442,
+          "axial_proxy_deg": 3.5989512850476104
+        },
+        {
+          "phase": 0.765,
+          "flexion_proxy_deg": 41.00373725906016,
+          "axial_proxy_deg": 3.4808642657615407
+        },
+        {
+          "phase": 0.77,
+          "flexion_proxy_deg": 39.64323241718806,
+          "axial_proxy_deg": 3.362703366472585
+        },
+        {
+          "phase": 0.775,
+          "flexion_proxy_deg": 38.28999885461601,
+          "axial_proxy_deg": 3.2446010282977644
+        },
+        {
+          "phase": 0.78,
+          "flexion_proxy_deg": 36.94555368339992,
+          "axial_proxy_deg": 3.1266908982467907
+        },
+        {
+          "phase": 0.785,
+          "flexion_proxy_deg": 35.61142352942473,
+          "axial_proxy_deg": 3.009107549765197
+        },
+        {
+          "phase": 0.79,
+          "flexion_proxy_deg": 34.28914516596934,
+          "axial_proxy_deg": 2.8919861967684235
+        },
+        {
+          "phase": 0.795,
+          "flexion_proxy_deg": 32.980266410181684,
+          "axial_proxy_deg": 2.775462403149323
+        },
+        {
+          "phase": 0.8,
+          "flexion_proxy_deg": 31.686347313093556,
+          "axial_proxy_deg": 2.659671789764736
+        },
+        {
+          "phase": 0.805,
+          "flexion_proxy_deg": 30.4089616745811,
+          "axial_proxy_deg": 2.5447497409056257
+        },
+        {
+          "phase": 0.81,
+          "flexion_proxy_deg": 29.149698913932102,
+          "axial_proxy_deg": 2.430831112225604
+        },
+        {
+          "phase": 0.815,
+          "flexion_proxy_deg": 27.910166323532668,
+          "axial_proxy_deg": 2.318049942051011
+        },
+        {
+          "phase": 0.82,
+          "flexion_proxy_deg": 26.691991726261026,
+          "axial_proxy_deg": 2.2065391679186366
+        },
+        {
+          "phase": 0.825,
+          "flexion_proxy_deg": 25.496826544578592,
+          "axial_proxy_deg": 2.0964303500892143
+        },
+        {
+          "phase": 0.83,
+          "flexion_proxy_deg": 24.326349268309592,
+          "axial_proxy_deg": 1.9878534036670008
+        },
+        {
+          "phase": 0.835,
+          "flexion_proxy_deg": 23.182269274917164,
+          "axial_proxy_deg": 1.8809363408196147
+        },
+        {
+          "phase": 0.84,
+          "flexion_proxy_deg": 22.066330905561333,
+          "axial_proxy_deg": 1.7758050244423544
+        },
+        {
+          "phase": 0.845,
+          "flexion_proxy_deg": 20.980317625444272,
+          "axial_proxy_deg": 1.6725829344477214
+        },
+        {
+          "phase": 0.85,
+          "flexion_proxy_deg": 19.92605598901042,
+          "axial_proxy_deg": 1.5713909476883612
+        },
+        {
+          "phase": 0.855,
+          "flexion_proxy_deg": 18.905418978445596,
+          "axial_proxy_deg": 1.4723471323427333
+        },
+        {
+          "phase": 0.86,
+          "flexion_proxy_deg": 17.92032807492404,
+          "axial_proxy_deg": 1.3755665574091227
+        },
+        {
+          "phase": 0.865,
+          "flexion_proxy_deg": 16.972753143310936,
+          "axial_proxy_deg": 1.2811611177696158
+        },
+        {
+          "phase": 0.87,
+          "flexion_proxy_deg": 16.06470885281506,
+          "axial_proxy_deg": 1.1892393751027963
+        },
+        {
+          "phase": 0.875,
+          "flexion_proxy_deg": 15.198245918264506,
+          "axial_proxy_deg": 1.09990641474555
+        },
+        {
+          "phase": 0.88,
+          "flexion_proxy_deg": 14.375434949611805,
+          "axial_proxy_deg": 1.0132637184324846
+        },
+        {
+          "phase": 0.885,
+          "flexion_proxy_deg": 13.598340198371504,
+          "axial_proxy_deg": 0.9294090526767701
+        },
+        {
+          "phase": 0.89,
+          "flexion_proxy_deg": 12.868980105104775,
+          "axial_proxy_deg": 0.848436372405327
+        },
+        {
+          "phase": 0.895,
+          "flexion_proxy_deg": 12.189271478526592,
+          "axial_proxy_deg": 0.7704357393178602
+        },
+        {
+          "phase": 0.9,
+          "flexion_proxy_deg": 11.560954661546658,
+          "axial_proxy_deg": 0.6954932543136116
+        },
+        {
+          "phase": 0.905,
+          "flexion_proxy_deg": 10.98549851382915,
+          "axial_proxy_deg": 0.62369100321548
+        },
+        {
+          "phase": 0.91,
+          "flexion_proxy_deg": 10.46398678564053,
+          "axial_proxy_deg": 0.5551070149236488
+        },
+        {
+          "phase": 0.915,
+          "flexion_proxy_deg": 9.996991578869437,
+          "axial_proxy_deg": 0.4898152310479988
+        },
+        {
+          "phase": 0.92,
+          "flexion_proxy_deg": 9.584444718628589,
+          "axial_proxy_deg": 0.4278854860031053
+        },
+        {
+          "phase": 0.925,
+          "flexion_proxy_deg": 9.22552292791758,
+          "axial_proxy_deg": 0.3693834964983322
+        },
+        {
+          "phase": 0.93,
+          "flexion_proxy_deg": 8.918565972861257,
+          "axial_proxy_deg": 0.31437085932116515
+        },
+        {
+          "phase": 0.935,
+          "flexion_proxy_deg": 8.661046497578203,
+          "axial_proxy_deg": 0.2629050562921383
+        },
+        {
+          "phase": 0.94,
+          "flexion_proxy_deg": 8.449604892057192,
+          "axial_proxy_deg": 0.21503946526473533
+        },
+        {
+          "phase": 0.945,
+          "flexion_proxy_deg": 8.280152705845467,
+          "axial_proxy_deg": 0.17082337605357273
+        },
+        {
+          "phase": 0.95,
+          "flexion_proxy_deg": 8.148036273917722,
+          "axial_proxy_deg": 0.13030201019476317
+        },
+        {
+          "phase": 0.955,
+          "flexion_proxy_deg": 8.048241947604952,
+          "axial_proxy_deg": 0.0935165434785708
+        },
+        {
+          "phase": 0.96,
+          "flexion_proxy_deg": 7.975618748740077,
+          "axial_proxy_deg": 0.06050413023848299
+        },
+        {
+          "phase": 0.965,
+          "flexion_proxy_deg": 7.92509462746393,
+          "axial_proxy_deg": 0.03129792843796278
+        },
+        {
+          "phase": 0.97,
+          "flexion_proxy_deg": 7.891867804487651,
+          "axial_proxy_deg": 0.005927124660452722
+        },
+        {
+          "phase": 0.975,
+          "flexion_proxy_deg": 7.871562490461555,
+          "axial_proxy_deg": -0.015583041818378482
+        },
+        {
+          "phase": 0.98,
+          "flexion_proxy_deg": 7.860346027127656,
+          "axial_proxy_deg": -0.03321125661642316
+        },
+        {
+          "phase": 0.985,
+          "flexion_proxy_deg": 7.8550104299762165,
+          "axial_proxy_deg": -0.04694011014291296
+        },
+        {
+          "phase": 0.99,
+          "flexion_proxy_deg": 7.853024771240898,
+          "axial_proxy_deg": -0.05675608036995823
+        },
+        {
+          "phase": 0.995,
+          "flexion_proxy_deg": 7.852566016019072,
+          "axial_proxy_deg": -0.06264951894337037
+        },
+        {
+          "phase": 1.0,
+          "flexion_proxy_deg": 7.852535415280931,
+          "axial_proxy_deg": -0.06461464099840256
+        }
+      ]
+    },
+    "R": {
+      "flexion_proxy_range_deg": [
+        7.852535415280931,
+        89.17860906206333
+      ],
+      "axial_proxy_range_deg": [
+        -7.299932989306476,
+        0.06461464099840256
+      ],
+      "max_paired_matrix_difference": 0.0,
+      "paired_angles": [
+        {
+          "angle_deg": 10,
+          "descent_proxy_deg": -0.49023584603379694,
+          "ascent_proxy_deg": -0.49023584603379655
+        },
+        {
+          "angle_deg": 20,
+          "descent_proxy_deg": -1.57848837125231,
+          "ascent_proxy_deg": -1.578488371252309
+        },
+        {
+          "angle_deg": 30,
+          "descent_proxy_deg": -2.507753210390459,
+          "ascent_proxy_deg": -2.5077532103904585
+        },
+        {
+          "angle_deg": 40,
+          "descent_proxy_deg": -3.3936889073723866,
+          "ascent_proxy_deg": -3.3936889073723866
+        },
+        {
+          "angle_deg": 50,
+          "descent_proxy_deg": -4.247915527206592,
+          "ascent_proxy_deg": -4.247915527206589
+        },
+        {
+          "angle_deg": 60,
+          "descent_proxy_deg": -5.071854257265264,
+          "ascent_proxy_deg": -5.071854257265264
+        },
+        {
+          "angle_deg": 70,
+          "descent_proxy_deg": -5.864866595610875,
+          "ascent_proxy_deg": -5.864866595610879
+        },
+        {
+          "angle_deg": 80,
+          "descent_proxy_deg": -6.626930002838443,
+          "ascent_proxy_deg": -6.626930002838443
+        }
+      ],
+      "max_ascent_descent_axial_proxy_difference_deg": 3.552713678800501e-15,
+      "perturbation_phase": 0.27,
+      "perturbation_flexion_proxy_deg": 50.60533075400501,
+      "perturbation": [
+        {
+          "axial_perturbation_deg": -19.2,
+          "anchor_error_mm": 0.0,
+          "femur_tibia_crossings": 144,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": -13.7,
+          "anchor_error_mm": 5.551115123125783e-14,
+          "femur_tibia_crossings": 149,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": -8.2,
+          "anchor_error_mm": 5.551115123125783e-14,
+          "femur_tibia_crossings": 143,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": -5.0,
+          "anchor_error_mm": 5.721958498152797e-14,
+          "femur_tibia_crossings": 151,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": 0.0,
+          "anchor_error_mm": 0.0,
+          "femur_tibia_crossings": 147,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": 5.0,
+          "anchor_error_mm": 1.3877787807814457e-14,
+          "femur_tibia_crossings": 135,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": 8.2,
+          "anchor_error_mm": 5.551115123125783e-14,
+          "femur_tibia_crossings": 137,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": 13.7,
+          "anchor_error_mm": 0.0,
+          "femur_tibia_crossings": 133,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        },
+        {
+          "axial_perturbation_deg": 19.2,
+          "anchor_error_mm": 5.551115123125783e-14,
+          "femur_tibia_crossings": 127,
+          "femur_patella_crossings": 0,
+          "tibia_patella_crossings": 0
+        }
+      ],
+      "curve": [
+        {
+          "phase": 0.0,
+          "flexion_proxy_deg": 7.852535415280931,
+          "axial_proxy_deg": 0.06461464099840256
+        },
+        {
+          "phase": 0.005,
+          "flexion_proxy_deg": 7.852566016019072,
+          "axial_proxy_deg": 0.06264951894337037
+        },
+        {
+          "phase": 0.01,
+          "flexion_proxy_deg": 7.853024771240898,
+          "axial_proxy_deg": 0.05675608036995823
+        },
+        {
+          "phase": 0.015,
+          "flexion_proxy_deg": 7.8550104299762165,
+          "axial_proxy_deg": 0.04694011014291296
+        },
+        {
+          "phase": 0.02,
+          "flexion_proxy_deg": 7.860346027127656,
+          "axial_proxy_deg": 0.03321125661642381
+        },
+        {
+          "phase": 0.025,
+          "flexion_proxy_deg": 7.871562490461555,
+          "axial_proxy_deg": 0.015583041818379072
+        },
+        {
+          "phase": 0.03,
+          "flexion_proxy_deg": 7.891867804487651,
+          "axial_proxy_deg": -0.005927124660452722
+        },
+        {
+          "phase": 0.035,
+          "flexion_proxy_deg": 7.92509462746393,
+          "axial_proxy_deg": -0.03129792843796197
+        },
+        {
+          "phase": 0.04,
+          "flexion_proxy_deg": 7.975618748740077,
+          "axial_proxy_deg": -0.06050413023848234
+        },
+        {
+          "phase": 0.045,
+          "flexion_proxy_deg": 8.048241947604952,
+          "axial_proxy_deg": -0.09351654347857047
+        },
+        {
+          "phase": 0.05,
+          "flexion_proxy_deg": 8.148036273917722,
+          "axial_proxy_deg": -0.13030201019476317
+        },
+        {
+          "phase": 0.055,
+          "flexion_proxy_deg": 8.280152705845467,
+          "axial_proxy_deg": -0.1708233760535717
+        },
+        {
+          "phase": 0.06,
+          "flexion_proxy_deg": 8.449604892057192,
+          "axial_proxy_deg": -0.2150394652647342
+        },
+        {
+          "phase": 0.065,
+          "flexion_proxy_deg": 8.661046497578203,
+          "axial_proxy_deg": -0.26290505629213895
+        },
+        {
+          "phase": 0.07,
+          "flexion_proxy_deg": 8.918565972861257,
+          "axial_proxy_deg": -0.3143708593211654
+        },
+        {
+          "phase": 0.075,
+          "flexion_proxy_deg": 9.22552292791758,
+          "axial_proxy_deg": -0.369383496498332
+        },
+        {
+          "phase": 0.08,
+          "flexion_proxy_deg": 9.584444718628589,
+          "axial_proxy_deg": -0.4278854860031053
+        },
+        {
+          "phase": 0.085,
+          "flexion_proxy_deg": 9.996991578869437,
+          "axial_proxy_deg": -0.4898152310479992
+        },
+        {
+          "phase": 0.09,
+          "flexion_proxy_deg": 10.46398678564053,
+          "axial_proxy_deg": -0.5551070149236488
+        },
+        {
+          "phase": 0.095,
+          "flexion_proxy_deg": 10.985498513829116,
+          "axial_proxy_deg": -0.6236910032154802
+        },
+        {
+          "phase": 0.1,
+          "flexion_proxy_deg": 11.560954661546658,
+          "axial_proxy_deg": -0.6954932543136113
+        },
+        {
+          "phase": 0.105,
+          "flexion_proxy_deg": 12.189271478526592,
+          "axial_proxy_deg": -0.7704357393178601
+        },
+        {
+          "phase": 0.11,
+          "flexion_proxy_deg": 12.868980105104775,
+          "axial_proxy_deg": -0.8484363724053273
+        },
+        {
+          "phase": 0.115,
+          "flexion_proxy_deg": 13.598340198371478,
+          "axial_proxy_deg": -0.9294090526767701
+        },
+        {
+          "phase": 0.12,
+          "flexion_proxy_deg": 14.375434949611805,
+          "axial_proxy_deg": -1.013263718432485
+        },
+        {
+          "phase": 0.125,
+          "flexion_proxy_deg": 15.198245918264506,
+          "axial_proxy_deg": -1.0999064147455497
+        },
+        {
+          "phase": 0.13,
+          "flexion_proxy_deg": 16.06470885281506,
+          "axial_proxy_deg": -1.1892393751027968
+        },
+        {
+          "phase": 0.135,
+          "flexion_proxy_deg": 16.972753143310936,
+          "axial_proxy_deg": -1.2811611177696156
+        },
+        {
+          "phase": 0.14,
+          "flexion_proxy_deg": 17.92032807492383,
+          "axial_proxy_deg": -1.3755665574090958
+        },
+        {
+          "phase": 0.145,
+          "flexion_proxy_deg": 18.905418978445613,
+          "axial_proxy_deg": -1.4723471323427342
+        },
+        {
+          "phase": 0.15,
+          "flexion_proxy_deg": 19.92605598901042,
+          "axial_proxy_deg": -1.5713909476883623
+        },
+        {
+          "phase": 0.155,
+          "flexion_proxy_deg": 20.980317625444272,
+          "axial_proxy_deg": -1.6725829344477214
+        },
+        {
+          "phase": 0.16,
+          "flexion_proxy_deg": 22.066330905561315,
+          "axial_proxy_deg": -1.7758050244423564
+        },
+        {
+          "phase": 0.165,
+          "flexion_proxy_deg": 23.182269274917033,
+          "axial_proxy_deg": -1.8809363408195996
+        },
+        {
+          "phase": 0.17,
+          "flexion_proxy_deg": 24.326349268309574,
+          "axial_proxy_deg": -1.9878534036670004
+        },
+        {
+          "phase": 0.175,
+          "flexion_proxy_deg": 25.496826544578624,
+          "axial_proxy_deg": -2.096430350089214
+        },
+        {
+          "phase": 0.18,
+          "flexion_proxy_deg": 26.691991726261072,
+          "axial_proxy_deg": -2.20653916791864
+        },
+        {
+          "phase": 0.185,
+          "flexion_proxy_deg": 27.910166323532657,
+          "axial_proxy_deg": -2.3180499420510112
+        },
+        {
+          "phase": 0.19,
+          "flexion_proxy_deg": 29.149698913932102,
+          "axial_proxy_deg": -2.4308311122256048
+        },
+        {
+          "phase": 0.195,
+          "flexion_proxy_deg": 30.4089616745811,
+          "axial_proxy_deg": -2.5447497409056257
+        },
+        {
+          "phase": 0.2,
+          "flexion_proxy_deg": 31.68634731309357,
+          "axial_proxy_deg": -2.6596717897647366
+        },
+        {
+          "phase": 0.205,
+          "flexion_proxy_deg": 32.98026641018169,
+          "axial_proxy_deg": -2.775462403149323
+        },
+        {
+          "phase": 0.21,
+          "flexion_proxy_deg": 34.28914516596934,
+          "axial_proxy_deg": -2.8919861967684235
+        },
+        {
+          "phase": 0.215,
+          "flexion_proxy_deg": 35.61142352942473,
+          "axial_proxy_deg": -3.0091075497651993
+        },
+        {
+          "phase": 0.22,
+          "flexion_proxy_deg": 36.945553683399815,
+          "axial_proxy_deg": -3.126690898246777
+        },
+        {
+          "phase": 0.225,
+          "flexion_proxy_deg": 38.28999885461597,
+          "axial_proxy_deg": -3.244601028297765
+        },
+        {
+          "phase": 0.23,
+          "flexion_proxy_deg": 39.64323241718806,
+          "axial_proxy_deg": -3.362703366472585
+        },
+        {
+          "phase": 0.235,
+          "flexion_proxy_deg": 41.00373725906016,
+          "axial_proxy_deg": -3.4808642657615407
+        },
+        {
+          "phase": 0.24,
+          "flexion_proxy_deg": 42.3700053823644,
+          "axial_proxy_deg": -3.5989512850476144
+        },
+        {
+          "phase": 0.245,
+          "flexion_proxy_deg": 43.740537710825365,
+          "axial_proxy_deg": -3.7168334601214243
+        },
+        {
+          "phase": 0.25,
+          "flexion_proxy_deg": 45.113844079640366,
+          "axial_proxy_deg": -3.834381564397596
+        },
+        {
+          "phase": 0.255,
+          "flexion_proxy_deg": 46.48844338557799,
+          "axial_proxy_deg": -3.951468357574919
+        },
+        {
+          "phase": 0.26,
+          "flexion_proxy_deg": 47.862863877290515,
+          "axial_proxy_deg": -4.067968820607981
+        },
+        {
+          "phase": 0.265,
+          "flexion_proxy_deg": 49.23564356791934,
+          "axial_proxy_deg": -4.183760375501813
+        },
+        {
+          "phase": 0.27,
+          "flexion_proxy_deg": 50.60533075400501,
+          "axial_proxy_deg": -4.298723088607032
+        },
+        {
+          "phase": 0.275,
+          "flexion_proxy_deg": 51.970484626450045,
+          "axial_proxy_deg": -4.412739856274239
+        },
+        {
+          "phase": 0.28,
+          "flexion_proxy_deg": 53.32967596084533,
+          "axial_proxy_deg": -4.5256965719232065
+        },
+        {
+          "phase": 0.285,
+          "flexion_proxy_deg": 54.681487875856426,
+          "axial_proxy_deg": -4.637482273789451
+        },
+        {
+          "phase": 0.29,
+          "flexion_proxy_deg": 56.02451664959261,
+          "axial_proxy_deg": -4.747989272826334
+        },
+        {
+          "phase": 0.295,
+          "flexion_proxy_deg": 57.35737258496401,
+          "axial_proxy_deg": -4.857113260461158
+        },
+        {
+          "phase": 0.3,
+          "flexion_proxy_deg": 58.678680915981886,
+          "axial_proxy_deg": -4.964753396125078
+        },
+        {
+          "phase": 0.305,
+          "flexion_proxy_deg": 59.98708274779013,
+          "axial_proxy_deg": -5.070812374696215
+        },
+        {
+          "phase": 0.31,
+          "flexion_proxy_deg": 61.28123602394588,
+          "axial_proxy_deg": -5.1751964742089305
+        },
+        {
+          "phase": 0.315,
+          "flexion_proxy_deg": 62.559816515109986,
+          "axial_proxy_deg": -5.277815584388213
+        },
+        {
+          "phase": 0.32,
+          "flexion_proxy_deg": 63.8215188238657,
+          "axial_proxy_deg": -5.378583216761225
+        },
+        {
+          "phase": 0.325,
+          "flexion_proxy_deg": 65.06505740087883,
+          "axial_proxy_deg": -5.477416497277804
+        },
+        {
+          "phase": 0.33,
+          "flexion_proxy_deg": 66.2891675680438,
+          "axial_proxy_deg": -5.574236142533819
+        },
+        {
+          "phase": 0.335,
+          "flexion_proxy_deg": 67.49260654464112,
+          "axial_proxy_deg": -5.668966420834553
+        },
+        {
+          "phase": 0.34,
+          "flexion_proxy_deg": 68.67415447286831,
+          "axial_proxy_deg": -5.761535099457513
+        },
+        {
+          "phase": 0.345,
+          "flexion_proxy_deg": 69.83261543940344,
+          "axial_proxy_deg": -5.851873379573761
+        },
+        {
+          "phase": 0.35,
+          "flexion_proxy_deg": 70.96681848992596,
+          "axial_proxy_deg": -5.939915820363224
+        },
+        {
+          "phase": 0.355,
+          "flexion_proxy_deg": 72.07561863375405,
+          "axial_proxy_deg": -6.02560025391101
+        },
+        {
+          "phase": 0.36,
+          "flexion_proxy_deg": 73.15789783597324,
+          "axial_proxy_deg": -6.1088676925000085
+        },
+        {
+          "phase": 0.365,
+          "flexion_proxy_deg": 74.2125659946184,
+          "axial_proxy_deg": -6.189662229917471
+        },
+        {
+          "phase": 0.37,
+          "flexion_proxy_deg": 75.2385619006498,
+          "axial_proxy_deg": -6.267930938373393
+        },
+        {
+          "phase": 0.375,
+          "flexion_proxy_deg": 76.23485417862082,
+          "axial_proxy_deg": -6.343623762585019
+        },
+        {
+          "phase": 0.38,
+          "flexion_proxy_deg": 77.2004422060833,
+          "axial_proxy_deg": -6.416693412516958
+        },
+        {
+          "phase": 0.385,
+          "flexion_proxy_deg": 78.13435700991238,
+          "axial_proxy_deg": -6.487095256182121
+        },
+        {
+          "phase": 0.39,
+          "flexion_proxy_deg": 79.0356621378641,
+          "axial_proxy_deg": -6.554787213806514
+        },
+        {
+          "phase": 0.395,
+          "flexion_proxy_deg": 79.90345450379579,
+          "axial_proxy_deg": -6.619729654543003
+        },
+        {
+          "phase": 0.4,
+          "flexion_proxy_deg": 80.73686520509894,
+          "axial_proxy_deg": -6.68188529678898
+        },
+        {
+          "phase": 0.405,
+          "flexion_proxy_deg": 81.53506031100149,
+          "axial_proxy_deg": -6.741219113021764
+        },
+        {
+          "phase": 0.41,
+          "flexion_proxy_deg": 82.29724162050378,
+          "axial_proxy_deg": -6.79769823991775
+        },
+        {
+          "phase": 0.415,
+          "flexion_proxy_deg": 83.02264738881438,
+          "axial_proxy_deg": -6.851291894369142
+        },
+        {
+          "phase": 0.42,
+          "flexion_proxy_deg": 83.71055302124981,
+          "axial_proxy_deg": -6.901971295858336
+        },
+        {
+          "phase": 0.425,
+          "flexion_proxy_deg": 84.36027173365906,
+          "axial_proxy_deg": -6.949709595498681
+        },
+        {
+          "phase": 0.43,
+          "flexion_proxy_deg": 84.9711551785239,
+          "axial_proxy_deg": -6.994481811903456
+        },
+        {
+          "phase": 0.435,
+          "flexion_proxy_deg": 85.5425940359753,
+          "axial_proxy_deg": -7.03626477390558
+        },
+        {
+          "phase": 0.44,
+          "flexion_proxy_deg": 86.07401856905173,
+          "axial_proxy_deg": -7.075037070022295
+        },
+        {
+          "phase": 0.445,
+          "flexion_proxy_deg": 86.56489914260345,
+          "axial_proxy_deg": -7.110779004442535
+        },
+        {
+          "phase": 0.45,
+          "flexion_proxy_deg": 87.0147467053263,
+          "axial_proxy_deg": -7.143472559214311
+        },
+        {
+          "phase": 0.455,
+          "flexion_proxy_deg": 87.42311323447633,
+          "axial_proxy_deg": -7.17310136222484
+        },
+        {
+          "phase": 0.46,
+          "flexion_proxy_deg": 87.78959214288612,
+          "axial_proxy_deg": -7.199650660500274
+        },
+        {
+          "phase": 0.465,
+          "flexion_proxy_deg": 88.1138186479609,
+          "axial_proxy_deg": -7.2231072983049245
+        },
+        {
+          "phase": 0.47,
+          "flexion_proxy_deg": 88.39547010239049,
+          "axial_proxy_deg": -7.2434596994927904
+        },
+        {
+          "phase": 0.475,
+          "flexion_proxy_deg": 88.63426628635968,
+          "axial_proxy_deg": -7.260697853556453
+        },
+        {
+          "phase": 0.48,
+          "flexion_proxy_deg": 88.82996966108308,
+          "axial_proxy_deg": -7.274813304830603
+        },
+        {
+          "phase": 0.485,
+          "flexion_proxy_deg": 88.98238558352807,
+          "axial_proxy_deg": -7.28579914433713
+        },
+        {
+          "phase": 0.49,
+          "flexion_proxy_deg": 89.09136248222119,
+          "axial_proxy_deg": -7.293650003806353
+        },
+        {
+          "phase": 0.495,
+          "flexion_proxy_deg": 89.15679199405825,
+          "axial_proxy_deg": -7.29836205147122
+        },
+        {
+          "phase": 0.5,
+          "flexion_proxy_deg": 89.17860906206333,
+          "axial_proxy_deg": -7.299932989306476
+        },
+        {
+          "phase": 0.505,
+          "flexion_proxy_deg": 89.15679199405825,
+          "axial_proxy_deg": -7.29836205147122
+        },
+        {
+          "phase": 0.51,
+          "flexion_proxy_deg": 89.09136248222119,
+          "axial_proxy_deg": -7.293650003806353
+        },
+        {
+          "phase": 0.515,
+          "flexion_proxy_deg": 88.98238558352807,
+          "axial_proxy_deg": -7.28579914433713
+        },
+        {
+          "phase": 0.52,
+          "flexion_proxy_deg": 88.82996966108308,
+          "axial_proxy_deg": -7.274813304830603
+        },
+        {
+          "phase": 0.525,
+          "flexion_proxy_deg": 88.63426628635968,
+          "axial_proxy_deg": -7.260697853556453
+        },
+        {
+          "phase": 0.53,
+          "flexion_proxy_deg": 88.39547010239049,
+          "axial_proxy_deg": -7.2434596994927904
+        },
+        {
+          "phase": 0.535,
+          "flexion_proxy_deg": 88.1138186479609,
+          "axial_proxy_deg": -7.2231072983049245
+        },
+        {
+          "phase": 0.54,
+          "flexion_proxy_deg": 87.78959214288612,
+          "axial_proxy_deg": -7.199650660500274
+        },
+        {
+          "phase": 0.545,
+          "flexion_proxy_deg": 87.42311323447633,
+          "axial_proxy_deg": -7.17310136222484
+        },
+        {
+          "phase": 0.55,
+          "flexion_proxy_deg": 87.0147467053263,
+          "axial_proxy_deg": -7.143472559214311
+        },
+        {
+          "phase": 0.555,
+          "flexion_proxy_deg": 86.56489914260345,
+          "axial_proxy_deg": -7.110779004442535
+        },
+        {
+          "phase": 0.56,
+          "flexion_proxy_deg": 86.07401856905173,
+          "axial_proxy_deg": -7.075037070022295
+        },
+        {
+          "phase": 0.565,
+          "flexion_proxy_deg": 85.54259403597533,
+          "axial_proxy_deg": -7.036264773905586
+        },
+        {
+          "phase": 0.57,
+          "flexion_proxy_deg": 84.9711551785239,
+          "axial_proxy_deg": -6.994481811903456
+        },
+        {
+          "phase": 0.575,
+          "flexion_proxy_deg": 84.3602717336591,
+          "axial_proxy_deg": -6.949709595498685
+        },
+        {
+          "phase": 0.58,
+          "flexion_proxy_deg": 83.7105530212498,
+          "axial_proxy_deg": -6.901971295858336
+        },
+        {
+          "phase": 0.585,
+          "flexion_proxy_deg": 83.02264738881439,
+          "axial_proxy_deg": -6.851291894369143
+        },
+        {
+          "phase": 0.59,
+          "flexion_proxy_deg": 82.29724162050384,
+          "axial_proxy_deg": -6.797698239917756
+        },
+        {
+          "phase": 0.595,
+          "flexion_proxy_deg": 81.53506031100152,
+          "axial_proxy_deg": -6.741219113021762
+        },
+        {
+          "phase": 0.6,
+          "flexion_proxy_deg": 80.73686520509894,
+          "axial_proxy_deg": -6.68188529678898
+        },
+        {
+          "phase": 0.605,
+          "flexion_proxy_deg": 79.90345450379579,
+          "axial_proxy_deg": -6.619729654543003
+        },
+        {
+          "phase": 0.61,
+          "flexion_proxy_deg": 79.0356621378641,
+          "axial_proxy_deg": -6.554787213806516
+        },
+        {
+          "phase": 0.615,
+          "flexion_proxy_deg": 78.13435700991238,
+          "axial_proxy_deg": -6.487095256182121
+        },
+        {
+          "phase": 0.62,
+          "flexion_proxy_deg": 77.2004422060833,
+          "axial_proxy_deg": -6.416693412516958
+        },
+        {
+          "phase": 0.625,
+          "flexion_proxy_deg": 76.23485417862082,
+          "axial_proxy_deg": -6.343623762585015
+        },
+        {
+          "phase": 0.63,
+          "flexion_proxy_deg": 75.2385619006498,
+          "axial_proxy_deg": -6.267930938373395
+        },
+        {
+          "phase": 0.635,
+          "flexion_proxy_deg": 74.2125659946184,
+          "axial_proxy_deg": -6.189662229917471
+        },
+        {
+          "phase": 0.64,
+          "flexion_proxy_deg": 73.15789783597324,
+          "axial_proxy_deg": -6.1088676925000085
+        },
+        {
+          "phase": 0.645,
+          "flexion_proxy_deg": 72.0756186337541,
+          "axial_proxy_deg": -6.025600253911012
+        },
+        {
+          "phase": 0.65,
+          "flexion_proxy_deg": 70.96681848992596,
+          "axial_proxy_deg": -5.939915820363222
+        },
+        {
+          "phase": 0.655,
+          "flexion_proxy_deg": 69.83261543940345,
+          "axial_proxy_deg": -5.851873379573767
+        },
+        {
+          "phase": 0.66,
+          "flexion_proxy_deg": 68.6741544728683,
+          "axial_proxy_deg": -5.7615350994575145
+        },
+        {
+          "phase": 0.665,
+          "flexion_proxy_deg": 67.49260654464112,
+          "axial_proxy_deg": -5.668966420834552
+        },
+        {
+          "phase": 0.67,
+          "flexion_proxy_deg": 66.28916756804381,
+          "axial_proxy_deg": -5.57423614253382
+        },
+        {
+          "phase": 0.675,
+          "flexion_proxy_deg": 65.06505740087883,
+          "axial_proxy_deg": -5.477416497277801
+        },
+        {
+          "phase": 0.68,
+          "flexion_proxy_deg": 63.82151882386565,
+          "axial_proxy_deg": -5.378583216761222
+        },
+        {
+          "phase": 0.685,
+          "flexion_proxy_deg": 62.559816515109986,
+          "axial_proxy_deg": -5.277815584388215
+        },
+        {
+          "phase": 0.69,
+          "flexion_proxy_deg": 61.28123602394596,
+          "axial_proxy_deg": -5.175196474208938
+        },
+        {
+          "phase": 0.695,
+          "flexion_proxy_deg": 59.987082747790154,
+          "axial_proxy_deg": -5.070812374696216
+        },
+        {
+          "phase": 0.7,
+          "flexion_proxy_deg": 58.678680915981886,
+          "axial_proxy_deg": -4.964753396125078
+        },
+        {
+          "phase": 0.705,
+          "flexion_proxy_deg": 57.357372584964004,
+          "axial_proxy_deg": -4.857113260461157
+        },
+        {
+          "phase": 0.71,
+          "flexion_proxy_deg": 56.02451664959266,
+          "axial_proxy_deg": -4.747989272826341
+        },
+        {
+          "phase": 0.715,
+          "flexion_proxy_deg": 54.68148787585647,
+          "axial_proxy_deg": -4.637482273789456
+        },
+        {
+          "phase": 0.72,
+          "flexion_proxy_deg": 53.32967596084532,
+          "axial_proxy_deg": -4.525696571923204
+        },
+        {
+          "phase": 0.725,
+          "flexion_proxy_deg": 51.970484626450045,
+          "axial_proxy_deg": -4.412739856274239
+        },
+        {
+          "phase": 0.73,
+          "flexion_proxy_deg": 50.605330754005024,
+          "axial_proxy_deg": -4.298723088607029
+        },
+        {
+          "phase": 0.735,
+          "flexion_proxy_deg": 49.23564356791934,
+          "axial_proxy_deg": -4.183760375501813
+        },
+        {
+          "phase": 0.74,
+          "flexion_proxy_deg": 47.86286387729045,
+          "axial_proxy_deg": -4.067968820607972
+        },
+        {
+          "phase": 0.745,
+          "flexion_proxy_deg": 46.48844338557799,
+          "axial_proxy_deg": -3.951468357574919
+        },
+        {
+          "phase": 0.75,
+          "flexion_proxy_deg": 45.113844079640444,
+          "axial_proxy_deg": -3.834381564397605
+        },
+        {
+          "phase": 0.755,
+          "flexion_proxy_deg": 43.74053771082546,
+          "axial_proxy_deg": -3.7168334601214332
+        },
+        {
+          "phase": 0.76,
+          "flexion_proxy_deg": 42.37000538236442,
+          "axial_proxy_deg": -3.5989512850476104
+        },
+        {
+          "phase": 0.765,
+          "flexion_proxy_deg": 41.00373725906016,
+          "axial_proxy_deg": -3.4808642657615407
+        },
+        {
+          "phase": 0.77,
+          "flexion_proxy_deg": 39.64323241718806,
+          "axial_proxy_deg": -3.362703366472585
+        },
+        {
+          "phase": 0.775,
+          "flexion_proxy_deg": 38.28999885461601,
+          "axial_proxy_deg": -3.2446010282977644
+        },
+        {
+          "phase": 0.78,
+          "flexion_proxy_deg": 36.94555368339992,
+          "axial_proxy_deg": -3.1266908982467907
+        },
+        {
+          "phase": 0.785,
+          "flexion_proxy_deg": 35.61142352942473,
+          "axial_proxy_deg": -3.009107549765197
+        },
+        {
+          "phase": 0.79,
+          "flexion_proxy_deg": 34.28914516596934,
+          "axial_proxy_deg": -2.8919861967684235
+        },
+        {
+          "phase": 0.795,
+          "flexion_proxy_deg": 32.980266410181684,
+          "axial_proxy_deg": -2.775462403149323
+        },
+        {
+          "phase": 0.8,
+          "flexion_proxy_deg": 31.686347313093556,
+          "axial_proxy_deg": -2.659671789764736
+        },
+        {
+          "phase": 0.805,
+          "flexion_proxy_deg": 30.4089616745811,
+          "axial_proxy_deg": -2.5447497409056257
+        },
+        {
+          "phase": 0.81,
+          "flexion_proxy_deg": 29.149698913932102,
+          "axial_proxy_deg": -2.430831112225604
+        },
+        {
+          "phase": 0.815,
+          "flexion_proxy_deg": 27.910166323532668,
+          "axial_proxy_deg": -2.318049942051011
+        },
+        {
+          "phase": 0.82,
+          "flexion_proxy_deg": 26.691991726261026,
+          "axial_proxy_deg": -2.2065391679186366
+        },
+        {
+          "phase": 0.825,
+          "flexion_proxy_deg": 25.496826544578592,
+          "axial_proxy_deg": -2.0964303500892143
+        },
+        {
+          "phase": 0.83,
+          "flexion_proxy_deg": 24.326349268309592,
+          "axial_proxy_deg": -1.9878534036670008
+        },
+        {
+          "phase": 0.835,
+          "flexion_proxy_deg": 23.182269274917164,
+          "axial_proxy_deg": -1.8809363408196147
+        },
+        {
+          "phase": 0.84,
+          "flexion_proxy_deg": 22.066330905561333,
+          "axial_proxy_deg": -1.7758050244423544
+        },
+        {
+          "phase": 0.845,
+          "flexion_proxy_deg": 20.980317625444272,
+          "axial_proxy_deg": -1.6725829344477214
+        },
+        {
+          "phase": 0.85,
+          "flexion_proxy_deg": 19.92605598901042,
+          "axial_proxy_deg": -1.5713909476883612
+        },
+        {
+          "phase": 0.855,
+          "flexion_proxy_deg": 18.905418978445596,
+          "axial_proxy_deg": -1.4723471323427333
+        },
+        {
+          "phase": 0.86,
+          "flexion_proxy_deg": 17.92032807492404,
+          "axial_proxy_deg": -1.3755665574091227
+        },
+        {
+          "phase": 0.865,
+          "flexion_proxy_deg": 16.972753143310936,
+          "axial_proxy_deg": -1.2811611177696158
+        },
+        {
+          "phase": 0.87,
+          "flexion_proxy_deg": 16.06470885281506,
+          "axial_proxy_deg": -1.1892393751027963
+        },
+        {
+          "phase": 0.875,
+          "flexion_proxy_deg": 15.198245918264506,
+          "axial_proxy_deg": -1.09990641474555
+        },
+        {
+          "phase": 0.88,
+          "flexion_proxy_deg": 14.375434949611805,
+          "axial_proxy_deg": -1.0132637184324846
+        },
+        {
+          "phase": 0.885,
+          "flexion_proxy_deg": 13.598340198371504,
+          "axial_proxy_deg": -0.9294090526767701
+        },
+        {
+          "phase": 0.89,
+          "flexion_proxy_deg": 12.868980105104775,
+          "axial_proxy_deg": -0.848436372405327
+        },
+        {
+          "phase": 0.895,
+          "flexion_proxy_deg": 12.189271478526592,
+          "axial_proxy_deg": -0.7704357393178602
+        },
+        {
+          "phase": 0.9,
+          "flexion_proxy_deg": 11.560954661546658,
+          "axial_proxy_deg": -0.6954932543136116
+        },
+        {
+          "phase": 0.905,
+          "flexion_proxy_deg": 10.98549851382915,
+          "axial_proxy_deg": -0.62369100321548
+        },
+        {
+          "phase": 0.91,
+          "flexion_proxy_deg": 10.46398678564053,
+          "axial_proxy_deg": -0.5551070149236488
+        },
+        {
+          "phase": 0.915,
+          "flexion_proxy_deg": 9.996991578869437,
+          "axial_proxy_deg": -0.4898152310479988
+        },
+        {
+          "phase": 0.92,
+          "flexion_proxy_deg": 9.584444718628589,
+          "axial_proxy_deg": -0.4278854860031053
+        },
+        {
+          "phase": 0.925,
+          "flexion_proxy_deg": 9.22552292791758,
+          "axial_proxy_deg": -0.3693834964983322
+        },
+        {
+          "phase": 0.93,
+          "flexion_proxy_deg": 8.918565972861257,
+          "axial_proxy_deg": -0.31437085932116515
+        },
+        {
+          "phase": 0.935,
+          "flexion_proxy_deg": 8.661046497578203,
+          "axial_proxy_deg": -0.2629050562921383
+        },
+        {
+          "phase": 0.94,
+          "flexion_proxy_deg": 8.449604892057192,
+          "axial_proxy_deg": -0.21503946526473533
+        },
+        {
+          "phase": 0.945,
+          "flexion_proxy_deg": 8.280152705845467,
+          "axial_proxy_deg": -0.17082337605357273
+        },
+        {
+          "phase": 0.95,
+          "flexion_proxy_deg": 8.148036273917722,
+          "axial_proxy_deg": -0.13030201019476317
+        },
+        {
+          "phase": 0.955,
+          "flexion_proxy_deg": 8.048241947604952,
+          "axial_proxy_deg": -0.0935165434785708
+        },
+        {
+          "phase": 0.96,
+          "flexion_proxy_deg": 7.975618748740077,
+          "axial_proxy_deg": -0.06050413023848299
+        },
+        {
+          "phase": 0.965,
+          "flexion_proxy_deg": 7.92509462746393,
+          "axial_proxy_deg": -0.03129792843796278
+        },
+        {
+          "phase": 0.97,
+          "flexion_proxy_deg": 7.891867804487651,
+          "axial_proxy_deg": -0.005927124660452722
+        },
+        {
+          "phase": 0.975,
+          "flexion_proxy_deg": 7.871562490461555,
+          "axial_proxy_deg": 0.015583041818378482
+        },
+        {
+          "phase": 0.98,
+          "flexion_proxy_deg": 7.860346027127656,
+          "axial_proxy_deg": 0.03321125661642316
+        },
+        {
+          "phase": 0.985,
+          "flexion_proxy_deg": 7.8550104299762165,
+          "axial_proxy_deg": 0.04694011014291296
+        },
+        {
+          "phase": 0.99,
+          "flexion_proxy_deg": 7.853024771240898,
+          "axial_proxy_deg": 0.05675608036995823
+        },
+        {
+          "phase": 0.995,
+          "flexion_proxy_deg": 7.852566016019072,
+          "axial_proxy_deg": 0.06264951894337037
+        },
+        {
+          "phase": 1.0,
+          "flexion_proxy_deg": 7.852535415280931,
+          "axial_proxy_deg": 0.06461464099840256
+        }
+      ]
+    }
+  }
+}
