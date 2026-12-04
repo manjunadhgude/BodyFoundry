@@ -1,0 +1,90 @@
+{
+  "batch": "B001",
+  "total_cases": 120,
+  "status_counts": {
+    "pass": 61,
+    "evaluated": 59
+  },
+  "family_summary": {
+    "cartilage_coupled_solid_fluid": {
+      "cases": 60,
+      "status_counts": {
+        "pass": 60
+      }
+    },
+    "heterogeneous_permeability": {
+      "cases": 1,
+      "status_counts": {
+        "pass": 1
+      }
+    },
+    "ligament_donor_holdout": {
+      "cases": 8,
+      "status_counts": {
+        "evaluated": 8
+      },
+      "mean_fold_mae": {
+        "ultrasound_area_mm2": {
+          "tissue_mean": 11.945057163542634,
+          "tissue_median": 10.811311910596276,
+          "length_tissue_ridge": 11.175910737207705
+        },
+        "micrometer_area_mm2": {
+          "tissue_mean": 10.731260208333335,
+          "tissue_median": 10.480268854166667,
+          "length_tissue_ridge": 10.909800626000035
+        }
+      }
+    },
+    "muscle_subject_holdout": {
+      "cases": 33,
+      "status_counts": {
+        "evaluated": 33
+      },
+      "mean_fold_mae": {
+        "constant": 7.459451480556818,
+        "fixed_radial": 9.853322611731894,
+        "robust_muscle_exponent": 6.513847312530086,
+        "robust_condition_model": 5.5809575092172325
+      }
+    },
+    "tendon_extensor": {
+      "cases": 5,
+      "status_counts": {
+        "evaluated": 5
+      },
+      "mean_fold_mae": {
+        "constant": 5.600730078145935,
+        "single_exp": 2.576840079118789,
+        "double_exp": 1.3585480206642064,
+        "stretched_exp": 1.4927885420788525
+      }
+    },
+    "tendon_flexor": {
+      "cases": 13,
+      "status_counts": {
+        "evaluated": 13
+      },
+      "mean_fold_mae": {
+        "constant": 6.414632456034119,
+        "single_exp": 2.9092633704379267,
+        "double_exp": 1.7116237910522416,
+        "stretched_exp": 1.6437451794761595
+      }
+    }
+  },
+  "workers": 4,
+  "source_sha256": {
+    "padua-tendon.xlsx": "55e367b6fc3f204b03a6f749ffcfe3495a1c0a765e71005fc0ddfa42f1e680c3",
+    "kelp-isometric.csv": "4fdf5f69fc8bdafe829e71d722dc43a52d045b299a415eeed5b6536475a8ee8d",
+    "ashton-ligaments.xlsx": "a59f9cd203029f4cd62e18e91d6deb3b5126f5d704e5958ab0e3fe6247d05def"
+  },
+  "registry_sha256": "5ccdcb3ee0475698f956f815608a7ad30f9be5c135f001b1f8ad83b13d5ca5cb",
+  "limitations": "61 numerical verification cases and 59 retrospective evaluations on previously used empirical datasets. Same parameterized solver and cohort folds are not independent scientific discoveries. Evaluated does not imply validated; no tissue injury, clinical or app use. Prior data exposure makes all empirical model comparisons exploratory.",
+  "case_files": [
+    "batch_001_120_cases_001_030.json",
+    "batch_001_120_cases_031_060.json",
+    "batch_001_120_cases_061_090.json",
+    "batch_001_120_cases_091_120.json"
+  ]
+}
