@@ -1,0 +1,435 @@
+{
+  "specimen": "S192803",
+  "source_fe_reference_crossing_pairs": 0,
+  "summary": {
+    "poses": 46,
+    "raw_mri_positive": 4,
+    "source_fe_positive": 4,
+    "both_positive": 4,
+    "raw_only": 0,
+    "source_fe_only": 0
+  },
+  "records": [
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 0,
+      "flexion_deg": 5.29224608558163,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 102,
+      "flexion_deg": 5.26880728870702,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 450,
+      "flexion_deg": 6.235881601351725,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 900,
+      "flexion_deg": 10.17330086398152,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 1350,
+      "flexion_deg": 16.519931242755,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 1800,
+      "flexion_deg": 24.614808178687458,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 2250,
+      "flexion_deg": 34.15861777746604,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 2700,
+      "flexion_deg": 44.2197411846965,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 3150,
+      "flexion_deg": 54.16791558166478,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 3600,
+      "flexion_deg": 62.8297623536402,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 4050,
+      "flexion_deg": 69.84738870403902,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 4500,
+      "flexion_deg": 74.64785038113746,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 4949,
+      "flexion_deg": 76.77132236053666,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 5084,
+      "flexion_deg": 76.89392753875111,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 5399,
+      "flexion_deg": 76.11818488997575,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 5849,
+      "flexion_deg": 72.59255557934883,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 6299,
+      "flexion_deg": 66.59576587295905,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 6749,
+      "flexion_deg": 58.704137672900906,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 7199,
+      "flexion_deg": 49.315255642606026,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 7649,
+      "flexion_deg": 39.07737286559643,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 8099,
+      "flexion_deg": 29.040844473847038,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 8549,
+      "flexion_deg": 20.131176725851272,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_0_FE_filtered.xlsx",
+      "row_index": 8999,
+      "flexion_deg": 15.93197445813701,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 0,
+      "flexion_deg": 46.138789931727125,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 69,
+      "flexion_deg": 46.092696625291964,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 500,
+      "flexion_deg": 52.66092056833847,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 1000,
+      "flexion_deg": 70.50358637136682,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 1500,
+      "flexion_deg": 92.26089387132667,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 2000,
+      "flexion_deg": 110.16322082564035,
+      "raw_mri_bone_crossings": 46,
+      "source_fe_bone_crossings": 32,
+      "source_fe_femur_crossing_face_center_bounds_mm": [
+        [
+          -37.228868551346665,
+          -33.74476947477667
+        ],
+        [
+          75.91191854933034,
+          76.99924996808834
+        ],
+        [
+          -26.30778083624,
+          -22.621852768243333
+        ]
+      ]
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 2500,
+      "flexion_deg": 117.41763905404073,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 3000,
+      "flexion_deg": 111.08580095518474,
+      "raw_mri_bone_crossings": 40,
+      "source_fe_bone_crossings": 30,
+      "source_fe_femur_crossing_face_center_bounds_mm": [
+        [
+          -37.228868551346665,
+          -33.74476947477667
+        ],
+        [
+          75.91191854933034,
+          76.99924996808834
+        ],
+        [
+          -26.30778083624,
+          -22.621852768243333
+        ]
+      ]
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 3500,
+      "flexion_deg": 93.70380701647737,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 4000,
+      "flexion_deg": 71.81955645064708,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 4500,
+      "flexion_deg": 53.83897214970331,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 5000,
+      "flexion_deg": 46.23217750528552,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 5499,
+      "flexion_deg": 52.95922748918323,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 5999,
+      "flexion_deg": 70.52427371047905,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 6499,
+      "flexion_deg": 92.24631749590583,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 6999,
+      "flexion_deg": 110.14293976959235,
+      "raw_mri_bone_crossings": 46,
+      "source_fe_bone_crossings": 35,
+      "source_fe_femur_crossing_face_center_bounds_mm": [
+        [
+          -37.228868551346665,
+          -33.74476947477667
+        ],
+        [
+          75.63268056717567,
+          76.99924996808834
+        ],
+        [
+          -26.30778083624,
+          -22.34683685032333
+        ]
+      ]
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 7499,
+      "flexion_deg": 117.42189264602116,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 7538,
+      "flexion_deg": 117.4625049997741,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 7999,
+      "flexion_deg": 111.1204415115651,
+      "raw_mri_bone_crossings": 40,
+      "source_fe_bone_crossings": 32,
+      "source_fe_femur_crossing_face_center_bounds_mm": [
+        [
+          -37.228868551346665,
+          -33.74476947477667
+        ],
+        [
+          75.90720224067167,
+          76.99924996808834
+        ],
+        [
+          -26.30778083624,
+          -22.621852768243333
+        ]
+      ]
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 8499,
+      "flexion_deg": 93.74877378799783,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 8999,
+      "flexion_deg": 71.83624401026908,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 9499,
+      "flexion_deg": 53.23735939762087,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    },
+    {
+      "file": "S192803_PFLEX_Ext_50_FE_filtered.xlsx",
+      "row_index": 9999,
+      "flexion_deg": 46.69514733963668,
+      "raw_mri_bone_crossings": 0,
+      "source_fe_bone_crossings": 0,
+      "source_fe_femur_crossing_face_center_bounds_mm": null
+    }
+  ],
+  "limits": "Source FE and MRI share geometry provenance; neither independent anatomy validation nor running the finite-element model. Both models replay identical candidate rigid transforms. Counts depend on mesh resolution."
+}
