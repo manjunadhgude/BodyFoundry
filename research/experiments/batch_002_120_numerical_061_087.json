@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "B002-061",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 0,
+      "state": 0,
+      "coefficients": [
+        0.08,
+        0.03,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.8,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.8,
+    "fiber_length": 0.8,
+    "stress_fd_relative_errors": [
+      1.5635299958108864e-08,
+      1.561557694803404e-10,
+      2.786433113892059e-11
+    ],
+    "energy_rotation_error": 1.3877787807814457e-17,
+    "stress_rotation_error": 3.1378841343618384e-16,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 4.0897471238498565e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-062",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 0,
+      "state": 1,
+      "coefficients": [
+        0.08,
+        0.03,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.18,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.09
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      9.829002005279477e-09,
+      9.660460021064176e-11,
+      3.360473458505002e-11
+    ],
+    "energy_rotation_error": 4.423544863740858e-17,
+    "stress_rotation_error": 8.285014239404079e-16,
+    "angular_momentum_symmetry_error": 2.299940125025061e-19,
+    "tangent_symmetry_error": 4.002818062986023e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-063",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 0,
+      "state": 2,
+      "coefficients": [
+        0.08,
+        0.03,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.02
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9746100000000001,
+    "fiber_length": 1.05,
+    "stress_fd_relative_errors": [
+      1.0636019515543031e-08,
+      1.0586740609711842e-10,
+      3.2872713237571953e-11
+    ],
+    "energy_rotation_error": 2.2551405187698492e-17,
+    "stress_rotation_error": 5.85320739095202e-16,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.398023486529887e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-064",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 1,
+      "state": 0,
+      "coefficients": [
+        0.08,
+        0.03,
+        10.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.8,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.8,
+    "fiber_length": 0.8,
+    "stress_fd_relative_errors": [
+      3.323143255694707e-08,
+      3.3153267763310006e-10,
+      3.9557179372088397e-11
+    ],
+    "energy_rotation_error": 2.220446049250313e-16,
+    "stress_rotation_error": 7.618826062805888e-16,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 4.526520476296031e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-065",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 1,
+      "state": 1,
+      "coefficients": [
+        0.08,
+        0.03,
+        10.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.18,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.09
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      8.777131603496214e-08,
+      8.759840941676202e-10,
+      2.802575157694396e-11
+    ],
+    "energy_rotation_error": 4.423544863740858e-17,
+    "stress_rotation_error": 7.797290086460205e-15,
+    "angular_momentum_symmetry_error": 2.299940125025061e-19,
+    "tangent_symmetry_error": 4.055308306135031e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-066",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 1,
+      "state": 2,
+      "coefficients": [
+        0.08,
+        0.03,
+        10.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.02
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9746100000000001,
+    "fiber_length": 1.05,
+    "stress_fd_relative_errors": [
+      9.49739763578941e-08,
+      9.505847038204694e-10,
+      4.5984954519547686e-11
+    ],
+    "energy_rotation_error": 5.637851296924623e-17,
+    "stress_rotation_error": 6.033231584807956e-15,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.43169364129594e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-067",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 2,
+      "state": 0,
+      "coefficients": [
+        0.08,
+        0.03,
+        100.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.8,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.8,
+    "fiber_length": 0.8,
+    "stress_fd_relative_errors": [
+      3.291996879648173e-08,
+      3.2766259379349226e-10,
+      3.6435658157380055e-11
+    ],
+    "energy_rotation_error": 1.2468205863047747e-15,
+    "stress_rotation_error": 8.367865462521219e-16,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 4.53917169456e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-068",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 2,
+      "state": 1,
+      "coefficients": [
+        0.08,
+        0.03,
+        100.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.18,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.09
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      8.671986193144741e-07,
+      8.670255417309507e-09,
+      6.242794242674358e-11
+    ],
+    "energy_rotation_error": 4.423544863740858e-17,
+    "stress_rotation_error": 7.749252343160648e-14,
+    "angular_momentum_symmetry_error": 2.299940125025061e-19,
+    "tangent_symmetry_error": 4.084292528607229e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-069",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 2,
+      "state": 2,
+      "coefficients": [
+        0.08,
+        0.03,
+        100.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.02
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9746100000000001,
+    "fiber_length": 1.05,
+    "stress_fd_relative_errors": [
+      2.0790291637591358e-07,
+      2.0822063802015794e-09,
+      5.7987851705461385e-11
+    ],
+    "energy_rotation_error": 8.396061623727746e-16,
+    "stress_rotation_error": 1.3469072698856588e-14,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.231171917953412e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-070",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 3,
+      "state": 0,
+      "coefficients": [
+        0.3,
+        0.12,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.8,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.8,
+    "fiber_length": 0.8,
+    "stress_fd_relative_errors": [
+      2.0733418219210623e-08,
+      2.0755433262844966e-10,
+      7.419888409490459e-11
+    ],
+    "energy_rotation_error": 1.457167719820518e-16,
+    "stress_rotation_error": 2.972609514566568e-16,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 5.088984474769448e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-071",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 3,
+      "state": 1,
+      "coefficients": [
+        0.3,
+        0.12,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.18,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.09
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      1.3155336432309034e-08,
+      1.259793334982783e-10,
+      1.3382449767666997e-10
+    ],
+    "energy_rotation_error": 1.734723475976807e-16,
+    "stress_rotation_error": 9.846401085016153e-16,
+    "angular_momentum_symmetry_error": 3.0665868333667484e-19,
+    "tangent_symmetry_error": 5.377627536390082e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-072",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 3,
+      "state": 2,
+      "coefficients": [
+        0.3,
+        0.12,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.02
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9746100000000001,
+    "fiber_length": 1.05,
+    "stress_fd_relative_errors": [
+      1.4238854134083561e-08,
+      1.40141250696552e-10,
+      1.2515910139896172e-10
+    ],
+    "energy_rotation_error": 1.1188966420050406e-16,
+    "stress_rotation_error": 5.396000036575865e-16,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 8.549738201877654e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-073",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 4,
+      "state": 0,
+      "coefficients": [
+        0.3,
+        0.12,
+        10.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.8,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.8,
+    "fiber_length": 0.8,
+    "stress_fd_relative_errors": [
+      3.419106724787637e-08,
+      3.40530860919137e-10,
+      4.28824296999367e-11
+    ],
+    "energy_rotation_error": 1.1102230246251565e-16,
+    "stress_rotation_error": 7.427191418042454e-16,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 4.4820639669202164e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-074",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 4,
+      "state": 1,
+      "coefficients": [
+        0.3,
+        0.12,
+        10.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.18,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.09
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      9.109352351168102e-08,
+      9.045166124867406e-10,
+      1.2788604451444785e-10
+    ],
+    "energy_rotation_error": 1.734723475976807e-16,
+    "stress_rotation_error": 7.935736941787972e-15,
+    "angular_momentum_symmetry_error": 3.0665868333667484e-19,
+    "tangent_symmetry_error": 3.992619262926439e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-075",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 4,
+      "state": 2,
+      "coefficients": [
+        0.3,
+        0.12,
+        10.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.02
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9746100000000001,
+    "fiber_length": 1.05,
+    "stress_fd_relative_errors": [
+      9.857205269382659e-08,
+      9.84723072725794e-10,
+      1.3416494006512014e-10
+    ],
+    "energy_rotation_error": 3.2959746043559335e-17,
+    "stress_rotation_error": 5.97839571414806e-15,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.37782742876186e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-076",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 5,
+      "state": 0,
+      "coefficients": [
+        0.3,
+        0.12,
+        100.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.8,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.8,
+    "fiber_length": 0.8,
+    "stress_fd_relative_errors": [
+      3.301919584219876e-08,
+      3.2864242541948057e-10,
+      3.763235420104819e-11
+    ],
+    "energy_rotation_error": 1.2417740457015935e-15,
+    "stress_rotation_error": 8.907415813329289e-16,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 5.442342326009145e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-077",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 5,
+      "state": 1,
+      "coefficients": [
+        0.3,
+        0.12,
+        100.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.18,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.09
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      8.705202059338586e-07,
+      8.698766740839823e-09,
+      8.332678986496666e-11
+    ],
+    "energy_rotation_error": 1.734723475976807e-16,
+    "stress_rotation_error": 7.763221249141235e-14,
+    "angular_momentum_symmetry_error": 3.0665868333667484e-19,
+    "tangent_symmetry_error": 4.0750553666838305e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-078",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 5,
+      "state": 2,
+      "coefficients": [
+        0.3,
+        0.12,
+        100.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.02
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9746100000000001,
+    "fiber_length": 1.05,
+    "stress_fd_relative_errors": [
+      2.0826860115237427e-07,
+      2.085462934701401e-09,
+      6.832889828116375e-11
+    ],
+    "energy_rotation_error": 7.494005416219807e-16,
+    "stress_rotation_error": 1.340886760583958e-14,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.14521398280991e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-079",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 6,
+      "state": 0,
+      "coefficients": [
+        0.6,
+        0.25,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.8,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.8,
+    "fiber_length": 0.8,
+    "stress_fd_relative_errors": [
+      2.7874070490127943e-08,
+      2.807886270848788e-10,
+      1.3918893210528284e-10
+    ],
+    "energy_rotation_error": 3.2612801348363973e-16,
+    "stress_rotation_error": 4.0923299686929274e-16,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 3.134396918526288e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-080",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 6,
+      "state": 1,
+      "coefficients": [
+        0.6,
+        0.25,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.18,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.09
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      1.780127770254087e-08,
+      1.675041240334856e-10,
+      2.755017462425113e-10
+    ],
+    "energy_rotation_error": 3.5735303605122226e-16,
+    "stress_rotation_error": 1.2188555880977091e-15,
+    "angular_momentum_symmetry_error": 1.2266347333466993e-18,
+    "tangent_symmetry_error": 7.420241511054666e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-081",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 6,
+      "state": 2,
+      "coefficients": [
+        0.6,
+        0.25,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.02
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9746100000000001,
+    "fiber_length": 1.05,
+    "stress_fd_relative_errors": [
+      1.927325400237586e-08,
+      1.881439703473e-10,
+      2.567691816939367e-10
+    ],
+    "energy_rotation_error": 2.3418766925686896e-16,
+    "stress_rotation_error": 4.963370971541743e-16,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 9.403265646671553e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-082",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 7,
+      "state": 0,
+      "coefficients": [
+        0.6,
+        0.25,
+        10.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.8,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.8,
+    "fiber_length": 0.8,
+    "stress_fd_relative_errors": [
+      3.5461532406758105e-08,
+      3.538764583397904e-10,
+      6.562137261227197e-11
+    ],
+    "energy_rotation_error": 5.551115123125783e-17,
+    "stress_rotation_error": 7.156800140519452e-16,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 4.4093720428249474e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-083",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 7,
+      "state": 1,
+      "coefficients": [
+        0.6,
+        0.25,
+        10.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.18,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.09
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      9.57307389513632e-08,
+      9.447482450622904e-10,
+      2.682811979112573e-10
+    ],
+    "energy_rotation_error": 3.5735303605122226e-16,
+    "stress_rotation_error": 8.163566516980023e-15,
+    "angular_momentum_symmetry_error": 1.2266347333466993e-18,
+    "tangent_symmetry_error": 3.996181289810126e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-084",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 7,
+      "state": 2,
+      "coefficients": [
+        0.6,
+        0.25,
+        10.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.02
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9746100000000001,
+    "fiber_length": 1.05,
+    "stress_fd_relative_errors": [
+      1.0359617183004796e-07,
+      1.032400163093395e-09,
+      2.6557808043544577e-10
+    ],
+    "energy_rotation_error": 1.5439038936193583e-16,
+    "stress_rotation_error": 5.878799471090525e-15,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.547845976832599e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-085",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 8,
+      "state": 0,
+      "coefficients": [
+        0.6,
+        0.25,
+        100.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          0.8,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.8,
+    "fiber_length": 0.8,
+    "stress_fd_relative_errors": [
+      3.315730899850881e-08,
+      3.3010728189502244e-10,
+      3.9288346060527264e-11
+    ],
+    "energy_rotation_error": 1.058428183110085e-15,
+    "stress_rotation_error": 8.330922317091023e-16,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 5.435715941650398e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  },
+  {
+    "id": "B002-086",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 8,
+      "state": 1,
+      "coefficients": [
+        0.6,
+        0.25,
+        100.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.0,
+          0.18,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.09
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 1.0,
+    "fiber_length": 1.0,
+    "stress_fd_relative_errors": [
+      8.751553915396827e-07,
+      8.738689385317547e-09,
+      2.1154872773615459e-10
+    ],
+    "energy_rotation_error": 3.5735303605122226e-16,
+    "stress_rotation_error": 7.784087515331945e-14,
+    "angular_momentum_symmetry_error": 1.2266347333466993e-18,
+    "tangent_symmetry_error": 4.065324105526974e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "B002-087",
+    "family": "cartilage_solid",
+    "configuration": {
+      "parameter_set": 8,
+      "state": 2,
+      "coefficients": [
+        0.6,
+        0.25,
+        100.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "F": [
+        [
+          1.05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.91,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.02
+        ]
+      ]
+    },
+    "status": "pass",
+    "J": 0.9746100000000001,
+    "fiber_length": 1.05,
+    "stress_fd_relative_errors": [
+      2.087015649451951e-07,
+      2.0891212292961014e-09,
+      8.985243648722064e-11
+    ],
+    "energy_rotation_error": 6.38378239159465e-16,
+    "stress_rotation_error": 1.3481536255098365e-14,
+    "angular_momentum_symmetry_error": 0.0,
+    "tangent_symmetry_error": 7.105930126494673e-11,
+    "tangent_at_nonsmooth_switch": false,
+    "compression_fiber_stress_norm": 0.0,
+    "tolerance": 1e-06
+  }
+]
