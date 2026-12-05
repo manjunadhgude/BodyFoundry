@@ -1,0 +1,1 @@
+# V21 research candidate\nApply v21-source.patch to the official V20 application source archive (SHA-256 b9182557936872bd1784eae0bf49f7a0a80c9bf59a4b674eefeceaba19430698) with patch -p1. This is an isolated research candidate. No production release or exercise guidance changes. Build/test details included in patch.\n
