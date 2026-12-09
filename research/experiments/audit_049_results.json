@@ -1,0 +1,114 @@
+{
+  "classification": "Independent post-processing of archived synthetic FE profiles; not a solver rerun or biological validation",
+  "source": "research/v21-candidate/research/experiments/benchmark_020_profiles.json",
+  "profiles": 16,
+  "sampling_points_per_profile": 4001,
+  "indentation_mm": 0.01,
+  "indenter_radius_mm": 100,
+  "rows": [
+    {
+      "case_index": 0,
+      "max_between_node_penetration_mm": 0.000078125,
+      "location_mm": 0.125,
+      "surface_nodes": 9
+    },
+    {
+      "case_index": 1,
+      "max_between_node_penetration_mm": 0.00001953125,
+      "location_mm": 0.0625,
+      "surface_nodes": 17
+    },
+    {
+      "case_index": 2,
+      "max_between_node_penetration_mm": 0.0000048825,
+      "location_mm": 0.0315,
+      "surface_nodes": 33
+    },
+    {
+      "case_index": 3,
+      "max_between_node_penetration_mm": 0.000001220625,
+      "location_mm": 0.0155,
+      "surface_nodes": 65
+    },
+    {
+      "case_index": 4,
+      "max_between_node_penetration_mm": 0.0000048825,
+      "location_mm": 0.0315,
+      "surface_nodes": 33
+    },
+    {
+      "case_index": 5,
+      "max_between_node_penetration_mm": 0.0000048825,
+      "location_mm": 0.0315,
+      "surface_nodes": 33
+    },
+    {
+      "case_index": 6,
+      "max_between_node_penetration_mm": 0.0000048825,
+      "location_mm": 0.0315,
+      "surface_nodes": 33
+    },
+    {
+      "case_index": 7,
+      "max_between_node_penetration_mm": 0.0000048825,
+      "location_mm": 0.0315,
+      "surface_nodes": 33
+    },
+    {
+      "case_index": 8,
+      "max_between_node_penetration_mm": 0.0000048825,
+      "location_mm": 0.0315,
+      "surface_nodes": 33
+    },
+    {
+      "case_index": 9,
+      "max_between_node_penetration_mm": 0.000001220625,
+      "location_mm": 0.0155,
+      "surface_nodes": 65
+    },
+    {
+      "case_index": 10,
+      "max_between_node_penetration_mm": 0.0000048825,
+      "location_mm": 0.0315,
+      "surface_nodes": 33
+    },
+    {
+      "case_index": 11,
+      "max_between_node_penetration_mm": 0.0000048825,
+      "location_mm": 0.0315,
+      "surface_nodes": 33
+    },
+    {
+      "case_index": 12,
+      "max_between_node_penetration_mm": 0.0000048825,
+      "location_mm": 0.0315,
+      "surface_nodes": 33
+    },
+    {
+      "case_index": 13,
+      "max_between_node_penetration_mm": 0.0000048825,
+      "location_mm": 0.0315,
+      "surface_nodes": 33
+    },
+    {
+      "case_index": 14,
+      "max_between_node_penetration_mm": 0.0000048825,
+      "location_mm": 0.0315,
+      "surface_nodes": 33
+    },
+    {
+      "case_index": 15,
+      "max_between_node_penetration_mm": 0.0000048825,
+      "location_mm": 0.0315,
+      "surface_nodes": 33
+    }
+  ],
+  "refinement_sequence_mm": [
+    0.000078125,
+    0.00001953125,
+    0.0000048825,
+    0.000001220625
+  ],
+  "all_16_profiles_processed": true,
+  "refinement_penetration_strictly_decreases": true
+}
