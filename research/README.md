@@ -30,3 +30,5 @@ Checkpoint: 2026-12-05 (India). Baseline: [V20 development](https://github.com/m
 
 ## Current activity
 2026-12-05: verified V20 release metadata, established benchmark candidates and research branch. No new experiments executed or scientific acceptance gates closed in this checkpoint. Next: retrieve a small, licensed measured dataset and implement a reproducible test that compares predictions against it. Maintain a dated ledger of numerical results and failures here.
+
+2026-12-10 (B045): freshly queried the official Releases listing; V21.0.0-research (published 2026-12-05) remains newest in the returned listing, followed by V20.0.0-development. Confirmed research/biomechanics-validation head at B044 before adding B045. V21 release metadata confirms 16/16 synthetic contact configurations fail its continuous-gap gate. The V21 source ZIP is listed with SHA-256 asset digest ac14ce57... but binary download/extraction still failed in this environment; no local source build. AMSActa 9129 archive download also failed. No new empirical experiment or biological validation. See [B045](experiments/045_fresh_release_and_research_state_verification.md).
