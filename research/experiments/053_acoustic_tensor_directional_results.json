@@ -1,0 +1,65 @@
+{
+  "experiment": "B053",
+  "scope": "Synthetic homogeneous tendon_ligament constitutive material point at B003 state 3 only; not FE continuation, contact, or measured tissue validation.",
+  "numpy_version": "2.3.5",
+  "scipy_version": "1.17.0 (used only for local angular refinement; committed script uses NumPy only)",
+  "direction_grid": "Fibonacci sphere with 30,000 unit propagation directions",
+  "results": [
+    {
+      "step": 0.0002,
+      "min_sampled_acoustic_eigenvalue": 0.15672169191799604,
+      "negative_directions": 0,
+      "direction": [
+        0.0000523467613,
+        -0.301182021,
+        -0.953566667
+      ]
+    },
+    {
+      "step": 0.0001,
+      "min_sampled_acoustic_eigenvalue": 0.1567216814637361,
+      "negative_directions": 0,
+      "direction": [
+        0.0000523467613,
+        -0.301182021,
+        -0.953566667
+      ]
+    },
+    {
+      "step": 0.00005,
+      "min_sampled_acoustic_eigenvalue": 0.1567216704400903,
+      "negative_directions": 0,
+      "direction": [
+        0.0000523467613,
+        -0.301182021,
+        -0.953566667
+      ]
+    },
+    {
+      "step": 0.00002,
+      "min_sampled_acoustic_eigenvalue": 0.15672164828380053,
+      "negative_directions": 0,
+      "direction": [
+        0.0000523467613,
+        -0.301182021,
+        -0.953566667
+      ]
+    }
+  ],
+  "angular_refinement": {
+    "method": "SciPy Nelder-Mead over spherical angles, initialized at best grid direction",
+    "minimum_eigenvalue": 0.15671555007481033,
+    "direction": [
+      -0.00000290351324,
+      -0.273631468,
+      -0.961834611
+    ],
+    "converged": true,
+    "scipy_version": "1.17.0"
+  },
+  "assertions": {
+    "no_negative_sampled_directions_at_all_four_steps": true,
+    "step_sensitivity_spread": 4.36e-8
+  },
+  "interpretation": "The finite directional scan and local angular refinement found no negative acoustic eigenvalue at this one material point. This is evidence against the specific sampled rank-one instability hypothesis at this state, not a proof of strong ellipticity over all directions/states. It does not explain the assembled FE tangent or three failed FE cases."
+}
