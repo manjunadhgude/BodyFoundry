@@ -1,0 +1,9 @@
+## B055 — B054 independent execution audit (2026-12-10)
+
+Inspected B054 report, Python source and JSON result directly from this branch. The source and result files are present (blob SHAs: source dcf6c0917f1b086a4326e03c2a73603a922cdfe6; results f5c1deb079fe5a554ebb24a88d26f938240fc1e5). This resolves the report's stale statement that the artifacts were not committed; both are currently retrievable on the research branch. The B054 report itself remains accurate about the limited scope.
+
+Re-executed the B054 algorithm independently in Python 3.11 runtime with NumPy 2.3.5 using the committed source's energy, deformation gradient, propagation direction, finite-difference Hessian and five rank-one energy perturbations. Results: det(F)=1.0551080000000002; acoustic eigenvalues [0.156715560594..., 0.171496634139..., 9.160463288023...]. Direct curvatures at deltas [0.01, 0.003, 0.001, 0.0003, 0.0001] were [0.1567155564351913, 0.15671555643856053, 0.15671555649021673, 0.15671555700523687, 0.15671555615714983]. Maximum absolute discrepancy against the minimum acoustic eigenvalue: 4.436881390068592e-9. All five values are positive and closely agree.
+
+This independently reproduces the B054 numerical result, but the execution was a faithful reimplementation from the retrieved source rather than running the file from a cloned checkout. It validates one synthetic material point, one direction/polarization and local finite-difference consistency only. It does not validate FE assembly, global ellipticity, tissue specimens or clinical biomechanics. No dependency lockfile was found or created in this audit; NumPy runtime version was 2.3.5.
+
+Next technical gate remains the B003 assembled finite-element tangent/continuation diagnosis. Do not alter the constitutive model based on the unrestricted Hessian eigenvalues alone. No production or animation changes.
