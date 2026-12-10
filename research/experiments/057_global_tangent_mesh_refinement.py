@@ -43,7 +43,7 @@ def main():
         free=np.flatnonzero(np.repeat(X[:,0]>0,3)); Kff=K[np.ix_(free,free)]
         vals=np.linalg.eigvalsh((Kff+Kff.T)/2)
         out.append(dict(n=n,tetrahedra=len(cells),nodes=len(X),free_dofs=len(free),
-                        min_eigenvalue=float(vals[0]),negative_modes_below_1e_8=int((vals < -1e-8).sum())))
+                        min_eigenvalue=float(vals[0]),negative_modes_below_1e_8=int((vals < -1e-8).sum()))))
     print(json.dumps(dict(experiment="B057",scope="same homogeneous synthetic F, fixed x=0 face, natural incremental boundary elsewhere",results=out),indent=2))
     assert all(x["min_eigenvalue"] < -1e-4 for x in out)
 if __name__=="__main__": main()
