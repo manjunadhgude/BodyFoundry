@@ -1,0 +1,26 @@
+{
+  "experiment": "B052",
+  "numpy_version": "2.3.5",
+  "seed": 20261210,
+  "tendon_ligament_state3": {
+    "full_hessian_min_eigenvalue": -0.1977571923871186,
+    "full_hessian_negative_modes": 4,
+    "rank_one_samples": 5000,
+    "rank_one_min_second_variation": 0.165886339387189,
+    "rank_one_p01": 0.20598693878027555,
+    "rank_one_negative_samples": 0
+  },
+  "tendon_state3_step_sensitivity": [
+    {"h": 0.001, "samples": 3000, "minimum": 0.1705179727, "p01": 0.1964601459, "negative_count": 0},
+    {"h": 0.0003, "samples": 3000, "minimum": 0.1636847291, "p01": 0.2228313788, "negative_count": 0},
+    {"h": 0.0001, "samples": 3000, "minimum": 0.1701539496, "p01": 0.2101363755, "negative_count": 0},
+    {"h": 0.00003, "samples": 3000, "minimum": 0.1644186330, "p01": 0.2024645011, "negative_count": 0}
+  ],
+  "all_families_states": {
+    "material_state_combinations": 15,
+    "rank_one_samples_per_combination": 5000,
+    "total_rank_one_samples": 75000,
+    "negative_sampled_rank_one_variations": 0
+  },
+  "scope": "Synthetic homogeneous material-point tests only. Random rank-one probes do not prove strong ellipticity and do not resolve assembled finite-element tangent eigenvalues."
+}
