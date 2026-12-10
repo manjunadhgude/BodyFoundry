@@ -1,0 +1,10 @@
+{
+ "experiment":"B054",
+ "numpy_version":"2.3.5",
+ "detF":1.0551080000000002,
+ "acoustic_eigenvalues":[0.15671556059403122,0.1714966341391741,9.160463288023188],
+ "direct_energy_second_difference":[0.1567155564351913,0.15671555643856053,0.15671555649021673,0.15671555700523687,0.15671555615714983],
+ "deltas":[0.01,0.003,0.001,0.0003,0.0001],
+ "max_absolute_difference":4.436881390068592e-9,
+ "scope":"Single synthetic tendon_ligament material point, one propagation direction and its minimum polarization. No FE assembly or empirical tissue validation."
+}
