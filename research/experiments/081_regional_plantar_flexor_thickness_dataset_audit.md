@@ -24,7 +24,7 @@ This is a useful small, multi-muscle, spatially resolved in-vivo deformation pro
 - Total size: 605.36 KB, suitable for a small first data acquisition.
 - Dryad's published file policy states Dryad accepts data under CC0; record page itself presents site-wide reuse notice. Treat CC0 as Dryad repository policy and retain dataset citation/README; re-check current record/file terms before redistribution.
 - Record page file link for LG_thickness.xlsx resolves to https://datadryad.org/downloads/file_stream/386316.
-- Attempted direct download of the README/file stream from the execution container: FAILED (container downloader returned failure; no HTTP body or file bytes).
+- Attempted direct download of the LG_thickness.xlsx file stream (file_stream/386316) from the execution container: FAILED (container downloader returned failure; no HTTP body or file bytes).
 - No local file, checksum, workbook parse, or numerical analysis was obtained. Do not claim the experiment ran.
 
 The dataset page provides the other exact filenames and sizes, but their direct stream URLs were not resolved in this run. Dryad API documentation describes public GET endpoints for dataset metadata, versions and files; API v2 current documented version is 2.1.0.
