@@ -152,3 +152,14 @@ New post-processing experiment: fetched V21 candidate `benchmark_020_profiles.js
 Added reproducible Node-only postprocessor `experiments/070_profile_reaction_audit.mjs` and report `experiments/070_v21_archived_contact_reaction_profile_audit.md`. This is a post-processing rerun of archived synthetic output, not a solver rerun or biological cartilage validation. It does not validate fluid transport, physiological contact or clinical accuracy.
 
 No biological files/checksums, app build, UI case mapping, independent animation review or production changes. All six priorities remain open. No external contact or expenditure. See [B070](experiments/070_v21_archived_contact_reaction_profile_audit.md).
+
+
+## B071 — AddBiomechanics evidence-scope and license audit (2026-12-11)
+
+Read B070 and the live ledger. Verified official AddBiomechanics Dataset 1.0 page: 273 participants, 71.47 motion hours, but only 57.55 hours with GRF; 15 source cohorts; >24M frames; CC BY 4.0 dataset. The page's broad prose implies force data per frame, while its source table shows GRF is available for a smaller subset of total motion hours. Any empirical force benchmark must inspect trial-level force channels/time windows and cannot assume all 71.47 hours include GRF. Published quality summary: marker error 2.17 ± 2.44 cm; linear residual 0.046 ± 0.027 BW vs 0.05 BW threshold; angular residual 0.11 ± 0.02 BW·h vs 0.10 BW·h threshold, so mean angular residual is above the stated threshold. Official dataset download route is listed, but no archive or data bytes acquired and no checksum/test run.
+
+Fetched AddBiomechanics source `LICENSE.txt` at exact tag v2.2 (release commit 05890f1). It states GPL-3.0 with an additional Stanford data-sharing agreement requiring all data generated/processed using the software to be publicly shared and a copy provided to Stanford. Do not characterize this implementation as plain GPL-only or integrate its processing pipeline before reviewing the added agreement's applicability/compatibility. No code copied.
+
+Sources: https://www.addbiomechanics.org/download_data.html ; https://doi.org/10.1007/978-3-031-73223-2_27 ; https://github.com/keenon/AddBiomechanics/tree/v2.2 ; https://github.com/keenon/AddBiomechanics/blob/v2.2/LICENSE.txt . Detailed report: [B071](experiments/071_addbiomechanics_evidence_scope_and_license_audit.md).
+
+The BodyFoundry releases API could not be freshly retrieved this run; no latest-release claim. No AddBiomechanics archive, biological tissue data or APK/source archive downloaded; no new numerical experiment, animation review or production change. No external contact or expenditure.
