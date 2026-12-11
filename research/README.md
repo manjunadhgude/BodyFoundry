@@ -163,3 +163,8 @@ Fetched AddBiomechanics source `LICENSE.txt` at exact tag v2.2 (release commit 0
 Sources: https://www.addbiomechanics.org/download_data.html ; https://doi.org/10.1007/978-3-031-73223-2_27 ; https://github.com/keenon/AddBiomechanics/tree/v2.2 ; https://github.com/keenon/AddBiomechanics/blob/v2.2/LICENSE.txt . Detailed report: [B071](experiments/071_addbiomechanics_evidence_scope_and_license_audit.md).
 
 The BodyFoundry releases API could not be freshly retrieved this run; no latest-release claim. No AddBiomechanics archive, biological tissue data or APK/source archive downloaded; no new numerical experiment, animation review or production change. No external contact or expenditure.
+
+
+## B072 — Contact-profile distribution re-execution (2026-12-11)
+
+Freshly re-executed the archived V21 profile arithmetic with strict 16-profile count, case-index ordering, six-field schema and finite-value checks; all passed. Input blob SHA `6a170623ef124ddc1a04a368ed904f72bafe8753`. Absolute force-error distribution: min 0.90609775%, median 3.39507607%, max 13.00432991%; 14/16 >2%. Correct histogram: <1% 1; 1–2% 1; 2–5% 11; 5–10% 1; >10% 2. This corrects the earlier conversational chart's 2–5% and 5–10% counts (10/2 were wrong; actual 11/1). Synthetic archived-output post-processing only; no solver rerun or biological validation. V21 remains newest returned prerelease, V20 requested baseline. Full report: [B072](experiments/072_contact_profile_distribution_reexecution.md).
