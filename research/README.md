@@ -168,3 +168,12 @@ The BodyFoundry releases API could not be freshly retrieved this run; no latest-
 ## B072 — Contact-profile distribution re-execution (2026-12-11)
 
 Freshly re-executed the archived V21 profile arithmetic with strict 16-profile count, case-index ordering, six-field schema and finite-value checks; all passed. Input blob SHA `6a170623ef124ddc1a04a368ed904f72bafe8753`. Absolute force-error distribution: min 0.90609775%, median 3.39507607%, max 13.00432991%; 14/16 >2%. Correct histogram: <1% 1; 1–2% 1; 2–5% 11; 5–10% 1; >10% 2. This corrects the earlier conversational chart's 2–5% and 5–10% counts (10/2 were wrong; actual 11/1). Synthetic archived-output post-processing only; no solver rerun or biological validation. V21 remains newest returned prerelease, V20 requested baseline. Full report: [B072](experiments/072_contact_profile_distribution_reexecution.md).
+
+
+## B073 — selective squat-label coverage audit (2026-12-11)
+
+Re-read the B050 360-case audit, B072 contact report, active research ledger and official GitHub Releases API. V21.0.0-research (published 2026-12-05) remains the newest returned release and is a prerelease; V20.0.0-development remains the requested baseline. V21 APK/source assets remain metadata-listed (233,802,584 / 220,406,092 bytes); no binary downloaded or locally hashed.
+
+New arithmetic audit of the already-recorded B002 conservative nested squat threshold: 191 examples (130 labeled correct, 61 incorrect), 5 accepted (all labeled correct), 186 abstained. Recomputed coverage 5/191 = 2.6178%; abstention 97.3822%; correct-class acceptance 5/130 = 3.8462%; accepted-set label precision 5/5 = 100% on only five accepted examples; incorrect acceptances 0/61 in this cohort. The high observed precision is achieved at extremely low coverage and is not a useful general exercise detector. It cannot validate BodyFoundry's rendered animations: no actual renders were independently reviewed, no qualified reviewer evidence is recorded, and no cross-exercise/camera/body/load generalization is established. This is arithmetic on B050's summarized counts, not a B002 rerun, row-level confusion matrix or independent review.
+
+Added [B073](experiments/073_selective_squat_label_coverage_audit.md). No source video, biological dataset, APK or source archive downloaded. No production code, animation or release changed. All six scientific validation gates remain open. No external contact or expenditure.
