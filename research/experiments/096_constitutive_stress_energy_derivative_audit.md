@@ -12,7 +12,7 @@ Reimplemented the exact B003 synthetic tendon_ligament parameter tuple (0.12, 0.
 F=[[1.08,0.07,0.01],[0.025,0.96,0.03],[0,0.02,1.02]].
 The determinant is 1.0551080000000002. Independently differentiated the scalar energy W(F) by central differences to obtain all nine stress components and compared them with the analytical stress expression used in batch_003_120.py. Also compared a mixed directional second derivative of W against the directional derivative of analytical stress.
 
-Runtime: Python scientific stack (NumPy); exact NumPy version was not captured in this execution, so version-pinned reproduction remains outstanding. No external data or source download was needed for the equations, which were transcribed from the retrieved committed B003 source.
+Runtime: Python 3.13.5, NumPy 2.3.5. No SciPy dependency was used. No external data or source download was needed for the equations, which were transcribed from the retrieved committed B003 source.
 
 ## Results
 
