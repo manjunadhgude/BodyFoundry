@@ -1,0 +1,8 @@
+{
+  "case_count": 12,
+  "minimum_sampled_axis_acoustic_eigenvalue": 0.11767220227734686,
+  "maximum_major_symmetry_defect_inf_norm": 0.000005822165666913293,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scope": "synthetic material-point diagnostic; 3 coordinate directions only"
+}
