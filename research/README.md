@@ -664,3 +664,14 @@ Inspected B003's exact synthetic energy-function tuples: active_muscle (.10,.02,
 Added and executed standard-library Python audit. Three family tuple-shape checks, nonnegative checks and five human-summary reference checks passed. The key gate correctly rejects dimensional comparison because coefficient units/calibration are absent. No parameter fitting, raw specimen data analysis or FE run. No V20 source archive bytes were acquired, so V20 material definitions remain unaudited. No new muscle, ligament, cartilage, animation or empirical contact validation.
 
 See [B132 report](experiments/132_constitutive_parameter_provenance_audit.md) and [executable audit](experiments/132_constitutive_parameter_provenance_audit.py). Research-only; no APK or production change, external contact or expenditure.
+
+
+## B133 — synthetic material-point acoustic-tensor audit (2026-12-14)
+
+Re-read B132, B128 and the current research ledger; freshly queried Releases API and branches. V21.0.0-research remains newest published prerelease; V20.0.0-development remains baseline. V21 source ZIP is listed at 220,406,092 bytes with GitHub-reported SHA-256 ac14ce57...0c3208e1; no local binary checksum/extraction was possible through the text-only connector.
+
+Inspected complete B003 energy/stress implementation and independently reproduced its six-parameter synthetic energy expression. Executed a new NumPy material-point finite-difference diagnostic (Python 3.13.5, NumPy 2.3.5): 3 families × 4 states (identity, isochoric axial +12%, isochoric axial -6%, simple shear 12%) = 12 cases. Central energy-to-stress step 1e-6; stress-to-tangent step 2e-5. Acoustic tensor checked only along e1/e2/e3. All 12 cases had positive minimum eigenvalues across these three directions; minimum 0.1176722023 synthetic units. Maximum major-symmetry defect of finite-difference tangent 5.8222e-6. All det(F)>0. At identity, active_muscle stress norm is 0.050000075 due to B003 T=0.05 linear fibre-tension term, while tendon_ligament and cartilage_solid are approximately stress-free. This identifies an unresolved activation/reference-state semantic: source does not specify whether this is intentional active prestress. It must not be assumed to be passive stress-free reference.
+
+This is a restricted local numerical diagnostic, not proof of global strong ellipticity, not a reproduction of the B003 assembled FE solver, and not tissue validation. Three directions and four states do not cover all propagation directions/polarizations. No dimensional comparison with MPa. No biological data, FE equilibrium/contact or animation review.
+
+Artifacts: [B133 script](experiments/133_material_point_acoustic_audit.py), [report](experiments/133_material_point_acoustic_audit.md), [results JSON](experiments/133_material_point_acoustic_audit_results.json). No production/APK/animation change, external contact or expenditure.
