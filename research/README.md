@@ -524,3 +524,14 @@ Force relative errors from stored results range 0.9061% (case 9) to 13.0043% (ca
 Added standalone exact diagnostic and report: [B116 script](experiments/116_exact_continuous_gap_audit.py), [B116 report](experiments/116_exact_continuous_gap_audit.md). Algorithm was executed in the tool runtime against actual fetched archived JSON and all 16 cases; the committed Python script was not executed from a local checkout. No external biological data, tissue fit, animation review or APK build. Original Android source remains absent from V21 candidate Git tree. No production/animation changes, external contact or expenditure.
 
 Sources: V21 candidate benchmark script, profiles and results at commit 9e6acaf2b15e9212b7a76b76abbed70a35d7f908. Next: run the archived solver only after retrieving a pinned environment; compare segment-level/curved-surface contact constraints against current linear interpolation and rerun all 16 cases while preserving force, energy, complementarity and gap checks. Do not silently loosen the gap tolerance.
+
+
+## B117 — geometric contact remedy screening (2026-12-13)
+
+Re-read the live ledger through B116, B116 report/script and V21 candidate archived solver/profile/result files. Fresh official Releases API confirms V21.0.0-research (2026-12-05, prerelease) newest; V20.0.0-development next; both prereleases. V20 remains requested baseline.
+
+Executed exact analytical post-processing on all 16 archived synthetic radial profiles. Evaluated each piecewise-linear segment endpoints and stationary point. Baseline gaps positive in 16/16. Ideal parabolic obstacle-conforming reconstruction is gap-free by construction; minimum local lift at the worst point has maximum 7.8125e-5 mm. Archived Hertz force-relative errors remain 0.9061%–13.0043%. This does not insert either remedy into FE assembly or re-solve equilibrium; force/energy, complementarity, convergence and solver-level continuous-gap acceptance remain open. Synthetic geometry only, not cartilage validation.
+
+Added `117_contact_remedy_screen.py` and `117_contact_remedy_screen.md`. The analytical calculation was executed in the tool runtime against retrieved archived JSON; committed Python script not locally executed from checkout. Inputs pinned by blob SHA in report. No measured tissue dataset, muscle/tendon/ligament validation or independent animation review. V21 candidate tree still lacks Android application source; no production/APK/animation change, external contact or expenditure.
+
+Next: implement a correction inside FE assembly and rerun all 16 solver cases with unchanged force, energy, complementarity and continuous-gap gates.
