@@ -535,3 +535,14 @@ Executed exact analytical post-processing on all 16 archived synthetic radial pr
 Added `117_contact_remedy_screen.py` and `117_contact_remedy_screen.md`. The analytical calculation was executed in the tool runtime against retrieved archived JSON; committed Python script not locally executed from checkout. Inputs pinned by blob SHA in report. No measured tissue dataset, muscle/tendon/ligament validation or independent animation review. V21 candidate tree still lacks Android application source; no production/APK/animation change, external contact or expenditure.
 
 Next: implement a correction inside FE assembly and rerun all 16 solver cases with unchanged force, energy, complementarity and continuous-gap gates.
+
+
+## B118 — continuous-gap-feasible nodal lift projection (2026-12-13)
+
+Inspected B117 script/report, live research ledger, V21 candidate benchmark_020.py and exact archived profile/result JSON at commit `9e6acaf2b15e9212b7a76b76abbed70a35d7f908`. Rechecked research branch existence. A fresh release-list response was not obtained this run; V21.0.0-research remains the last previously verified newest prerelease, with V20.0.0-development the requested baseline.
+
+Corrected a limitation in B117: its reported "minimum local lift" was only the maximum scalar gap and not a continuous FE correction field. With the existing Q1 top-edge interpolation, an isolated interior lift is not representable unless a new DOF or constraint is introduced; curved obstacle geometry alone does not curve the deformable Q1 boundary.
+
+Added and executed `118_nodal_lift_projection.py` against all 16 actual archived synthetic profiles. The greedy sequential projection raises both endpoint nodal displacements of the current worst violating interval by the exact violation, then recomputes all segment maxima. Results: 16/16 reach <=1e-12 mm gap; maximum initial gap 7.8125e-5 mm; maximum final gap 1.734723475976807e-18 mm; maximum individual nodal lift 1.220703125e-4 mm; 4–20 iterations per profile. This is geometry-only post-processing; it is not a globally minimal correction, not mechanically equilibrated, and archived force errors are unchanged rather than recomputed. No force, energy, complementarity, Jacobian or FE convergence claim.
+
+Artifacts: [B118 script](experiments/118_nodal_lift_projection.py), [B118 report](experiments/118_nodal_lift_projection.md). Input profile/result blob SHAs: `6a170623ef124ddc1a04a368ed904f72bafe8753`, `133dce24793b8b7b2d1cafb75ec6e35b51b82473`. The next solver-level approach is a segment-stationary-point cutting-plane constraint assembled from Q1 shape weights, followed by re-equilibration and unchanged acceptance gates. No raw biological data, APK build, rendered-animation review or production change. No external contact or expenditure.
