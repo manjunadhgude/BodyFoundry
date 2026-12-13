@@ -653,3 +653,14 @@ Freshly extracted five regional mean elastic-modulus, UTS and failure-strain val
 Full-text statistical methods report 246 tendon samples but only 8 donors, with a random donor intercept; authors state eight donors precluded adequate age/sex adjustment. Upper- and lower-limb papers use the same donor cohort, not independent replication. Dataverse DOI 10.7910/DVN/LXN3EH and publisher supplement are confirmed; the 426.28 KB XLSX/204.58 KB DOCX are listed and OA supplements inherit CC BY 4.0. Direct supplement and Dataverse downloads failed (web access/robot block; container DNS failure); no raw workbook bytes or hash obtained. No model fitted. No new muscle, ligament, cartilage, animation or FE result.
 
 See [B131](experiments/131_published_tendon_summary_reference_audit.md) and [executable audit](experiments/131_published_tendon_summary_reference_audit.py). No APK/production changes, external contact or expenditure.
+
+
+## B132 — constitutive parameter provenance and comparability audit (2026-12-14)
+
+Fresh GitHub Releases API verification: V21.0.0-research (published 2026-12-05) remains newest returned prerelease; V20.0.0-development (2026-12-04) is the requested baseline. V21 source ZIP is listed at 220,406,092 bytes with GitHub asset digest sha256:ac14ce57b79226381400512c9eedce4802d9970f33620151fa02b3670c3208e1 (not locally recalculated). V20 main-branch tree contains README.md only; its source is a release ZIP asset, not available as source files in main. research/v21-candidate contains research scripts, not full Android source.
+
+Inspected B003's exact synthetic energy-function tuples: active_muscle (.10,.02,5,.3,4,.05), tendon_ligament (.12,.05,10,3,5,0), cartilage_solid (.30,.12,15,0,1,0), ordered (mu,nu,K,k,b,T). Source explicitly labels coefficients synthetic and provides no physical unit declaration or empirical calibration provenance. These are not Young's modulus values. A direct numerical comparison to Blaker et al. human regional means (623.45–798.88 MPa) is dimensionally invalid. V21 benchmark_020 uses E=1 N/mm² (=1 MPa) within a separate synthetic contact benchmark; it is not a tendon parameter and is not measured cartilage data.
+
+Added and executed standard-library Python audit. Three family tuple-shape checks, nonnegative checks and five human-summary reference checks passed. The key gate correctly rejects dimensional comparison because coefficient units/calibration are absent. No parameter fitting, raw specimen data analysis or FE run. No V20 source archive bytes were acquired, so V20 material definitions remain unaudited. No new muscle, ligament, cartilage, animation or empirical contact validation.
+
+See [B132 report](experiments/132_constitutive_parameter_provenance_audit.md) and [executable audit](experiments/132_constitutive_parameter_provenance_audit.py). Research-only; no APK or production change, external contact or expenditure.
