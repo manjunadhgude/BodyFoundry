@@ -597,3 +597,14 @@ Attempted to inspect the SimTK FRS download page, but browser access returned an
 Sources: https://doi.org/10.1371/journal.pcbi.1011462 ; https://github.com/stanfordnmbl/opencap-core/blob/main/ReproducePaperResults/labValidationVideosToKinematics.py ; https://github.com/stanfordnmbl/opencap-core ; https://github.com/stanfordnmbl/opencap-processing ; https://simtk.org/frs/?group_id=2385
 
 No tissue specimen validation, FE solver rerun, classifier reproduction, animation review, APK build, production change, external contact or expenditure.
+
+
+## B125 — release asset and source-availability reconciliation (2026-12-13)
+
+Re-read live ledger through B124, B124 OpenCap audit, V21 benchmark_020 source/report/profile/results and official Releases API. Fresh API confirms V21.0.0-research (2026-12-05, prerelease) newest returned; V20.0.0-development (2026-12-04, prerelease) remains requested baseline.
+
+Important correction to prior status: the official V21 release explicitly attaches `BodyFoundry-V21-source.zip` (220,406,092 bytes; GitHub asset digest sha256:ac14ce57b79226381400512c9eedce4802d9970f33620151fa02b3670c3208e1) and `V21-SHA256SUMS.txt`; V20 similarly attaches a 220,303,572-byte source ZIP and checksum manifest. Therefore the original app source is published as a release asset; saying it is absent is inaccurate. The connector can fetch UTF-8 repository files but not binary assets, and browser access to release pages/assets returned an internal access error. No ZIP was materialized, locally hashed, extracted or built. Correct status: source archive published, binary acquisition/build not achieved.
+
+Inspected V21 `benchmark_020.py` blob 286194ac2ed6ca8e9ff81be3746b799447ca8309, report and archived profile/results JSON. Source confirms Q1 axisymmetric linear-elastic FE with nodal unilateral contact active-set: negative active reactions remove constraints; violating inactive nodal gaps add constraints; cycle/nonconvergence checks; nodal nonpenetration, reaction sign, force balance, free residual and positive sampled Jacobian gates. Between-node gap is separately measured by linear interpolation over 4,001 radii, confirming that nodal constraints alone do not guarantee continuous boundary nonpenetration. The source labels itself synthetic single-phase elasticity, not biphasic cartilage or biological validation. No solver re-execution or new numerical result in B125.
+
+Full report: [B125](experiments/125_release_asset_source_access_reconciliation.md). Next: acquire published source ZIP, verify local SHA-256 against manifest, inspect project/dependencies, execute exact benchmark_020 baseline, then modify active-set constraints. No production/APK/animation changes, external contact or expenditure.
