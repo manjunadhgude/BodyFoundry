@@ -644,3 +644,12 @@ Upper-limb data access: Harvard Dataverse Dataset 2 DOI 10.7910/DVN/LXN3EH, link
 Scope caution: inspected methods establish tensile-to-failure endpoints and morphology, not cyclic hysteresis or stress-relaxation traces. Do not use these summary endpoints to calibrate rate-dependent models. The separate 2026 Unipd foot-tendon workbook remains the raw time-series candidate, but binary access remains blocked. No specimen-level fitting or new biological accuracy result.
 
 No new model/FE experiment or animation review. Fresh GitHub Releases retrieval failed; last verified release state remains V21.0.0-research prerelease (2026-12-05), with V20.0.0-development as requested baseline. No APK build, production change, external contact or expenditure. Full report: [B130](experiments/130_paired_upper_lower_limb_tendon_cohort_audit.md).
+
+
+## B131 — published tendon summary reference audit (2026-12-14)
+
+Freshly extracted five regional mean elastic-modulus, UTS and failure-strain values from the full text of Blaker et al. 2026 (DOI 10.1177/23259671261425673). Added and locally executed standard-library script `131_published_tendon_summary_reference_audit.py`. Five-region schema and positivity checks passed. Derived elastic-modulus max/min ratio 1.281385836875451 (range 175.43 MPa); UTS max/min ratio 2.961315869631435 (range 64.39 MPa). These are arithmetic checks on published group means, not raw-data analysis or model validation. They show substantial regional heterogeneity and argue against assuming one universal tensile-strength parameter without tissue-specific evaluation.
+
+Full-text statistical methods report 246 tendon samples but only 8 donors, with a random donor intercept; authors state eight donors precluded adequate age/sex adjustment. Upper- and lower-limb papers use the same donor cohort, not independent replication. Dataverse DOI 10.7910/DVN/LXN3EH and publisher supplement are confirmed; the 426.28 KB XLSX/204.58 KB DOCX are listed and OA supplements inherit CC BY 4.0. Direct supplement and Dataverse downloads failed (web access/robot block; container DNS failure); no raw workbook bytes or hash obtained. No model fitted. No new muscle, ligament, cartilage, animation or FE result.
+
+See [B131](experiments/131_published_tendon_summary_reference_audit.md) and [executable audit](experiments/131_published_tendon_summary_reference_audit.py). No APK/production changes, external contact or expenditure.
