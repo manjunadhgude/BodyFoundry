@@ -1,0 +1,165 @@
+{
+  "experiment": "B119",
+  "classification": "Independent JS re-execution of B118 geometry-only projection; not FE solve",
+  "input_profile_blob": "6a170623ef124ddc1a04a368ed904f72bafe8753",
+  "input_results_blob": "133dce24793b8b7b2d1cafb75ec6e35b51b82473",
+  "case_count": 16,
+  "passes": 16,
+  "max_initial_gap_mm": 0.00007812500000000007,
+  "max_final_gap_mm": 1.734723475976807e-18,
+  "max_node_lift_mm": 0.0001220703125,
+  "min_iterations": 4,
+  "max_iterations": 20,
+  "cases": [
+    {
+      "case": 0,
+      "nodes": 9,
+      "iterations": 4,
+      "initial_gap_mm": 0.00007812500000000007,
+      "final_gap_mm": 0,
+      "max_node_lift_mm": 0.0001220703125,
+      "sum_node_lift_mm": 0.00043643951416015396
+    },
+    {
+      "case": 1,
+      "nodes": 17,
+      "iterations": 6,
+      "initial_gap_mm": 0.00001953125000000132,
+      "final_gap_mm": 0,
+      "max_node_lift_mm": 0.000030517578125,
+      "sum_node_lift_mm": 0.00018723487854004073
+    },
+    {
+      "case": 2,
+      "nodes": 33,
+      "iterations": 10,
+      "initial_gap_mm": 0.000004882812500000763,
+      "final_gap_mm": 0,
+      "max_node_lift_mm": 0.000007629394531251735,
+      "sum_node_lift_mm": 0.00008587121963501802
+    },
+    {
+      "case": 3,
+      "nodes": 65,
+      "iterations": 20,
+      "initial_gap_mm": 0.0000012207031250006245,
+      "final_gap_mm": 1.734723475976807e-18,
+      "max_node_lift_mm": 0.0000019073486328142347,
+      "sum_node_lift_mm": 0.00004186749458313238
+    },
+    {
+      "case": 4,
+      "nodes": 33,
+      "iterations": 10,
+      "initial_gap_mm": 0.000004882812500000763,
+      "final_gap_mm": 0,
+      "max_node_lift_mm": 0.000007629394531251735,
+      "sum_node_lift_mm": 0.00008587121963501802
+    },
+    {
+      "case": 5,
+      "nodes": 33,
+      "iterations": 10,
+      "initial_gap_mm": 0.000004882812500000763,
+      "final_gap_mm": 0,
+      "max_node_lift_mm": 0.000007629394531251735,
+      "sum_node_lift_mm": 0.00008587121963501802
+    },
+    {
+      "case": 6,
+      "nodes": 33,
+      "iterations": 10,
+      "initial_gap_mm": 0.000004882812500000763,
+      "final_gap_mm": 0,
+      "max_node_lift_mm": 0.000007629394531251735,
+      "sum_node_lift_mm": 0.00008587121963501802
+    },
+    {
+      "case": 7,
+      "nodes": 33,
+      "iterations": 10,
+      "initial_gap_mm": 0.000004882812500000763,
+      "final_gap_mm": 0,
+      "max_node_lift_mm": 0.000007629394531251735,
+      "sum_node_lift_mm": 0.00008587121963501802
+    },
+    {
+      "case": 8,
+      "nodes": 33,
+      "iterations": 10,
+      "initial_gap_mm": 0.000004882812500000763,
+      "final_gap_mm": 0,
+      "max_node_lift_mm": 0.000007629394531251735,
+      "sum_node_lift_mm": 0.00008587121963501802
+    },
+    {
+      "case": 9,
+      "nodes": 65,
+      "iterations": 20,
+      "initial_gap_mm": 0.0000012207031250006245,
+      "final_gap_mm": 1.734723475976807e-18,
+      "max_node_lift_mm": 0.0000019073486328142347,
+      "sum_node_lift_mm": 0.00004186749458313238
+    },
+    {
+      "case": 10,
+      "nodes": 33,
+      "iterations": 10,
+      "initial_gap_mm": 0.000004882812500000763,
+      "final_gap_mm": 0,
+      "max_node_lift_mm": 0.000007629394531251735,
+      "sum_node_lift_mm": 0.00008587121963501802
+    },
+    {
+      "case": 11,
+      "nodes": 33,
+      "iterations": 10,
+      "initial_gap_mm": 0.000004882812500000763,
+      "final_gap_mm": 0,
+      "max_node_lift_mm": 0.000007629394531251735,
+      "sum_node_lift_mm": 0.00008587121963501802
+    },
+    {
+      "case": 12,
+      "nodes": 33,
+      "iterations": 10,
+      "initial_gap_mm": 0.000004882812500000763,
+      "final_gap_mm": 0,
+      "max_node_lift_mm": 0.000007629394531251735,
+      "sum_node_lift_mm": 0.00008587121963501802
+    },
+    {
+      "case": 13,
+      "nodes": 33,
+      "iterations": 10,
+      "initial_gap_mm": 0.000004882812500000763,
+      "final_gap_mm": 0,
+      "max_node_lift_mm": 0.000007629394531251735,
+      "sum_node_lift_mm": 0.00008587121963501802
+    },
+    {
+      "case": 14,
+      "nodes": 33,
+      "iterations": 10,
+      "initial_gap_mm": 0.000004882812500000763,
+      "final_gap_mm": 0,
+      "max_node_lift_mm": 0.000007629394531251735,
+      "sum_node_lift_mm": 0.0000815987586975167
+    },
+    {
+      "case": 15,
+      "nodes": 33,
+      "iterations": 10,
+      "initial_gap_mm": 0.000004882812500000763,
+      "final_gap_mm": 0,
+      "max_node_lift_mm": 0.000007629394531251735,
+      "sum_node_lift_mm": 0.00008587121963501802
+    }
+  ],
+  "limitations": [
+    "No FE re-equilibration",
+    "No post-correction force/stress/energy recomputation",
+    "No complementarity or Jacobian retest",
+    "No measured tissue data"
+  ]
+}
