@@ -563,3 +563,14 @@ Inspected ledger through B119, B119 report, B050 historical batch audit and B003
 
 
 2026-12-13 (B121): verified the exact Mendeley V2 Cartilage Creep Duration Dataset record and CC BY 4.0 licence, with 20 bovine specimens, confined/unconfined protocols, 10 Hz force/displacement records over 5 h, MAT + raw CSV package, and linked 2025 primary article. Extracted paper-reported equilibrium times (71 ± 23 min confined; 94 ± 25 min unconfined) and model-fit R² (0.997 ± 0.003 confined; 0.96 ± 0.02 unconfined) as literature reference values only, not BodyFoundry results. Browser page exposed Download All but not direct file URLs; container DNS blocked Mendeley API, so no binary data, hashes, parser run or specimen fitting. This upgrades the previously known candidate into a precise, licensed empirical acquisition target but does not close cartilage validation. See [B121](experiments/121_cartilage_creep_v2_empirical_dataset_gate.md).
+
+
+## B122 — cartilage donor clustering, test-order and recovery audit (2026-12-13)
+
+Re-read the live ledger through B121, B121 acquisition gate, B105/B106 Mendeley access corrections and V21 benchmark_020. Fresh GitHub Releases API and branch list confirm V21.0.0-research remains newest returned prerelease; V20.0.0-development remains baseline. Inspected the complete publisher-version 2025 Seiferheld et al. paper PDF (CC BY 4.0) and V2 dataset page.
+
+New methodological finding: 20 plugs came from only 3 bovine knees; every specimen underwent both confined and unconfined tests (20 within-specimen pairs), with test order counterbalanced 10/10. The second test began the next day, 24 h after the first test was initiated; the paper reports approximately 4.5% reduction in initial thickness from first to second test in both order groups (p<0.05). This is a measurable carryover/baseline shift, so the 24 h PBS interval cannot be assumed to restore original baseline. A separate 4-specimen secondary recovery study used 0.03 MPa for 10 h and recovered to 94.1±1.1% (confined) and 91.6±3.1% (unconfined); this is not the main cohort's retest protocol.
+
+Implication: model validation must retain specimen pairing, order, initial thickness and donor-knee clustering; report first-test-only and order-stratified sensitivity. Three donor clusters are insufficient for strong population-level donor generalization. Do not call n=20 independent donors or mix the 4-sample recovery sub-study into the primary paired cohort. Full report: [B122](experiments/122_cartilage_donor_order_recovery_audit.md).
+
+No raw Mendeley files were downloaded or fitted; no file hash or new biological prediction score. Official Mendeley API docs identify dataset metadata/file download routes as OAuth2-authorized; no token was available, and no credentials were requested. No FE solver, APK, production or animation change; no external contact or expenditure.
