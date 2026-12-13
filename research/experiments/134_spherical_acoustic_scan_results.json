@@ -1,0 +1,42 @@
+{
+  "method": "512-point Fibonacci sphere; symmetrized acoustic tensor; min eigenvalue includes polarization minimization",
+  "environment": "Python 3.13.5; NumPy 2.3.5",
+  "cases": 12,
+  "directions_per_case_per_step": 512,
+  "step_pairs": [
+    [
+      0.000001,
+      0.00002
+    ],
+    [
+      5e-7,
+      0.00001
+    ],
+    [
+      0.000002,
+      0.00004
+    ]
+  ],
+  "minimum_acoustic_eigenvalue": 0.1176723653865596,
+  "maximum_step_sensitivity": 0.000008266254609534673,
+  "reference_activation_comparison": {
+    "T_0_05_stress_norm": 0.050000075,
+    "T_0_stress_norm": 7.5e-8
+  },
+  "state_matrix": [
+    "identity",
+    "axial_12pct",
+    "compression_6pct",
+    "shear_12pct"
+  ],
+  "families": [
+    "active_muscle",
+    "tendon_ligament",
+    "cartilage_solid"
+  ],
+  "limitations": [
+    "Finite spherical sample, not proof of strong ellipticity",
+    "Synthetic material points only; no FE assembly/contact",
+    "Coefficients lack physical units and empirical calibration"
+  ]
+}
