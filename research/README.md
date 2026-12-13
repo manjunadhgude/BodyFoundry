@@ -675,3 +675,14 @@ Inspected complete B003 energy/stress implementation and independently reproduce
 This is a restricted local numerical diagnostic, not proof of global strong ellipticity, not a reproduction of the B003 assembled FE solver, and not tissue validation. Three directions and four states do not cover all propagation directions/polarizations. No dimensional comparison with MPa. No biological data, FE equilibrium/contact or animation review.
 
 Artifacts: [B133 script](experiments/133_material_point_acoustic_audit.py), [report](experiments/133_material_point_acoustic_audit.md), [results JSON](experiments/133_material_point_acoustic_audit_results.json). No production/APK/animation change, external contact or expenditure.
+
+
+## B134 — deterministic spherical acoustic scan (2026-12-14)
+
+Re-read B133 code/report/results and ledger through B133. Latest release state remains V21.0.0-research prerelease (2026-12-05) as last verified; fresh release check inconclusive. V20.0.0-development remains baseline. V21 source ZIP digest remains server-reported only; no binary extraction/local checksum.
+
+Executed a broader material-point diagnostic reproducing B003's synthetic energy law. For 3 families × 4 states, evaluated the symmetrized acoustic tensor over 512 deterministic Fibonacci-sphere directions, minimizing eigenvalue over polarization, with three finite-difference step pairs. Python 3.13.5 / NumPy 2.3.5. 12 cases × 512 directions × 3 step pairs = 18,432 directional evaluations. All sampled minima positive; global minimum 0.1176723654 synthetic units (active muscle, axial compression). Maximum step-pair sensitivity in minimum eigenvalue 8.2663e-6. This is finite directional coverage, not proof of global strong ellipticity.
+
+Compared active-muscle reference stress with T=0.05 versus T=0 diagnostic counterfactual: stress norm 0.050000075 versus approximately 7.5e-8. The linear fibre-tension term explains the nonzero reference stress mathematically; intended activation semantics remain unspecified. No original parameter changed. No FE assembly/contact, empirical data fit, animation review, or biological validation. No production/APK changes, external contact or expenditure.
+
+Artifacts: [B134 script](experiments/134_spherical_acoustic_scan.py), [report](experiments/134_spherical_acoustic_scan.md), [results](experiments/134_spherical_acoustic_scan_results.json).
