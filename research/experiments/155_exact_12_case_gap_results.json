@@ -1,0 +1,165 @@
+{
+  "experiment": "B155 exact straight-Q4-edge gap audit across 12 crossed Hertz cases",
+  "parameters": {
+    "mesh": [
+      8,
+      16,
+      32
+    ],
+    "domain_radii": [
+      10,
+      30,
+      60,
+      120
+    ],
+    "E_N_per_mm2": 1,
+    "nu": 0.3,
+    "R_mm": 100,
+    "indentation_mm": 0.01
+  },
+  "checks": {
+    "twelve_unique_cases": true,
+    "finite_exact_gap_all_cases": true,
+    "exact_min_matches_dense_2001_within_1e_12_mm": true,
+    "positive_penetration_all_cases": true,
+    "free_residual_below_1e_8_N": true,
+    "force_balance_below_1e_8_N": true,
+    "complementarity_below_1e_8_Nmm": true,
+    "active_set_converged": true
+  },
+  "summary": {
+    "max_penetration_by_mesh_mm": {
+      "8": 0.000019531250000000868,
+      "16": 0.0000048828125000010885,
+      "32": 0.0000012207031250010582
+    },
+    "max_exact_vs_dense_difference_mm": 4.506215279392878e-19,
+    "force_error_range_pct": [
+      0.9060977498871007,
+      10.80377168199584
+    ]
+  },
+  "rows": [
+    {
+      "mesh": 8,
+      "domain_radii": 10,
+      "max_exact_penetration_mm": 0.000019531250000000868,
+      "worst_radius_mm": 0.0625,
+      "force_error_pct": 10.80377168199584,
+      "free_residual_N": 6.77e-17,
+      "force_balance_N": 2.78e-17,
+      "iterations": 3
+    },
+    {
+      "mesh": 8,
+      "domain_radii": 30,
+      "max_exact_penetration_mm": 0.000019531250000000868,
+      "worst_radius_mm": 0.0625,
+      "force_error_pct": 3.563924006593533,
+      "free_residual_N": 3.4e-16,
+      "force_balance_N": 1.33e-15,
+      "iterations": 3
+    },
+    {
+      "mesh": 8,
+      "domain_radii": 60,
+      "max_exact_penetration_mm": 0.000019531250000000868,
+      "worst_radius_mm": 0.0625,
+      "force_error_pct": 1.8911070910755123,
+      "free_residual_N": 5.41e-16,
+      "force_balance_N": 2.54e-15,
+      "iterations": 3
+    },
+    {
+      "mesh": 8,
+      "domain_radii": 120,
+      "max_exact_penetration_mm": 0.000019531250000000868,
+      "worst_radius_mm": 0.0625,
+      "force_error_pct": 1.0741787014960849,
+      "free_residual_N": 1.36e-15,
+      "force_balance_N": 8.76e-15,
+      "iterations": 3
+    },
+    {
+      "mesh": 16,
+      "domain_radii": 10,
+      "max_exact_penetration_mm": 0.0000048828125000010885,
+      "worst_radius_mm": 0.40625,
+      "force_error_pct": 10.506277337607088,
+      "free_residual_N": 2.31e-16,
+      "force_balance_N": 3.27e-15,
+      "iterations": 4
+    },
+    {
+      "mesh": 16,
+      "domain_radii": 30,
+      "max_exact_penetration_mm": 0.0000048828125000010885,
+      "worst_radius_mm": 0.40625,
+      "force_error_pct": 3.3950760736635317,
+      "free_residual_N": 7.36e-16,
+      "force_balance_N": 1.98e-15,
+      "iterations": 4
+    },
+    {
+      "mesh": 16,
+      "domain_radii": 60,
+      "max_exact_penetration_mm": 0.0000048828125000010885,
+      "worst_radius_mm": 0.40625,
+      "force_error_pct": 1.7510685066294236,
+      "free_residual_N": 1.97e-15,
+      "force_balance_N": 1.79e-14,
+      "iterations": 4
+    },
+    {
+      "mesh": 16,
+      "domain_radii": 120,
+      "max_exact_penetration_mm": 0.0000048828125000010885,
+      "worst_radius_mm": 0.40625,
+      "force_error_pct": 0.9465239897541053,
+      "free_residual_N": 3.89e-15,
+      "force_balance_N": 2.31e-14,
+      "iterations": 4
+    },
+    {
+      "mesh": 32,
+      "domain_radii": 10,
+      "max_exact_penetration_mm": 0.0000012207031250010582,
+      "worst_radius_mm": 0.328125,
+      "force_error_pct": 10.494358609225753,
+      "free_residual_N": 4.44e-16,
+      "force_balance_N": 2.02e-14,
+      "iterations": 5
+    },
+    {
+      "mesh": 32,
+      "domain_radii": 30,
+      "max_exact_penetration_mm": 0.0000012207031250010582,
+      "worst_radius_mm": 0.328125,
+      "force_error_pct": 3.3354480212532263,
+      "free_residual_N": 1.69e-15,
+      "force_balance_N": 4.72e-14,
+      "iterations": 5
+    },
+    {
+      "mesh": 32,
+      "domain_radii": 60,
+      "max_exact_penetration_mm": 0.0000012207031250010582,
+      "worst_radius_mm": 0.328125,
+      "force_error_pct": 1.7039819438216548,
+      "free_residual_N": 4.39e-15,
+      "force_balance_N": 1.64e-13,
+      "iterations": 5
+    },
+    {
+      "mesh": 32,
+      "domain_radii": 120,
+      "max_exact_penetration_mm": 0.0000012207031250010582,
+      "worst_radius_mm": 0.328125,
+      "force_error_pct": 0.9060977498871007,
+      "free_residual_N": 9.21e-15,
+      "force_balance_N": 3.87e-13,
+      "iterations": 5
+    }
+  ],
+  "limitations": "Synthetic homogeneous isotropic small-strain linear-elastic contact. Exactness applies to the straight Q4 boundary-edge displacement trace against a parabolic obstacle only; not curved geometry, continuous contact integration, cartilage biphasic mechanics or physiological tissue validation."
+}
