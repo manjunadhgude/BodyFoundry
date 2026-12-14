@@ -1,0 +1,19 @@
+{
+  "benchmark": "Seiferheld et al. 2025, unconfined Zener summary means",
+  "equation": "eps(t)=sigma/E1 + sigma/E2*(1-exp(-t/tau))",
+  "stress_MPa": 1.0,
+  "results": {
+    "five_hour_fit": {
+      "parameters": {"E1_MPa": 3.6, "E2_MPa": 3.2, "tau_s": 1688.0},
+      "strain": {"0": 0.2777777777777778, "60": 0.2886905022106045, "3600": 0.55324130983275, "18000": 0.5902704706327591}
+    },
+    "one_hour_fit": {
+      "parameters": {"E1_MPa": 4.7, "E2_MPa": 3.2, "tau_s": 781.0},
+      "strain": {"0": 0.2127659574468085, "60": 0.23587461873731558, "3600": 0.522154381176353, "18000": 0.525265957416224}
+    }
+  },
+  "five_hour_minus_one_hour_fit_extrapolated_strain_at_5h": 0.06500451321653511,
+  "assertions": 4,
+  "status": "passed",
+  "scope": "equation and published-mean arithmetic only; not raw-data fitting or empirical validation"
+}
