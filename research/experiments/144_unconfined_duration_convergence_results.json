@@ -1,0 +1,135 @@
+{
+  "source": "Seiferheld et al. 2025, Table 3, unconfined Zener model; published summary means",
+  "reference_5h": {
+    "E1": 3.6,
+    "E2": 3.2,
+    "tau": 1688
+  },
+  "gate_definition": "R2 >= 0.90 and absolute relative error <= 10% for E1, E2, tau against 5-hour estimate",
+  "gate_first_pass_minutes": 240,
+  "rows": [
+    {
+      "minutes": 15,
+      "E1": 6.5,
+      "E2": 3.6,
+      "tau": 287,
+      "r2": -3.92,
+      "rmse": 0.14,
+      "rel_error_pct": {
+        "E1": 80.55555555555554,
+        "E2": 12.499999999999996,
+        "tau": 82.99763033175356
+      }
+    },
+    {
+      "minutes": 30,
+      "E1": 5.5,
+      "E2": 3.3,
+      "tau": 482,
+      "r2": -1.03,
+      "rmse": 0.09,
+      "rel_error_pct": {
+        "E1": 52.77777777777778,
+        "E2": 3.124999999999989,
+        "tau": 71.44549763033176
+      }
+    },
+    {
+      "minutes": 45,
+      "E1": 5,
+      "E2": 3.2,
+      "tau": 644,
+      "r2": -0.04,
+      "rmse": 0.06,
+      "rel_error_pct": {
+        "E1": 38.888888888888886,
+        "E2": 0,
+        "tau": 61.84834123222749
+      }
+    },
+    {
+      "minutes": 60,
+      "E1": 4.7,
+      "E2": 3.2,
+      "tau": 781,
+      "r2": 0.4,
+      "rmse": 0.05,
+      "rel_error_pct": {
+        "E1": 30.555555555555557,
+        "E2": 0,
+        "tau": 53.732227488151665
+      }
+    },
+    {
+      "minutes": 90,
+      "E1": 4.3,
+      "E2": 3.2,
+      "tau": 998,
+      "r2": 0.75,
+      "rmse": 0.03,
+      "rel_error_pct": {
+        "E1": 19.444444444444436,
+        "E2": 0,
+        "tau": 40.87677725118483
+      }
+    },
+    {
+      "minutes": 120,
+      "E1": 4.1,
+      "E2": 3.2,
+      "tau": 1165,
+      "r2": 0.87,
+      "rmse": 0.02,
+      "rel_error_pct": {
+        "E1": 13.888888888888875,
+        "E2": 0,
+        "tau": 30.983412322274884
+      }
+    },
+    {
+      "minutes": 180,
+      "E1": 3.8,
+      "E2": 3.2,
+      "tau": 1405,
+      "r2": 0.94,
+      "rmse": 0.01,
+      "rel_error_pct": {
+        "E1": 5.555555555555548,
+        "E2": 0,
+        "tau": 16.765402843601894
+      }
+    },
+    {
+      "minutes": 240,
+      "E1": 3.7,
+      "E2": 3.2,
+      "tau": 1568,
+      "r2": 0.96,
+      "rmse": 0.01,
+      "rel_error_pct": {
+        "E1": 2.77777777777778,
+        "E2": 0,
+        "tau": 7.109004739336493
+      }
+    },
+    {
+      "minutes": 300,
+      "E1": 3.6,
+      "E2": 3.2,
+      "tau": 1688,
+      "r2": 0.96,
+      "rmse": 0.01,
+      "rel_error_pct": {
+        "E1": 0,
+        "E2": 0,
+        "tau": 0
+      }
+    }
+  ],
+  "assertions": {
+    "nine_durations": true,
+    "first_pass_is_240_min": true,
+    "three_hour_fails_tau": true,
+    "one_hour_fails_fit": true
+  }
+}
