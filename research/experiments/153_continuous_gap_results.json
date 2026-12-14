@@ -1,0 +1,202 @@
+{
+  "experiment": "B153 piecewise-linear continuous surface gap audit",
+  "method": "Independent rerun of B152 axisymmetric Q4 linear-elastic nodal-contact formulation; top-edge displacement interpolated linearly between radial nodes; exact quadratic paraboloid obstacle.",
+  "parameters": {
+    "mesh": [
+      8,
+      16,
+      32
+    ],
+    "domain_radii": [
+      10,
+      30,
+      60,
+      120
+    ],
+    "E_N_per_mm2": 1,
+    "nu": 0.3,
+    "indenter_radius_mm": 100,
+    "indentation_mm": 0.01
+  },
+  "sampling_refinement": {
+    "cases": [
+      {
+        "n": 8,
+        "domain_radii": 10,
+        "penetration_mm": 0.00001953125,
+        "samples_per_segment": [
+          101,
+          1001,
+          2001,
+          10001
+        ]
+      },
+      {
+        "n": 16,
+        "domain_radii": 60,
+        "penetration_mm": 0.0000048828125,
+        "samples_per_segment": [
+          101,
+          1001,
+          2001,
+          10001
+        ]
+      },
+      {
+        "n": 32,
+        "domain_radii": 120,
+        "penetration_mm": 0.000001220703125,
+        "samples_per_segment": [
+          101,
+          1001,
+          2001,
+          10001
+        ]
+      }
+    ],
+    "stable": true
+  },
+  "checks": {
+    "twelve_cases": true,
+    "finite": true,
+    "nodal_active_set": true,
+    "free_residual": true,
+    "force_balance": true,
+    "continuous_penetration_detected": true
+  },
+  "rows": [
+    {
+      "n": 8,
+      "domain_radii": 10,
+      "force_N": 0.016234984861830892,
+      "force_error_pct": 10.803771681995853,
+      "max_interpolated_penetration_mm": 0.00001953125,
+      "nodes": 1089,
+      "elements": 1024,
+      "iterations": 3,
+      "samples_per_segment": 2001
+    },
+    {
+      "n": 8,
+      "domain_radii": 30,
+      "force_N": 0.015174201319647404,
+      "force_error_pct": 3.563924006593545,
+      "max_interpolated_penetration_mm": 0.00001953125,
+      "nodes": 1600,
+      "elements": 1521,
+      "iterations": 3,
+      "samples_per_segment": 2001
+    },
+    {
+      "n": 8,
+      "domain_radii": 60,
+      "force_N": 0.014929099940084324,
+      "force_error_pct": 1.8911070910755243,
+      "max_interpolated_penetration_mm": 0.00001953125,
+      "nodes": 1936,
+      "elements": 1849,
+      "iterations": 3,
+      "samples_per_segment": 2001
+    },
+    {
+      "n": 8,
+      "domain_radii": 120,
+      "force_N": 0.014809403472746679,
+      "force_error_pct": 1.0741787014960968,
+      "max_interpolated_penetration_mm": 0.00001953125,
+      "nodes": 2401,
+      "elements": 2304,
+      "iterations": 3,
+      "samples_per_segment": 2001
+    },
+    {
+      "n": 16,
+      "domain_radii": 10,
+      "force_N": 0.016191395946902137,
+      "force_error_pct": 10.5062773376071,
+      "max_interpolated_penetration_mm": 0.0000048828125,
+      "nodes": 2809,
+      "elements": 2704,
+      "iterations": 4,
+      "samples_per_segment": 2001
+    },
+    {
+      "n": 16,
+      "domain_radii": 30,
+      "force_N": 0.015149461695774876,
+      "force_error_pct": 3.3950760736635437,
+      "max_interpolated_penetration_mm": 0.0000048828125,
+      "nodes": 3600,
+      "elements": 3481,
+      "iterations": 4,
+      "samples_per_segment": 2001
+    },
+    {
+      "n": 16,
+      "domain_radii": 60,
+      "force_N": 0.01490858146617281,
+      "force_error_pct": 1.7510685066294358,
+      "max_interpolated_penetration_mm": 0.0000048828125,
+      "nodes": 4096,
+      "elements": 3969,
+      "iterations": 4,
+      "samples_per_segment": 2001
+    },
+    {
+      "n": 16,
+      "domain_radii": 120,
+      "force_N": 0.014790699485678257,
+      "force_error_pct": 0.9465239897541173,
+      "max_interpolated_penetration_mm": 0.0000048828125,
+      "nodes": 4761,
+      "elements": 4624,
+      "iterations": 4,
+      "samples_per_segment": 2001
+    },
+    {
+      "n": 32,
+      "domain_radii": 10,
+      "force_N": 0.01618964961307337,
+      "force_error_pct": 10.494358609225765,
+      "max_interpolated_penetration_mm": 0.000001220703125,
+      "nodes": 7921,
+      "elements": 7744,
+      "iterations": 5,
+      "samples_per_segment": 2001
+    },
+    {
+      "n": 32,
+      "domain_radii": 30,
+      "force_N": 0.015140724984799007,
+      "force_error_pct": 3.3354480212532387,
+      "max_interpolated_penetration_mm": 0.000001220703125,
+      "nodes": 9216,
+      "elements": 9025,
+      "iterations": 5,
+      "samples_per_segment": 2001
+    },
+    {
+      "n": 32,
+      "domain_radii": 60,
+      "force_N": 0.014901682336091085,
+      "force_error_pct": 1.7039819438216668,
+      "max_interpolated_penetration_mm": 0.000001220703125,
+      "nodes": 10201,
+      "elements": 10000,
+      "iterations": 5,
+      "samples_per_segment": 2001
+    },
+    {
+      "n": 32,
+      "domain_radii": 120,
+      "force_N": 0.014784776227089685,
+      "force_error_pct": 0.9060977498871127,
+      "max_interpolated_penetration_mm": 0.000001220703125,
+      "nodes": 11025,
+      "elements": 10816,
+      "iterations": 5,
+      "samples_per_segment": 2001
+    }
+  ],
+  "limitations": "Piecewise-linear FE boundary trace, not full curved Q4 isoparametric surface or continuous contact formulation. Synthetic homogeneous isotropic elasticity only; not cartilage or biological validation."
+}
