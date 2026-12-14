@@ -759,3 +759,16 @@ Also identified OpenSim Core as a mature reference implementation: official rele
 Artifacts: [B146 provenance script](experiments/146_tendon_dataset_provenance.py), [B146 report](experiments/146_tendon_dataset_provenance.md). Script executed in Python: 8/8 metadata assertions passed. Workbook download failed; no raw-data result. BodyFoundry latest release could not be freshly verified in this run; V21.0.0-research remains last previously verified prerelease, V20.0.0-development baseline. No production/APK/animation changes, no external contact or expenditure.
 
 Sources: https://researchdata.cab.unipd.it/1897/ ; https://github.com/opensim-org/opensim-core/releases ; https://github.com/opensim-org/opensim-core .
+
+
+## B147 — B146 tendon novelty correction and release verification (2026-12-14)
+
+Freshly fetched the official GitHub Releases API through the connected GitHub integration. The returned collection's newest published tag is V21.0.0-research (2026-12-05, prerelease), followed by V20.0.0-development (2026-12-04, prerelease). V21 source ZIP is 220,406,092 bytes with GitHub-reported SHA-256 ac14ce57b79226381400512c9eedce4802d9970f33620151fa02b3670c3208e1; APK is 233,802,584 bytes with GitHub-reported SHA-256 a204ec28d43517f1b09465cb3f17d39e6b27364ac6aabc4e1bf5a716c6306147. These are server metadata digests, not locally recomputed hashes. V21 release notes say all 16 synthetic contact configurations fail the continuous-gap gate and label the build research-only. V20 remains baseline.
+
+Important correction: B146 did not discover a new tendon dataset. B050/B001 already used the same University of Padua Fontanella DOI 10.25430/researchdata.cab.unipd.it.00001897. B001 records `padua-tendon.xlsx` SHA-256 55e367b6fc3f204b03a6f749ffcfe3495a1c0a765e71005fc0ddfa42f1e680c3 and 18 retrospective force-relaxation holdouts (5 extensor, 13 flexor). B001 aggregate MAE: extensor constant 5.6007301 vs double exponential 1.3585480 (75.74% lower); flexor constant 6.4146325 vs stretched exponential 1.6437452 (74.38% lower). These are stored historical exploratory results, not rerun in B147 and not independent validation; B050 explicitly notes prior cohort exposure and no new-subject validation. B146's eight checks validate repository metadata only, not a newly acquired workbook or new experiment. Its novelty framing is superseded by this correction.
+
+OpenSim correction: official releases page marks 4.6 as Latest; repository CHANGELOG contains a v4.6.1 section but no separately published 4.6.1 release was visible. Do not claim 4.6.1 as a release tag without verifying it. Main repository states Apache-2.0; contributed models and third-party components may have separate licences.
+
+B147 fetched B050 methodology/report and B001 result JSON, confirmed the repeated DOI and recalculated the two relative MAE improvements from stored aggregates. No raw workbook download, local source-hash verification, or model rerun occurred. Next: recover exact B001 workbook matching the recorded hash and reproduce the 18 retrospective cases as historical reproduction; a genuinely new cohort remains necessary for independent tendon validation. No muscle/ligament/cartilage/animation/contact model change, APK build, production release, external contact or expenditure.
+
+See [B147 correction report](experiments/147_b146_tendon_novelty_correction.md).
