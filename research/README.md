@@ -806,3 +806,16 @@ New post-processing: independently evaluated all 16 archived profiles against th
 This is not the requested crossed n×domain matrix: B048 says the 16 cases vary mesh, domain, Poisson ratio and formulation. The audit does not reconstruct each exact case's full input parameter tuple or UI mapping, so no causal mesh/domain effects are inferred from the full 16 rows. Gap estimate is a post-processing interpolation, not a continuous FE-field evaluation. No solver rerun or biological validation. Equivalent calculation executed in isolated JS runtime; committed Python standard-library CLI has not been run from a fresh checkout.
 
 Artifacts: [B151 script](experiments/151_all_profile_contact_audit.py), [results](experiments/151_all_profile_contact_audit_results.json), [report](experiments/151_all_profile_contact_audit.md). No tissue data acquisition, independent animation review, APK build, production change, external contact or expenditure.
+
+
+## B154 — exact straight-Q4-edge gap minimizer (2026-12-15)
+
+Inspected B153 source/results and B151 ledger. Fresh official Releases API: V21.0.0-research remains newest published prerelease (2026-12-05); V20.0.0-development remains requested baseline (2026-12-04). V21 release notes continue to state 16/16 synthetic contact configurations fail the continuous-gap gate.
+
+Mathematical correction: along a straight edge of a bilinear Q4 element, the edge shape functions reduce to linear interpolation. With a parabolic rigid obstacle, the gap is a convex quadratic. Its exact segment minimum is at r*= -R*(u1-u0)/(r1-r0), clamped to the segment endpoints. This exact method applies to the straight boundary trace, not an arbitrary curved Q4 surface.
+
+Executed deterministic Python test (seed 154): 250 generated segments, each compared with 20,001-point dense sampling, plus three endpoint/interior cases. All assertions passed; maximum absolute exact-vs-dense discrepancy 4.387740171196697e-12 mm. Exact minimum never exceeded dense-sampled minimum beyond 1e-12 mm.
+
+Important limitation: B153's stored JSON omits radial coordinates and vertical displacement vectors for the 12 solver top boundaries. Therefore B154 does not claim exact re-evaluation of those 12 cases; B153's maxima remain sampled estimates. A solver rerun must persist the boundary vectors to close that gap. No biological/cartilage validation, raw tissue acquisition, independent animation review, APK rebuild or production change. No external contact or expenditure.
+
+Artifacts: [B154 script](experiments/154_exact_q4_edge_gap.py), [results](experiments/154_exact_q4_edge_gap_results.json), [report](experiments/154_exact_q4_edge_gap.md).
