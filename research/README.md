@@ -735,3 +735,16 @@ Executed standard-library-only Zener equation audit using published unconfined m
 Raw CSV/MAT download and checksum verification remain incomplete despite confirmed CC BY 4.0. Future evaluation must use knee-level holdout (only 3 source knees; uncertainty will be high), preserve paired conditions, and avoid presenting bovine ex-vivo results as human in-vivo validation.
 
 Artifacts: [B143 script](experiments/143_cartilage_zener_summary_reproduction.py), [results JSON](experiments/143_cartilage_zener_summary_reproduction_results.json), [report](experiments/143_cartilage_zener_summary_reproduction.md). No data redistributed, no APK/production/animation change, no external contact or expenditure.
+
+
+## B145 — Mendeley V2 manifest acquisition gate (2026-12-14)
+
+Re-read the full research ledger, B143 cartilage equation audit and B144 published-duration analysis. Avoided repeating the summary-parameter calculation. Fresh web inspection of official Mendeley Data API documentation clarified the version-pinned public endpoints: dataset metadata GET /datasets/{id}?version={version}; public file manifest GET /datasets/{id}/files?version={version}; per-file metadata GET /datasets/publics/{id}/files/{file_id}?version={version}; file download redirect GET /datasets/{id}/files/{file_uuid}/file_downloaded?version={version}. The official API documentation says the legacy api.mendeley.com host was retired in favour of api.data.mendeley.com. File UUIDs must come from the manifest; download redirects may expire, so local SHA-256 must be computed after download. Dataset remains xymm6fyfb4 version 2, DOI 10.17632/xymm6fyfb4.2, CC BY 4.0.
+
+Attempted the metadata and file-manifest requests from the research container. Both failed before HTTP response with DNS resolution error (Temporary failure in name resolution); GitHub API access from that same container failed likewise. This is an environment/network blocker, not an HTTP 404, authorization denial or dataset restriction. No file UUID, CSV/MAT bytes, publisher checksum or local checksum was obtained.
+
+Added a standard-library-only manifest acquisition utility that constructs the documented version-pinned requests, validates file UUID/name/size/SHA-256 metadata and emits explicit acquisition_blocked output on transport failure. Script and report: [B145 script](experiments/145_mendeley_manifest_acquisition.py), [B145 report](experiments/145_mendeley_manifest_acquisition.md). The API path is documented but no successful API response is claimed; no raw data was acquired and no biological numerical test was run.
+
+Release endpoint also failed due DNS in this run. V21.0.0-research remains the last previously verified published prerelease, not a fresh verification; V20.0.0-development remains the requested baseline. Muscle, tendon, ligament, animation and integrated contact status unchanged from prior checkpoints. No production/APK/animation changes, no external contact or expenditure.
+
+Sources: https://data.mendeley.com/api/docs/ ; https://dev.mendeley.com/methods ; https://data.mendeley.com/datasets/xymm6fyfb4/2 .
