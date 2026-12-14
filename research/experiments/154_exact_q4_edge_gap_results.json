@@ -1,0 +1,7 @@
+{
+  "experiment":"B154 exact straight-Q4-edge gap minimizer",
+  "geometry":"A straight Q4 boundary edge has linear displacement interpolation; subtracting a parabolic rigid obstacle yields a convex quadratic gap.",
+  "method":"r*= -R*(u1-u0)/(r1-r0), clamped to [r0,r1]; evaluate exact gap at the clamped stationary point.",
+  "execution":{"language":"Python","random_seed":154,"random_segments":250,"dense_samples_per_segment":20001,"endpoint_and_interior_cases":3,"max_absolute_difference_vs_dense_mm":4.387740171196697e-12,"assertions_passed":true},
+  "limitations":"This verifies the segment minimizer against dense sampling on generated segments. It does not re-evaluate the 12 B153 solver cases because B153's stored result JSON omits their boundary nodal displacement vectors and radial coordinates. It is not biological or cartilage validation."
+}
