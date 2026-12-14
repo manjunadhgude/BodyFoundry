@@ -1,0 +1,25 @@
+{
+ "source_blob":"6a170623ef124ddc1a04a368ed904f72bafe8753",
+ "method":"All 16 archived radial profiles; sum nodal reactions vs analytic Hertz load; nodal pressure RMSE; 100 linear subdivisions per radial interval for maximum positive gap.",
+ "reference_force_N":0.014652014652014652,
+ "rows":[
+ {"case_index":0,"n":4,"force_error_pct":4.0795353603,"pressure_rmse":0.0004242545905,"max_positive_gap_mm":0.000078125},
+ {"case_index":1,"n":8,"force_error_pct":3.5639240066,"pressure_rmse":0.0002561357089,"max_positive_gap_mm":0.00001953125},
+ {"case_index":2,"n":16,"force_error_pct":3.3950760737,"pressure_rmse":0.0001740643909,"max_positive_gap_mm":0.0000048828125},
+ {"case_index":3,"n":32,"force_error_pct":3.3354480213,"pressure_rmse":0.0001382186106,"max_positive_gap_mm":0.000001220703125},
+ {"case_index":4,"n":16,"force_error_pct":10.5062773376,"pressure_rmse":0.0003711884071,"max_positive_gap_mm":0.0000048828125},
+ {"case_index":5,"n":16,"force_error_pct":1.7510685066,"pressure_rmse":0.0001332163399,"max_positive_gap_mm":0.0000048828125},
+ {"case_index":6,"n":16,"force_error_pct":3.3950760737,"pressure_rmse":0.0001740643909,"max_positive_gap_mm":0.0000048828125},
+ {"case_index":7,"n":16,"force_error_pct":19.5579899390,"pressure_rmse":0.0002275763852,"max_positive_gap_mm":0.0000048828125},
+ {"case_index":8,"n":16,"force_error_pct":27.4272732573,"pressure_rmse":0.0002531825326,"max_positive_gap_mm":0.0000048828125},
+ {"case_index":9,"n":32,"force_error_pct":0.9060977499,"pressure_rmse":0.0000691989488,"max_positive_gap_mm":0.000001220703125},
+ {"case_index":10,"n":16,"force_error_pct":16.9669835677,"pressure_rmse":0.0001554192655,"max_positive_gap_mm":0.0000048828125},
+ {"case_index":11,"n":16,"force_error_pct":16.7134935836,"pressure_rmse":0.0001832926061,"max_positive_gap_mm":0.0000048828125},
+ {"case_index":12,"n":16,"force_error_pct":24.2765112703,"pressure_rmse":0.0001682154350,"max_positive_gap_mm":0.0000048828125},
+ {"case_index":13,"n":16,"force_error_pct":22.8533774747,"pressure_rmse":0.0002011944000,"max_positive_gap_mm":0.0000048828125},
+ {"case_index":14,"n":16,"force_error_pct":36.9295301585,"pressure_rmse":0.0006285974585,"max_positive_gap_mm":0.0000048828125},
+ {"case_index":15,"n":16,"force_error_pct":24.4101140234,"pressure_rmse":0.0002059722085,"max_positive_gap_mm":0.0000048828125}
+ ],
+ "checks":{"profiles":16,"finite_values":true,"positive_reactions":true},
+ "limitations":"Archived profiles only. Case parameter metadata and UI mapping are not established by this audit; no solver rerun or biological validation."
+}
