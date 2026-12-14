@@ -1,0 +1,16 @@
+{
+  "source_profile_blob_sha": "6a170623ef124ddc1a04a368ed904f72bafe8753",
+  "method": "sum archived synthetic nodal reactions; compare with analytic Hertz half-space force",
+  "parameters": {"E_N_per_mm2": 1.0, "poisson_ratio": 0.30, "radius_mm": 100.0, "indentation_mm": 0.01},
+  "rows": [
+    {"case_index":0,"n_per_contact_radius":4,"radial_points":9,"reaction_N":0.015249748770734796,"hertz_reference_N":0.01465201465201465,"relative_error_pct":4.079535360264995},
+    {"case_index":1,"n_per_contact_radius":8,"radial_points":17,"reaction_N":0.015174201319647411,"hertz_reference_N":0.01465201465201465,"relative_error_pct":3.5639240065935924},
+    {"case_index":2,"n_per_contact_radius":16,"radial_points":33,"reaction_N":0.015149461695774878,"hertz_reference_N":0.01465201465201465,"relative_error_pct":3.3950760736635557},
+    {"case_index":3,"n_per_contact_radius":32,"radial_points":65,"reaction_N":0.015140724984799077,"hertz_reference_N":0.01465201465201465,"relative_error_pct":3.335448021253712}
+  ],
+  "successive_apparent_slopes": [0.19493827076842843,0.07002267327782767,0.02556334248251089],
+  "least_squares_loglog_slope": 0.09415955328641282,
+  "coarse_to_fine_error_reduction_pct": 18.23951193703953,
+  "checks": {"four_profiles":true,"positive_errors":true,"fine_error_below_coarse":true},
+  "scope": "archived synthetic output post-processing; no solver rerun or biological validation"
+}
