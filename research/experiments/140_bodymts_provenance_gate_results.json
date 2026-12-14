@@ -1,0 +1,49 @@
+{
+  "audit": "B140 BodyMTS metadata and reproducibility gate",
+  "scope": "Repository metadata, README claims and inspected data directory only; no raw participant video downloaded or evaluated.",
+  "repository": {
+    "name": "Privcy/mts-squats-deadlifts",
+    "commit": "ac6835a5759c7ae46d8861e29dd41deaa3dbb7c4",
+    "commit_date": "2026-10-07T07:40:15Z",
+    "public": true,
+    "github_license_spdx": null,
+    "requirements_txt": false,
+    "raw_video_files_in_inspected_data_tree": 0,
+    "data_tree": [
+      "data/rtmpose/DS/.DS_Store"
+    ],
+    "reported_repetitions": 1905,
+    "reported_participants": 14,
+    "reported_exercise_variants": 5,
+    "reported_reviewers": 2,
+    "reported_reviewer_qualification": "licensed physical therapists (README claim)",
+    "reported_cohens_kappa": 0.694,
+    "reported_raw_agreement": 0.85,
+    "reported_split": [
+      0.8,
+      0.1,
+      0.1
+    ],
+    "subject_grouped_split_documented": false,
+    "raw_video_access_path_documented": false
+  },
+  "checks": {
+    "repository_public": true,
+    "license_identified": false,
+    "dependency_lock_or_requirements_present": false,
+    "raw_videos_present_in_inspected_data_tree": false,
+    "subject_independent_split_documented": false,
+    "raw_video_download_path_documented": false,
+    "two_reviewer_claim_present": true,
+    "interrater_statistic_present": true
+  },
+  "passed": 3,
+  "failed_or_unverified": [
+    "license_identified",
+    "dependency_lock_or_requirements_present",
+    "raw_videos_present_in_inspected_data_tree",
+    "subject_independent_split_documented",
+    "raw_video_download_path_documented"
+  ],
+  "decision": "NOT CLEARED for BodyFoundry data ingestion or model benchmarking."
+}
