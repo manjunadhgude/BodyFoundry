@@ -1,0 +1,48 @@
+{
+  "source_profile_blob_sha": "6a170623ef124ddc1a04a368ed904f72bafe8753",
+  "source_method_blob_sha": "286194ac2ed6ca8e9ff81be3746b799447ca8309",
+  "method": "Recalculate archived force error at fixed n=16 across domain extents 10, 30, 60; separate n=32 extent=120 point.",
+  "parameters": {
+    "E_N_per_mm2": 1,
+    "poisson_ratio": 0.3,
+    "radius_mm": 100,
+    "indentation_mm": 0.01
+  },
+  "fixed_mesh_n16": [
+    {
+      "extent_contact_radii": 10,
+      "computed_force_N": 0.0161913959469021,
+      "analytic_force_N": 0.01465201465201465,
+      "error_pct": 10.50627733760684
+    },
+    {
+      "extent_contact_radii": 30,
+      "computed_force_N": 0.015149461695774871,
+      "analytic_force_N": 0.01465201465201465,
+      "error_pct": 3.395076073663508
+    },
+    {
+      "extent_contact_radii": 60,
+      "computed_force_N": 0.014908581466172837,
+      "analytic_force_N": 0.01465201465201465,
+      "error_pct": 1.7510685066296252
+    }
+  ],
+  "unmatched_fine_domain": {
+    "n_per_contact_radius": 32,
+    "extent_contact_radii": 120,
+    "error_pct": 0.906097749887018
+  },
+  "error_reduction_pct": {
+    "extent10_to60": 83.33312123446677,
+    "extent30_to60": 48.42329100625695
+  },
+  "checks": {
+    "same_mesh_triplet": true,
+    "domain_monotonic": true,
+    "sixty_below_2pct": true,
+    "extent120_not_same_mesh": true,
+    "all": true
+  },
+  "limitations": "Archived synthetic post-processing only; no new solver execution, no matched full-factorial mesh/domain matrix, no empirical tissue validation."
+}
