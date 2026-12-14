@@ -748,3 +748,14 @@ Added a standard-library-only manifest acquisition utility that constructs the d
 Release endpoint also failed due DNS in this run. V21.0.0-research remains the last previously verified published prerelease, not a fresh verification; V20.0.0-development remains the requested baseline. Muscle, tendon, ligament, animation and integrated contact status unchanged from prior checkpoints. No production/APK/animation changes, no external contact or expenditure.
 
 Sources: https://data.mendeley.com/api/docs/ ; https://dev.mendeley.com/methods ; https://data.mendeley.com/datasets/xymm6fyfb4/2 .
+
+
+## B146 — 2026 human foot-tendon dataset provenance audit (2026-12-14)
+
+Inspected the full ledger through B145 and the B145 report/script before this run. New source: Fontanella, Pettenuzzo, Nuzzolese & Carniel (2026), Research Data Unipd, DOI 10.25430/researchdata.cab.unipd.it.00001897. Its primary repository record describes raw force, displacement and time data from tensile-to-failure and stress-relaxation tests on human fresh-frozen flexor and extensor foot tendons (collection 2020–2024). One 21 MB XLSX file, visible to anyone, is explicitly CC BY 4.0. This is a new direct raw-measurement candidate, not the previously inventoried historical Fontanella result summary. Eight standard-library provenance assertions passed against the inspected repository metadata. Direct workbook retrieval from the container failed; no workbook bytes, local SHA-256, specimen IDs, units or curves were obtained, so no tissue parameter fit or biological validation is claimed. Metadata still lacks specimen count, tendon-specific anatomical labels, preconditioning, strain rate, gauge length, temperature and donor grouping until workbook inspection.
+
+Also identified OpenSim Core as a mature reference implementation: official release listing surfaces 4.6, with 4.6.1 changes in the repository changelog; official source repository states Apache-2.0 and includes musculoskeletal dynamics, muscle models/bindings and contact-force components (ExponentialContactForce added in 4.6). Pin exact tag and inspect third-party component licences before integration. This is a candidate reference implementation, not validation of BodyFoundry.
+
+Artifacts: [B146 provenance script](experiments/146_tendon_dataset_provenance.py), [B146 report](experiments/146_tendon_dataset_provenance.md). Script executed in Python: 8/8 metadata assertions passed. Workbook download failed; no raw-data result. BodyFoundry latest release could not be freshly verified in this run; V21.0.0-research remains last previously verified prerelease, V20.0.0-development baseline. No production/APK/animation changes, no external contact or expenditure.
+
+Sources: https://researchdata.cab.unipd.it/1897/ ; https://github.com/opensim-org/opensim-core/releases ; https://github.com/opensim-org/opensim-core .
