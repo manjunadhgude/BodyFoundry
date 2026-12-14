@@ -795,3 +795,14 @@ Corrected B149's interpretation using the archived benchmark's fixed-mesh domain
 This makes B149's "error floor" wording too strong as an intrinsic mesh-error conclusion. The archived data show strong finite-domain sensitivity. They do not prove residual error at extent=60/120 is purely mesh discretization: no full crossed n×extent matrix at matched conditions exists, and no new FE solver run was performed. Next experiment should cross n=8,16,32 with extents 10,30,60,120 under identical settings, retaining force, pressure, residual, complementarity and continuous-gap outputs.
 
 Artifacts: [B150 report](experiments/150_fixed_mesh_domain_extent_correction.md), [results JSON](experiments/150_fixed_mesh_domain_extent_correction_results.json). This is archived synthetic post-processing only, not empirical tissue/contact validation. No raw tissue acquisition, independent animation review, APK build, production change, external contact or expenditure.
+
+
+## B151 — full archived V21 contact-profile audit (2026-12-15)
+
+Re-read B148–B150 and the full ledger. Fresh GitHub Releases API confirms V21.0.0-research (2026-12-05, prerelease) is the newest published prerelease; V20.0.0-development remains the requested baseline. V21 release notes still state 16/16 synthetic contact configurations fail the continuous-gap gate. Inspected B048 matrix methodology and fetched exact archived profile blob 6a170623ef124ddc1a04a368ed904f72bafe8753.
+
+New post-processing: independently evaluated all 16 archived profiles against the baseline analytical Hertz force (E=1 N/mm², nu=.30, R=100 mm, delta=.01 mm). All 16 parsed, finite checks passed, and all reaction sums were positive. Force-error range is 0.9061%–36.9295%; nodal pressure RMSE range is 6.92e-5–6.29e-4 N/mm². First four profiles reproduce B149's mesh series exactly. Their piecewise-linear 100-subdivision maximum positive gap estimates are 7.8125e-5, 1.953125e-5, 4.8828125e-6 and 1.220703125e-6 mm.
+
+This is not the requested crossed n×domain matrix: B048 says the 16 cases vary mesh, domain, Poisson ratio and formulation. The audit does not reconstruct each exact case's full input parameter tuple or UI mapping, so no causal mesh/domain effects are inferred from the full 16 rows. Gap estimate is a post-processing interpolation, not a continuous FE-field evaluation. No solver rerun or biological validation. Equivalent calculation executed in isolated JS runtime; committed Python standard-library CLI has not been run from a fresh checkout.
+
+Artifacts: [B151 script](experiments/151_all_profile_contact_audit.py), [results](experiments/151_all_profile_contact_audit_results.json), [report](experiments/151_all_profile_contact_audit.md). No tissue data acquisition, independent animation review, APK build, production change, external contact or expenditure.
