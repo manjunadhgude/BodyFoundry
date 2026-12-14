@@ -819,3 +819,14 @@ Executed deterministic Python test (seed 154): 250 generated segments, each comp
 Important limitation: B153's stored JSON omits radial coordinates and vertical displacement vectors for the 12 solver top boundaries. Therefore B154 does not claim exact re-evaluation of those 12 cases; B153's maxima remain sampled estimates. A solver rerun must persist the boundary vectors to close that gap. No biological/cartilage validation, raw tissue acquisition, independent animation review, APK rebuild or production change. No external contact or expenditure.
 
 Artifacts: [B154 script](experiments/154_exact_q4_edge_gap.py), [results](experiments/154_exact_q4_edge_gap_results.json), [report](experiments/154_exact_q4_edge_gap.md).
+
+
+## B155 — exact 12-case straight-Q4-edge gap audit (2026-12-15)
+
+Inspected the B154 exact minimizer, B153 solver and results, research ledger, and fresh official Releases API. V21.0.0-research remains newest published prerelease (2026-12-05); V20.0.0-development remains requested baseline. V21 release notes continue to state all 16 synthetic contact profiles fail the continuous-gap gate. V20/V21 source archives are listed with server-reported digests; no binary archive was downloaded or locally rebuilt.
+
+Re-executed the axisymmetric Q4 linear-elastic nodal-contact solver for all 12 crossed configurations (mesh 8/16/32; domain 10/30/60/120 radii; E=1 N/mm², nu=.30, R=100 mm, indentation=.01 mm). Retained every top-boundary coordinate and vertical displacement during execution. For each straight Q4 edge, used the exact clamped stationary point of the convex quadratic gap against the parabolic obstacle; compared with 2,001-point sampling per edge. All 12 cases show positive exact between-node penetration. Max penetration by mesh: n=8, 1.95312500000009e-5 mm; n=16, 4.88281250000109e-6 mm; n=32, 1.22070312500106e-6 mm. These values reproduce B153's reported sampled maxima to floating-point precision. At fixed mesh, the maximum was invariant across domain extents. Largest exact-vs-dense discrepancy was 4.5062e-19 mm. Force error range 0.90610%–10.80377%; max free residual <9.22e-15 N; max force imbalance <3.88e-13 N. Eight deterministic assertions passed.
+
+This closes the B154 missing-boundary-vector limitation for the 12-case rerun, but only for the straight Q4 edge trace and parabolic obstacle. It is synthetic homogeneous isotropic small-strain elasticity, not curved-surface/continuous-contact validation or cartilage/physiological validation. Standalone solver reproduction; not full Android source archive rebuild. No production/APK/animation change, external contact or expenditure.
+
+Artifacts: [B155 script](experiments/155_exact_12_case_gap.py), [results](experiments/155_exact_12_case_gap_results.json), [report](experiments/155_exact_12_case_gap.md).
