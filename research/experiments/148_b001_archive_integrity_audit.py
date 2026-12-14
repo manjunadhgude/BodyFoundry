@@ -28,7 +28,7 @@ def main(paths):
     checks = {
         "120_records": len(cases) == 120,
         "120_unique_ids": len(set(ids)) == 120,
-        "stable_B001_ids": all(__import__("re").fullmatch(r"B001-\\d{3}", x) for x in ids),
+        "stable_B001_ids": all(__import__("re").fullmatch(r"B001-[0-9]{3}", x) for x in ids),
         "status_matches_summary": dict(status) == summary["status_counts"],
         "60_cartilage_cases": len(cartilage) == 60,
         "cartilage_all_numerical_pass": all(c["status"] == "pass" for c in cartilage),
