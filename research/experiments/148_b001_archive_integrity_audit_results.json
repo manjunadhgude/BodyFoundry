@@ -1,0 +1,33 @@
+{
+  "classification": "archive_integrity_and_summary_consistency_only",
+  "execution_engine": "isolated JavaScript runtime; same nine deterministic assertions as committed Python CLI",
+  "model_rerun": false,
+  "raw_source_rehashed": false,
+  "checks_passed": 9,
+  "checks_total": 9,
+  "record_count": 120,
+  "unique_id_count": 120,
+  "status_counts": {"pass": 61, "evaluated": 59},
+  "family_counts": {
+    "cartilage_coupled_solid_fluid": {"pass": 60},
+    "heterogeneous_permeability": {"pass": 1},
+    "tendon_flexor": {"evaluated": 13},
+    "tendon_extensor": {"evaluated": 5},
+    "muscle_subject_holdout": {"evaluated": 33},
+    "ligament_donor_holdout": {"evaluated": 8}
+  },
+  "cartilage": {
+    "records": 60,
+    "max_normalized_pressure_error": 0.004309215322223836,
+    "max_normalized_mass_balance_residual": 5.218603327250548e-13
+  },
+  "empirical": {
+    "records": 59,
+    "all_remain_evaluated_not_pass": true
+  },
+  "limitations": [
+    "No original solver or fitting code rerun",
+    "No raw source files rehashed",
+    "No independent biological validation"
+  ]
+}
