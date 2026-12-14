@@ -1,0 +1,76 @@
+{
+  "environment": "Python 3.13; NumPy 2.3.5",
+  "mesh": "B135 n=2, 48 tetrahedra; x=0 plane fixed; remaining DOFs free",
+  "cases": [
+    {
+      "material": "active_muscle",
+      "state_index_zero_based": 4,
+      "min_free_tangent_eigenvalue": -0.009107940604117739,
+      "free_internal_force_residual_l2": 0.0786206942774259,
+      "energy_curvatures": [
+        -0.1552174998722749,
+        -0.1650780111883514,
+        -0.167546201762514,
+        -0.16823751495295258,
+        -0.16833628186177507,
+        -0.16836097405797945
+      ],
+      "rayleigh_curvature": -0.16836920454630788,
+      "abs_error": 0.000008230488328431207
+    },
+    {
+      "material": "tendon_ligament",
+      "state_index_zero_based": 3,
+      "min_free_tangent_eigenvalue": -0.011086736199228944,
+      "free_internal_force_residual_l2": 0.46566043082949793,
+      "energy_curvatures": [
+        -0.14217889514904838,
+        -0.1541385727393818,
+        -0.1571254958930568,
+        -0.15796161984167612,
+        -0.1580810585002923,
+        -0.15811091788608955
+      ],
+      "rayleigh_curvature": -0.15812087088580495,
+      "abs_error": 0.000009952999715401312
+    },
+    {
+      "material": "tendon_ligament",
+      "state_index_zero_based": 4,
+      "min_free_tangent_eigenvalue": -0.025941107681768025,
+      "free_internal_force_residual_l2": 0.15796708586037034,
+      "energy_curvatures": [
+        -0.46404820181386236,
+        -0.48637473567662326,
+        -0.49196321533433174,
+        -0.49352848104458097,
+        -0.4937521080440946,
+        -0.4938080157973479
+      ],
+      "rayleigh_curvature": -0.4938266512425795,
+      "abs_error": 0.00001863544523161842
+    },
+    {
+      "material": "cartilage_solid",
+      "state_index_zero_based": 4,
+      "min_free_tangent_eigenvalue": -0.03405659094119375,
+      "free_internal_force_residual_l2": 0.2563933630856262,
+      "energy_curvatures": [
+        -0.5808007059813417,
+        -0.6097389082446516,
+        -0.6169822649782636,
+        -0.6190110369169202,
+        -0.6193008842180284,
+        -0.619373347547636
+      ],
+      "rayleigh_curvature": -0.6193975009582191,
+      "abs_error": 0.000024153410583149793
+    }
+  ],
+  "checks": {
+    "negative_mode_cases": 4,
+    "nonzero_free_residual_cases": 4,
+    "direct_energy_curvature_matches_tangent_within_1e_4": 4,
+    "failed_assertions": 0
+  }
+}
