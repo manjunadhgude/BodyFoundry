@@ -860,3 +860,14 @@ Implemented and executed a small synthetic 1D elastic-foundation chain with 16 s
 Important scope correction: this is a quadrature-point constrained QP diagnostic, NOT an integrated mortar multiplier formulation, Q4 continuum FE solver, Hertz benchmark, or tissue model. It demonstrates that pointwise feasibility at selected quadrature points plus discrete KKT residuals does not imply continuous non-penetration between points. Continuous minimum is densely sampled, not analytically minimized. A true mortar KKT method remains unimplemented.
 
 Artifacts: [B161 script](experiments/161_contact_qp_audit.py), [results](experiments/161_contact_qp_audit_results.json), [report](experiments/161_contact_qp_audit.md). The exact committed script was run locally before upload; GitHub write was performed as three sequential file commits. No fresh checkout execution/read-back completed in this run. No source APK archive was extracted or rebuilt, no production/animation change, no biological validation, external contact or expenditure.
+
+
+## B162 — weak mortar moments and exact continuous-gap separation (2026-12-15)
+
+Freshly enumerated the official Releases API (per_page=3): V21.0.0-research (2026-12-05, prerelease) remains newest; V20.0.0-development remains requested baseline. Inspected B161 source/results and research ledger. Branch head before B162: 6878588e9f4b552813b3c0419dd22b44b1db528d.
+
+Implemented a reduced 1D elastic-foundation contact prototype with 16 straight segments, piecewise-linear trace, exact circular sagitta (R=100 mm, indentation=.01 mm), element-local P1 multiplier weak moments, and an analytical continuous-gap minimizer. NumPy 2.3.5. Tested q=2,3,4,8. Weak moments alone had near-zero weak gaps, positive multipliers, stationarity 1.1e-15–1.5e-15 and complementarity <4e-19, yet exact continuous minimum gap was approximately -2.09792e-5 mm for all q. Thus the weak moment inequalities alone did not ensure pointwise nonpenetration in this reduced model.
+
+Added exact-minimum pointwise separation cuts. Seven cuts per q restored the exact minimum gap to approximately -7.40e-12 to -7.38e-12 mm (stopping tolerance 1e-10 mm); stationarity <1.6e-15, dual multipliers positive, complementarity <5.3e-19. Five deterministic assertions passed. This is a hybrid cutting-plane prototype, not a completed production mortar FE solver, not a continuum Q4/Hertz validation, and not biological evidence. No experimental dataset downloaded, no independent animation review, no APK/source archive rebuild or production change. No external contact or expenditure.
+
+Artifacts: [B162 script](experiments/162_weak_mortar_separation.py), [results](experiments/162_weak_mortar_separation_results.json), [report](experiments/162_weak_mortar_separation.md).
