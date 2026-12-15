@@ -1,0 +1,9 @@
+{
+  "experiment":"B159 independent adaptive-quadrature cross-check of B158",
+  "software":{"python":"3.x","numpy":"2.3.5","scipy":"1.17.0"},
+  "reference":"scipy.integrate.quad, epsabs=1e-25, epsrel=1e-12, limit=500",
+  "summary_max_error_mm2":{"2":1.9649058002847372e-8,"3":7.074321597272393e-13,"4":7.031181192829195e-14,"8":1.091488011084607e-14,"16":6.9987960739370525e-15,"512":1.2365108936762681e-14},
+  "case_count":12,
+  "checks":{"12_cases":true,"q3_all_below_1e-12":true,"q2_not_all_below_1e-12":true,"q4_all_below_1e-12":true,"q512_agrees_with_adaptive_quad":true},
+  "limitations":"Manufactured straight-edge spherical-sagitta weak-gap moment integration only. No mortar KKT solver, finite-element contact solve, tissue data, or biological validation."
+}
