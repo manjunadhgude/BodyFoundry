@@ -1,0 +1,15 @@
+{
+  "experiment":"B161 synthetic quadrature-point unilateral contact QP",
+  "dependencies":{"python":"3.x","numpy":"2.3.5"},
+  "parameters":{"segments":16,"domain_mm":[-2,2],"R_mm":100.0,"indentation_mm":0.01,"foundation_diagonal":2.0,"edge_stiffness":320.0,"nodal_load":0.01,"continuous_check_samples_per_segment":10001},
+  "results":[
+    {"quadrature_order":1,"constraints":16,"active_constraints":2,"iterations":3,"minimum_quadrature_gap_mm":5.204170427930421e-18,"minimum_dense_continuous_gap_mm":-3.5338776153987644e-5,"minimum_active_multiplier":0.07543422433194447,"stationarity_inf_norm":1.1015494072452725e-15,"complementarity_inf":5.234300793629327e-19,"total_active_reaction":0.15086844866389368},
+    {"quadrature_order":2,"constraints":32,"active_constraints":2,"iterations":3,"minimum_quadrature_gap_mm":1.734723475976807e-18,"minimum_dense_continuous_gap_mm":-1.1313384540509452e-6,"minimum_active_multiplier":0.07521556055585099,"stationarity_inf_norm":1.0269562977782698e-15,"complementarity_inf":1.304781986549951e-19,"total_active_reaction":0.150431121111705},
+    {"quadrature_order":3,"constraints":48,"active_constraints":3,"iterations":4,"minimum_quadrature_gap_mm":1.734723475976807e-18,"minimum_dense_continuous_gap_mm":-1.1718760236666126e-5,"minimum_active_multiplier":0.0005798396141956664,"stationarity_inf_norm":7.771561172376096e-16,"complementarity_inf":1.3154462003142315e-19,"total_active_reaction":0.14966800724365747},
+    {"quadrature_order":4,"constraints":64,"active_constraints":2,"iterations":5,"minimum_quadrature_gap_mm":-5.204170427930421e-18,"minimum_dense_continuous_gap_mm":-3.2669092300957603e-6,"minimum_active_multiplier":0.0754723884380498,"stationarity_inf_norm":1.1015494072452725e-15,"complementarity_inf":3.927711720345766e-19,"total_active_reaction":0.15094477687612112},
+    {"quadrature_order":16,"constraints":256,"active_constraints":2,"iterations":11,"minimum_quadrature_gap_mm":-1.734723475976807e-18,"minimum_dense_continuous_gap_mm":-1.424331158954295e-7,"minimum_active_multiplier":0.07537338360685311,"stationarity_inf_norm":1.5629858518551032e-15,"complementarity_inf":1.3075197800664188e-19,"total_active_reaction":0.15074676721372257}
+  ],
+  "failures":[{"quadrature_order":8,"error":"active-set iteration limit"}],
+  "checks":{"at_least_three_orders_solved":true,"stationarity_below_1e-10":true,"active_multipliers_nonnegative":true,"quadrature_feasible_but_continuously_penetrating":true},
+  "scope":"Synthetic diagnostic only; point constraints, not mortar; dense continuous check is sampled."
+}
