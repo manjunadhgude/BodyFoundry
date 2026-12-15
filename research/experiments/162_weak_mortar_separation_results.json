@@ -1,0 +1,19 @@
+{
+  "experiment":"B162 weak-gap mortar-moment prototype with exact continuous-gap separation cuts",
+  "dependencies":{"python":"3.x","numpy":"2.3.5"},
+  "parameters":{"segments":16,"domain_mm":[-2,2],"R_mm":100.0,"indentation_mm":0.01,"foundation_diagonal":2.0,"edge_stiffness":320.0,"nodal_load":0.01},
+  "weak_only":[
+    {"q":2,"active":2,"cuts":0,"iterations":3,"min_weak_gap":0.0,"min_multiplier":0.6016988528123117,"stationarity_inf":1.1015494072452725e-15,"complementarity_inf":1.3047264068024192e-19,"exact_continuous_min_gap":-2.0979213985042322e-5,"worst_segment":8,"worst_r_mm":0.056433274395768514,"total_multiplier_reaction":1.2033977056246838},
+    {"q":3,"active":2,"cuts":0,"iterations":3,"min_weak_gap":-2.168404344971009e-19,"min_multiplier":0.601698853803344,"stationarity_inf":1.457167719820518e-15,"complementarity_inf":1.3047264089514087e-19,"exact_continuous_min_gap":-2.097920580609175e-5,"worst_segment":8,"worst_r_mm":0.056433274488718425,"total_multiplier_reaction":1.2033977076067626},
+    {"q":4,"active":2,"cuts":0,"iterations":3,"min_weak_gap":2.168404344971009e-19,"min_multiplier":0.6016988538031088,"stationarity_inf":1.1015494072452725e-15,"complementarity_inf":3.914179226852827e-19,"exact_continuous_min_gap":-2.0979205807937495e-5,"worst_segment":8,"worst_r_mm":0.05643327448869761,"total_multiplier_reaction":1.2033977076063125},
+    {"q":8,"active":2,"cuts":0,"iterations":3,"min_weak_gap":0.0,"min_multiplier":0.6016988538029774,"stationarity_inf":1.1015494072452725e-15,"complementarity_inf":1.3047264089505866e-19,"exact_continuous_min_gap":-2.0979205809146598e-5,"worst_segment":8,"worst_r_mm":0.05643327448868304,"total_multiplier_reaction":1.2033977076060167}
+  ],
+  "separation_enriched":[
+    {"q":2,"active":2,"cuts":7,"iterations":13,"min_weak_gap":-1.734723475976807e-18,"min_multiplier":0.07529874498128585,"stationarity_inf":1.1015494072452725e-15,"complementarity_inf":2.612450012612547e-19,"exact_continuous_min_gap":-7.397020496124895e-12,"worst_segment":8,"worst_r_mm":0.06384495185737764,"total_multiplier_reaction":0.15067543325686011},
+    {"q":3,"active":2,"cuts":7,"iterations":13,"min_weak_gap":-3.469446951953614e-18,"min_multiplier":0.07529874503479998,"stationarity_inf":1.1015494072452725e-15,"complementarity_inf":2.6151542120225743e-19,"exact_continuous_min_gap":-7.38131084032645e-12,"worst_segment":8,"worst_r_mm":0.0638449518269284,"total_multiplier_reaction":0.15067543325739996},
+    {"q":4,"active":2,"cuts":7,"iterations":13,"min_weak_gap":1.734723475976807e-18,"min_multiplier":0.07529874503393134,"stationarity_inf":1.5629858518551032e-15,"complementarity_inf":5.23030842410589e-19,"exact_continuous_min_gap":-7.381683805873784e-12,"worst_segment":8,"worst_r_mm":0.06384495182728159,"total_multiplier_reaction":0.15067543325740673},
+    {"q":8,"active":2,"cuts":7,"iterations":13,"min_weak_gap":0.0,"min_multiplier":0.07529874503336277,"stationarity_inf":1.1015494072452725e-15,"complementarity_inf":5.230308424145639e-19,"exact_continuous_min_gap":-7.381937075501277e-12,"worst_segment":8,"worst_r_mm":0.06384495182751473,"total_multiplier_reaction":0.15067543325741098}
+  ],
+  "checks":{"weak_moments_fail_continuous_feasibility":true,"cuts_restore_continuous_feasibility":true,"stationarity":true,"dual_feasibility":true,"complementarity":true},
+  "scope":"Synthetic reduced-order diagnostic. Weak moments alone do not guarantee pointwise gap positivity. Enriched formulation is a hybrid cutting-plane prototype, not a production mortar FE implementation, not Hertz validation and not biological evidence."
+}
