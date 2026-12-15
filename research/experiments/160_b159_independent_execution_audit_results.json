@@ -1,0 +1,24 @@
+{
+  "experiment": "B160 independent execution audit of B159",
+  "python": "3.x",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "reference": "scipy.integrate.quad epsabs=1e-25 epsrel=1e-12 limit=500",
+  "summary_max_error_mm2": {
+    "2": 1.9649058002847372e-8,
+    "3": 7.074321597272393e-13,
+    "4": 7.031181192829195e-14,
+    "8": 1.091488011084607e-14,
+    "16": 6.9987960739370525e-15,
+    "512": 1.2365108936762681e-14
+  },
+  "case_count": 12,
+  "checks": {
+    "12_cases": true,
+    "q2_fails_1e-12": true,
+    "q3_passes_1e-12": true,
+    "q4_passes_1e-12": true,
+    "q512_agrees_1e-12": true
+  },
+  "scope": "Equivalent algorithm re-executed in isolated Python runtime; not a fresh checkout run, not a mortar KKT or FE contact solve, no tissue/clinical validation."
+}
