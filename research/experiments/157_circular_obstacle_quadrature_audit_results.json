@@ -1,0 +1,11 @@
+{
+ "experiment":"B157 exact circular-obstacle weak-gap quadrature audit",
+ "parameters":{"sphere_radius_mm":100.0,"indentation_mm":0.01,"exact_contact_half_width_mm":1.414178206592083,"reference_gauss_order":128,"orders_tested":[1,2,3,4,6,8,12,16]},
+ "cases":[
+ {"case":1,"edge_mm":[0.0,1.414178206592083],"displacements_mm":[0.0,0.0],"moment_errors_mm2":{"1":0.0017677301224574725,"2":9.821829487742517e-9,"3":8.689793676297519e-14,"4":3.3154902434606726e-15,"6":3.1819165358104584e-15,"8":2.125903619809577e-15,"12":5.117434254131581e-16,"16":3.387047586844716e-16}},
+ {"case":2,"edge_mm":[0.494962372307229,1.414178206592083],"displacements_mm":[0.0002,-0.0001],"moment_errors_mm2":{"1":0.000811032288389957,"2":2.1216065386724797e-9,"3":8.426636124991838e-15,"4":5.175981171445798e-16,"6":1.319690884349356e-15,"8":4.176346124349356e-16,"12":8.972857179490115e-16,"16":8.495808223596413e-16}},
+ {"case":3,"edge_mm":[0.0,1.1313425652736664],"displacements_mm":[-0.0003,0.00015],"moment_errors_mm2":{"1":0.0009474855192145547,"2":3.2181659607131985e-9,"3":1.719631381735809e-14,"4":1.6401810465360711e-15,"6":1.6874522787354352e-15,"8":2.1913894310277016e-15,"12":6.049848122469115e-16,"16":1.4068607390170986e-15}}],
+ "checks":{"three_point_error_below_1e_12_mm2":true,"two_point_error_exceeds_1e_9_mm2":true,"four_through_sixteen_agree_below_1e_12":true,"three_distinct_segments":true},
+ "summary":{"max_two_point_error_mm2":9.821829487742517e-9,"max_three_point_error_mm2":8.689793676297519e-14},
+ "limitations":"Manufactured integration test only. Circular sagitta is non-polynomial; order 128 is a numerical reference, not an analytic integral. No mortar KKT solver or biological validation."
+}
