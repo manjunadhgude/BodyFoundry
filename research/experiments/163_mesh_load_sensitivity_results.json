@@ -1,0 +1,17 @@
+{
+  "experiment": "B163 mesh/load sensitivity with exact-gap separation cuts",
+  "dependencies": {"python":"3.13.5","numpy":"2.3.5"},
+  "matrix": {"segments":[8,16,32,64],"indentations_mm":[0.005,0.01,0.02],"uniform_nodal_loads":[0.005,0.01,0.02],"attempted":36},
+  "completed":30,"failed":6,
+  "failures":[
+    {"segments":16,"delta_mm":0.02,"load":0.005,"error_type":"LinAlgError","error":"Singular matrix"},
+    {"segments":16,"delta_mm":0.02,"load":0.01,"error_type":"RuntimeError","error":"active-set iteration limit"},
+    {"segments":32,"delta_mm":0.01,"load":0.01,"error_type":"RuntimeError","error":"active-set iteration limit"},
+    {"segments":64,"delta_mm":0.005,"load":0.005,"error_type":"RuntimeError","error":"active-set iteration limit"},
+    {"segments":64,"delta_mm":0.02,"load":0.005,"error_type":"RuntimeError","error":"active-set iteration limit"},
+    {"segments":64,"delta_mm":0.02,"load":0.02,"error_type":"RuntimeError","error":"active-set iteration limit"}
+  ],
+  "completed_case_checks":{"continuous_gap_tolerance":true,"stationarity":true,"dual_feasibility":true,"complementarity":true,"nonnegative_reaction":true},
+  "full_matrix_gates":{"all_36_cases_completed":false,"no_solver_failures":false},
+  "scope":"Synthetic reduced-order numerical verification only; not continuum FE, Hertz validation or biological evidence."
+}
