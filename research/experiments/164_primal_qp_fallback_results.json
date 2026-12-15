@@ -1,0 +1,25 @@
+{
+  "experiment": "B164 robust primal-QP fallback",
+  "dependencies": {"python":"3.13.5","numpy":"2.3.5","scipy":"1.17.0"},
+  "matrix": {"segments":[8,16,32,64],"indentations_mm":[0.005,0.01,0.02],"uniform_nodal_loads":[0.005,0.01,0.02],"attempted":36},
+  "completed":36,
+  "failed":0,
+  "summary": {
+    "max_continuous_penetration_mm":9.274740350728727e-11,
+    "worst_stationarity_inf_NNLS_diagnostic":3.658554612044791e-6,
+    "worst_complementarity_inf_NNLS_diagnostic":1.0237927094248716e-8,
+    "max_iterations_total_per_case":4159,
+    "max_separation_outer_iterations":56,
+    "total_separation_cuts":362
+  },
+  "checks": {
+    "all_36_cases_completed":true,
+    "no_solver_failures":true,
+    "continuous_gap_tolerance_1.01e-10_mm":true,
+    "discrete_primal_feasibility":true,
+    "positive_total_reaction":true,
+    "all_SLSQP_solves_successful":true
+  },
+  "interpretation": "B163's 6 failures were avoided by a primal SLSQP fallback. Continuous-gap feasibility passed. Multiplier diagnostics use NNLS and are not certified KKT multipliers; full KKT validation remains open.",
+  "scope": "Synthetic reduced-order 1-D elastic-foundation model only; not continuum finite elements, not Hertz force validation and not biological evidence."
+}
