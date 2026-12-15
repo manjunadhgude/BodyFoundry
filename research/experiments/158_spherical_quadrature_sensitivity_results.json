@@ -1,0 +1,94 @@
+{
+  "experiment": "B158 independent B157 rerun and spherical-geometry sensitivity",
+  "software": {
+    "python": "3.13-compatible",
+    "numpy": "2.3.5"
+  },
+  "summary": {
+    "max_q2_base_error_mm2": 9.821829487742517e-9,
+    "max_q3_base_error_mm2": 8.68975030821062e-14,
+    "max_q3_vs_q512_grid_error_mm2": 7.075193295819071e-13
+  },
+  "checks": {
+    "three_point_base_below_1e_12": true,
+    "two_point_base_above_1e_9": true,
+    "three_point_geometry_grid_below_1e_12": true,
+    "all_higher_orders_base_below_1e_12": true,
+    "twelve_geometry_cases": true
+  },
+  "geometry_sensitivity": [
+    {
+      "R_mm": 25,
+      "indentation_mm": 0.001,
+      "segment_start_fraction": 0,
+      "q3_vs_q512_max_error_mm2": 1.8671316662915993e-16
+    },
+    {
+      "R_mm": 25,
+      "indentation_mm": 0.001,
+      "segment_start_fraction": 0.4,
+      "q3_vs_q512_max_error_mm2": 1.7801244419496376e-17
+    },
+    {
+      "R_mm": 25,
+      "indentation_mm": 0.01,
+      "segment_start_fraction": 0,
+      "q3_vs_q512_max_error_mm2": 7.075193295819071e-13
+    },
+    {
+      "R_mm": 25,
+      "indentation_mm": 0.01,
+      "segment_start_fraction": 0.4,
+      "q3_vs_q512_max_error_mm2": 4.238146292245837e-14
+    },
+    {
+      "R_mm": 100,
+      "indentation_mm": 0.001,
+      "segment_start_fraction": 0,
+      "q3_vs_q512_max_error_mm2": 7.215229932619471e-16
+    },
+    {
+      "R_mm": 100,
+      "indentation_mm": 0.001,
+      "segment_start_fraction": 0.4,
+      "q3_vs_q512_max_error_mm2": 3.578544795559968e-16
+    },
+    {
+      "R_mm": 100,
+      "indentation_mm": 0.01,
+      "segment_start_fraction": 0,
+      "q3_vs_q512_max_error_mm2": 8.983265520345896e-14
+    },
+    {
+      "R_mm": 100,
+      "indentation_mm": 0.01,
+      "segment_start_fraction": 0.4,
+      "q3_vs_q512_max_error_mm2": 8.308458088190918e-15
+    },
+    {
+      "R_mm": 500,
+      "indentation_mm": 0.001,
+      "segment_start_fraction": 0,
+      "q3_vs_q512_max_error_mm2": 1.1471943187069122e-14
+    },
+    {
+      "R_mm": 500,
+      "indentation_mm": 0.001,
+      "segment_start_fraction": 0.4,
+      "q3_vs_q512_max_error_mm2": 3.541302450935968e-15
+    },
+    {
+      "R_mm": 500,
+      "indentation_mm": 0.01,
+      "segment_start_fraction": 0,
+      "q3_vs_q512_max_error_mm2": 1.0437831154952448e-14
+    },
+    {
+      "R_mm": 500,
+      "indentation_mm": 0.01,
+      "segment_start_fraction": 0.4,
+      "q3_vs_q512_max_error_mm2": 8.554788821779624e-15
+    }
+  ],
+  "limitations": "Manufactured quadrature verification only. No mortar KKT solver or biological validation. q512 is a numerical reference, not an analytic integral."
+}
